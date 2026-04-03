@@ -1,0 +1,2661 @@
+[    2807] ?333?333?333?
+[    7127] ?333?
+[   12158] t>m;]?
+[   12174] t?z7
+[   12195] >hxs?
+[   12258] Y?z7
+[   12302] t>m;]?
+[   12309] [&>_
+[   12315] >hxs?
+[   12351] >I-0?D
+[   12391] >I-0
+[   12410] O?z7
+[   12420] m;]?
+[   12432] I-0?
+[   12458] O?z7
+[   12492] m;]?
+[   12516] hxs?
+[   12552] hxs?
+[   12562] t>m;]?
+[   12575] >hxs?
+[   12590] O?z7
+[   12598] t>m;]?
+[   12611] >hxs?
+[   12626] O?z7
+[   12683] >I-0?
+[   12691] ?m;]?
+[   12702] t>I-0?
+[   12718] O?z7
+[   12747] >I-0?
+[   12776] hxs?
+[   12781] [&>_
+[   12812] m;]?
+[   12822] t>hxs?
+[   12838] O?z7
+[   12857] p7?D
+[   12871] ?m;]?
+[   12886] O?z7
+[   12896] hxs?
+[   12901] [&>_
+[   12958] O?z7
+[   12968] m;]?
+[   12980] hxs?
+[   13019] >I-0?
+[   13034] t>m;]
+[   13047] >I-0
+[   13052] I-0?
+[   13118] t>m;]
+[   13143] >hxs
+[   13173] [&>_
+[   13179] >hxs
+[   13293] [&>_
+[   13306] t>m;]
+[   13331] >I-0
+[   13352] I-0?
+[   13403] >hxs
+[   13438] t>m;]
+[   13451] >hxs
+[   13613] [&>m;]
+[   13639] ?I-0
+[   13672] m;]?
+[   13684] I-0?z7
+[   13732] hxs?
+[   13744] m;]?
+[   13749] [&>_
+[   13756] hxs?z7
+[   13799] >I-0
+[   13816] I-0?I-0?
+[   13849] [&>_
+[   13903] >m;]
+[   13921] [&>_
+[   14031] >I-0
+[   14040] I-0?
+[   14572] 333?
+[   14724] 333?
+[   18247] ?Current Map is %s
+[   18267] exec autoexec.cfg
+[   18286] loading autoexec.cfg
+[   18308] No autoexec.cfg found
+[   18331] autoexec.cfg
+[   18344] exec %s.cfg
+[   18357] Loading map.cfg for %s
+[   18381] %s.cfg
+[   18388] clients
+[   18396] graphics
+[   18405] sounds
+[   18412] collision map
+[   18426] WFA Version Mismatch.
+[   18449]   Client Version: %s.
+[   18471]  Server Version: %s.
+[   18493]  Update your client or tell the server admin to update the server.
+[   18560] 3.5b
+[   18565] wfversion
+[   18575] Client/Server game mismatch: %s/%s
+[   18610] baseq3-1
+[   18619] menu/art/font2_prop.tga
+[   18643] menu/art/font1_prop_glo.tga
+[   18671] menu/art/font1_prop.tga
+[   18695] white
+[   18701] gfx/2d/bigchars
+[   18717] ui/assets/sliderbutt_1.tga
+[   18744] ui/assets/slider2.tga
+[   18766] ui/assets/scrollbar_thumb.tga
+[   18796] ui/assets/scrollbar_arrow_right.tga
+[   18832] ui/assets/scrollbar_arrow_left.tga
+[   18867] ui/assets/scrollbar_arrow_up_a.tga
+[   18902] ui/assets/scrollbar_arrow_dwn_a.tga
+[   18938] ui/assets/scrollbar.tga
+[   18962] menu/art/fx_white
+[   18980] menu/art/fx_cyan
+[   18997] menu/art/fx_blue
+[   19014] menu/art/fx_teal
+[   19031] menu/art/fx_grn
+[   19047] menu/art/fx_yel
+[   19063] menu/art/fx_red
+[   19079] menu/art/fx_base
+[   19096] ui/assets/gradientbar2.tga
+[   19123] connecting
+[   19138] Spectator
+[   19148] %i/%i
+[   19154] Ready
+[   19163] models/players/razor/icon_blueassassin.tga
+[   19206] models/players/razor/icon_redassassin.tga
+[   19248] UI menu load time = %d milli seconds
+[   19286] loadmenu
+[   19295] ^1default menu file not found: ui/hud.txt, unable to continue!
+[   19359] ^3menu file not found: %s, using default
+[   19401] menudef
+[   19409] assetGlobalDef
+[   19424] ui/testhud.menu
+[   19440] shadowColor
+[   19452] shadowY
+[   19460] shadowX
+[   19468] fadeAmount
+[   19479] fadeCycle
+[   19489] fadeClamp
+[   19499] cursor
+[   19506] menuBuzzSound
+[   19520] itemFocusSound
+[   19535] menuExitSound
+[   19549] menuEnterSound
+[   19564] gradientbar
+[   19576] bigfont
+[   19584] smallFont
+[   19594] font
+[   19603] ^1menu file too large: %s is %i, max allowed is %i
+[   19654] ^1menu file not found: %s, using default
+[   19696] CG_ConfigString: bad index: %i
+[   19727] %s     
+[   19735] ^4((^7 %s ^4))^7     
+[   19757] ^1((^7 %s ^1))^7     
+[   19779] models/players/heads/janet/janet.md3
+[   19816] models/players/janet/upper.md3
+[   19847] models/players/janet/lower.md3
+[   19878] models/players/heads/james/james.md3
+[   19915] models/players/james/upper.md3
+[   19946] models/players/james/lower.md3
+[   19977] ui/assets/statusbar/flag_missing.tga
+[   20014] ui/assets/statusbar/flag_capture.tga
+[   20051] ui/assets/statusbar/flag_in_base.tga
+[   20088] ui/assets/selectcursor.tga
+[   20115] ui/assets/sizecursor.tga
+[   20140] menu/art/3_cursor2
+[   20159] ui/assets/escort.tga
+[   20180] ui/assets/retrieve.tga
+[   20203] ui/assets/statusbar/team_leader.tga
+[   20239] ui/assets/defend.tga
+[   20260] ui/assets/follow.tga
+[   20281] ui/assets/camp.tga
+[   20300] ui/assets/assault.tga
+[   20322] ui/assets/patrol.tga
+[   20347] bloodMark
+[   20357] wake
+[   20362] markShadow
+[   20373] gfx/damage/plasma_mrk
+[   20395] gfx/damage/hole_lg_mrk
+[   20418] gfx/damage/burn_med_mrk
+[   20442] gfx/damage/bullet_mrk
+[   20464] icons/iconr_red
+[   20480] models/powerups/armor/armor_red.md3
+[   20516] medal_headshot
+[   20531] medal_capture
+[   20545] medal_assist
+[   20558] medal_defend
+[   20571] medal_gauntlet
+[   20586] medal_excellent
+[   20602] medal_impressive
+[   20619] models/powerups/shield/shield.md3
+[   20653] ui/assets/statusbar/selectedhealth.tga
+[   20692] models/powerups/regen.md3
+[   20718] teleportEffect
+[   20733] models/misc/telep.md3
+[   20755] models/weaphits/boom01.md3
+[   20782] models/weaphits/ring02.md3
+[   20809] models/weaphits/bullet.md3
+[   20836] bloodExplosion
+[   20851] sprites/balloon3
+[   20868] models/gibs/brain.md3
+[   20890] models/gibs/skull.md3
+[   20912] models/gibs/leg.md3
+[   20932] models/gibs/intestine.md3
+[   20958] models/gibs/forearm.md3
+[   20982] models/gibs/foot.md3
+[   21003] models/gibs/fist.md3
+[   21024] models/gibs/chest.md3
+[   21046] models/gibs/arm.md3
+[   21066] models/gibs/abdomen.md3
+[   21090] models/weapons2/shells/s_shell.md3
+[   21125] models/weapons2/shells/m_shell.md3
+[   21160] icons/iconr_yellow
+[   21179] models/powerups/armor/armor_yel.md3
+[   21215] icons/iconp_blue
+[   21232] icons/iconp_red
+[   21248] icons/iconp_grey
+[   21265] gfx/2d/colorbar.tga
+[   21285] powerups/blueflag
+[   21303] sprites/foe
+[   21315] icons/iconf_blu3
+[   21332] icons/iconf_blu2
+[   21349] icons/iconf_blu1
+[   21366] icons/iconf_red3
+[   21383] icons/iconf_red2
+[   21400] icons/iconf_red1
+[   21417] models/flags/b_flag.md3
+[   21441] models/flags/r_flag.md3
+[   21465] icons/iconf_blu
+[   21481] icons/iconf_red
+[   21497] models/powerups/orb/b_orb.md3
+[   21527] models/powerups/orb/r_orb.md3
+[   21557] %s_particle2
+[   21570] %s_particle1
+[   21583] gfx/2d/particle8
+[   21600] gfx/2d/particle7
+[   21617] gfx/2d/particle6
+[   21634] gfx/2d/particle5
+[   21651] gfx/2d/particle4
+[   21668] gfx/2d/particle3
+[   21685] gfx/2d/particle2
+[   21702] gfx/2d/particle1
+[   21719] RainBow
+[   21727] GreenRing
+[   21737] BlueGradient
+[   21750] BrownRing
+[   21760] WhiteGradient
+[   21774] BrownDisc
+[   21784] BlueDiscWeak
+[   21797] BlueDisc
+[   21806] WhiteRing
+[   21816] colored_flare
+[   21830] soft_flare
+[   21841] default_flare
+[   21855] %s_flare2
+[   21865] %s_flare1
+[   21875] white_flare
+[   21887] powerups/onfire2
+[   21904] powerups/onfire
+[   21920] inGameVoteRed
+[   21934] inGameVoteBlue
+[   21949] inGameMenuGreen
+[   21965] inGameMenuRed
+[   21979] inGameMenuBlue
+[   21994] powerups/cloak_6
+[   22011] powerups/cloak_5
+[   22028] powerups/cloak_4
+[   22045] powerups/cloak_3
+[   22062] powerups/cloak_2
+[   22079] powerups/cloak_1
+[   22096] powerups/cloak
+[   22111] cloakedGrapple
+[   22126] powerups/frozen
+[   22142] powerups/kamikazeWeapon
+[   22166] powerups/kamikaze
+[   22184] models/specials/plague
+[   22207] GrappleCable
+[   22220] powerups/emp
+[   22233] blueradio
+[   22243] redradio
+[   22252] gfx/2d/legshot
+[   22267] gfx/2d/SRcross
+[   22282] gfx/2d/headshot
+[   22298] hasteSmokePuff
+[   22313] powerups/regen
+[   22328] powerups/invisibility
+[   22350] powerups/battleWeapon
+[   22372] powerups/battleSuit
+[   22392] powerups/quadWeapon
+[   22412] powerups/quad
+[   22426] icons/noammo
+[   22439] gfx/2d/backtile
+[   22455] gfx/2d/crosshairwfa%c
+[   22477] gfx/2d/select
+[   22491] gfx/misc/tracer
+[   22507] tracerCore
+[   22518] waterBubble
+[   22530] disconnected
+[   22543] lagometer
+[   22553] bloodTrail
+[   22564] sprites/plasma1
+[   22580] shotgunSmokePuff
+[   22597] smokePuffRagePro
+[   22614] smokePuff
+[   22624] gfx/2d/defer.tga
+[   22641] viewBloodBlend
+[   22656] menu/art/skill5.tga
+[   22676] menu/art/skill4.tga
+[   22696] menu/art/skill3.tga
+[   22716] menu/art/skill2.tga
+[   22736] menu/art/skill1.tga
+[   22756] game media
+[   22767] gfx/2d/numbers/minus_32b
+[   22792] gfx/2d/numbers/nine_32b
+[   22816] gfx/2d/numbers/eight_32b
+[   22841] gfx/2d/numbers/seven_32b
+[   22866] gfx/2d/numbers/six_32b
+[   22889] gfx/2d/numbers/five_32b
+[   22913] gfx/2d/numbers/four_32b
+[   22937] gfx/2d/numbers/three_32b
+[   22962] gfx/2d/numbers/two_32b
+[   22985] gfx/2d/numbers/one_32b
+[   23008] gfx/2d/numbers/zero_32b
+[   23032] models/specials/plague/plague.wav
+[   23066] sound/specials/onfire/onfire.wav
+[   23099] sound/weapons/dartgun/dart_hit.wav
+[   23134] sound/specials/jetpack/thrust.wav
+[   23168] sound/weapons/grenade/hgrenb2a.wav
+[   23203] sound/weapons/grenade/hgrenb1a.wav
+[   23238] sound/items/n_health.wav
+[   23263] sound/items/protect3.wav
+[   23288] sound/items/regen.wav
+[   23310] sound/weapons/plasma/plasmx1a.wav
+[   23344] sound/weapons/rocket/rocklx1a.wav
+[   23378] sound/weapons/railgun/railgf1a.wav
+[   23413] sound/weapons/machinegun/ric3.wav
+[   23447] sound/weapons/machinegun/ric2.wav
+[   23481] sound/weapons/machinegun/ric1.wav
+[   23515] sound/weapons/megachaingun/megaspinup.wav
+[   23557] sound/items/damage3.wav
+[   23581] sound/items/use_medkit.wav
+[   23608] sound/items/flight.wav
+[   23631] sound/player/footsteps/gravel%i.wav
+[   23667] sound/player/footsteps/sand%i.wav
+[   23701] sound/player/footsteps/grass%i.wav
+[   23736] sound/player/footsteps/snow%i.wav
+[   23770] sound/player/footsteps/clank%i.wav
+[   23805] sound/player/footsteps/splash%i.wav
+[   23841] sound/player/footsteps/energy%i.wav
+[   23877] sound/player/footsteps/mech%i.wav
+[   23911] sound/player/footsteps/flesh%i.wav
+[   23946] sound/player/footsteps/boot%i.wav
+[   23980] sound/player/footsteps/step%i.wav
+[   24014] sound/world/jumppad.wav
+[   24038] sound/feedback/headshot.wav
+[   24066] sound/player/watr_un.wav
+[   24091] sound/player/watr_out.wav
+[   24117] sound/player/watr_in.wav
+[   24142] sound/feedback/lostlead.wav
+[   24170] sound/feedback/tiedlead.wav
+[   24198] sound/feedback/takenlead.wav
+[   24227] sound/feedback/defense.wav
+[   24254] sound/feedback/assist.wav
+[   24280] sound/feedback/humiliation.wav
+[   24311] sound/feedback/denied.wav
+[   24337] sound/feedback/excellent.wav
+[   24366] sound/feedback/impressive.wav
+[   24396] sound/feedback/wfahit.wav
+[   24422] sound/player/land1.wav
+[   24445] sound/player/talk.wav
+[   24467] sound/weapons/noammo.wav
+[   24492] sound/items/respawn1.wav
+[   24517] sound/world/teleout.wav
+[   24541] sound/world/telein.wav
+[   24564] sound/player/gibimp3.wav
+[   24589] sound/player/gibimp2.wav
+[   24614] sound/player/gibimp1.wav
+[   24639] sound/player/gibsplt1.wav
+[   24665] sound/items/use_nothing.wav
+[   24693] sound/items/wearoff.wav
+[   24717] sound/weapons/change.wav
+[   24742] sound/weapons/machinegun/buletby1.wav
+[   24780] sound/teamplay/voc_enemy_1flag.wav
+[   24815] sound/teamplay/voc_team_1flag.wav
+[   24849] sound/feedback/voc_holyshit.wav
+[   24881] sound/teamplay/voc_you_flag.wav
+[   24913] sound/teamplay/voc_team_flag.wav
+[   24946] sound/teamplay/voc_enemy_flag.wav
+[   24980] sound/teamplay/voc_blue_returned.wav
+[   25017] sound/teamplay/voc_red_returned.wav
+[   25053] sound/teamplay/flagtaken_opponent.wav
+[   25091] sound/teamplay/flagtaken_yourteam.wav
+[   25129] sound/teamplay/flagreturn_opponent.wav
+[   25168] sound/teamplay/flagreturn_yourteam.wav
+[   25207] sound/teamplay/flagcapture_opponent.wav
+[   25247] sound/teamplay/voc_blue_scores.wav
+[   25282] sound/teamplay/voc_red_scores.wav
+[   25316] sound/feedback/hit_teammate.wav
+[   25348] sound/feedback/teamstied.wav
+[   25377] sound/feedback/blueleads.wav
+[   25406] sound/feedback/redleads.wav
+[   25434] sound/teamplay/flagcapture_yourteam.wav
+[   25474] sound/feedback/prepare.wav
+[   25501] sound/feedback/fight.wav
+[   25526] sound/feedback/one.wav
+[   25549] sound/feedback/two.wav
+[   25572] sound/feedback/three.wav
+[   25597] sound/feedback/3_frags.wav
+[   25624] sound/feedback/2_frags.wav
+[   25651] sound/feedback/1_frag.wav
+[   25677] sound/feedback/overtime.wav
+[   25705] sound/feedback/5_minute.wav
+[   25733] sound/feedback/1_minute.wav
+[   25765] PrecacheItem: %s has bad precache string
+[   25809] team_headmodel
+[   25824] team_model
+[   25835] headmodel
+[   25845] sarge
+[   25851] model
+[   25857] sv_running
+[   25868] cg_oldRocket
+[   25881] cg_oldPlasma
+[   25894] cg_oldRail
+[   25905] ui_bigFont
+[   25916] 0.25
+[   25921] ui_smallFont
+[   25934] cg_classConfigs
+[   25954] cg_trueBeam
+[   25966] cg_noProjectileTrail
+[   25989] pmove_msec
+[   26000] pmove_fixed
+[   26012] com_cameraMode
+[   26027] cg_smoothClients
+[   26044] cg_scorePlums
+[   26058] timescale
+[   26068] cg_timescaleFadeSpeed
+[   26090] cg_timescaleFadeEnd
+[   26113] cg_cameraOrbitDelay
+[   26133] cg_cameraOrbit
+[   26148] ui/hud.txt
+[   26159] cg_hudFiles
+[   26171] ui_recordSPDemoName
+[   26191] ui_recordSPDemo
+[   26207] g_enableBreath
+[   26222] g_enableDust
+[   26235] ui_singlePlayerActive
+[   26258] cg_currentSelectedPlayerName
+[   26287] cg_currentSelectedPlayer
+[   26312] Stroggs
+[   26320] g_blueteam
+[   26331] Pagans
+[   26338] g_redteam
+[   26348] g_synchronousClients
+[   26369] com_blood
+[   26379] cl_paused
+[   26389] com_buildScript
+[   26405] cg_noPrecache
+[   26419] cg_wfdebug
+[   26430] cg_teamChatsOnly
+[   26447] cg_drawFriend
+[   26461] cg_stats
+[   26470] teamoverlay
+[   26482] cg_drawTeamOverlay
+[   26501] cg_deferPlayers
+[   26517] cg_predictItems
+[   26533] cg_teamChatLength
+[   26555] cg_teamChatY
+[   26572] cg_teamChatX
+[   26585] cg_teamChatHeight
+[   26603] 3000
+[   26608] cg_teamChatTime
+[   26624] cg_thirdPerson
+[   26639] cg_thirdPersonAngle
+[   26662] cg_thirdPersonRange
+[   26682] cg_tracerlength
+[   26698] cg_tracerwidth
+[   26713] cg_tracerchance
+[   26729] cg_footsteps
+[   26742] cg_showmiss
+[   26754] cg_noplayeranims
+[   26771] cg_nopredict
+[   26784] cg_errordecay
+[   26798] cg_debugevents
+[   26813] cg_debugposition
+[   26830] cg_debuganim
+[   26843] cg_animspeed
+[   26860] cg_swingSpeed
+[   26874] cg_bobroll
+[   26885] cg_bobpitch
+[   26897] cg_bobup
+[   26906] 0.005
+[   26912] cg_runroll
+[   26923] 0.002
+[   26929] cg_runpitch
+[   26943] cg_centertime
+[   26957] cg_gunZ
+[   26965] cg_gunY
+[   26973] cg_gunX
+[   26981] cg_drawTimeLimit
+[   26998] cg_hidevotedisplay
+[   27017] cg_showparticles
+[   27034] cg_endGameStats
+[   27050] cg_showRocketTrail
+[   27069] cg_autoMenus
+[   27084] cg_radioSettings
+[   27101] cg_showMegaTrail
+[   27122] cg_railTrailTime
+[   27139] cg_lagometer
+[   27152] cg_marks
+[   27161] cg_simpleItems
+[   27176] 2500
+[   27181] cg_brassTime
+[   27194] cg_crosshairY
+[   27208] cg_crosshairX
+[   27222] cg_crosshairHealth
+[   27244] cg_crosshairSize
+[   27261] cg_drawRewards
+[   27276] cg_drawCrosshairNames
+[   27300] cg_colorCrosshair
+[   27320] cg_drawCrosshair
+[   27337] cg_drawAttacker
+[   27353] cg_drawAmmoWarning
+[   27372] cg_drawIcons
+[   27385] cg_draw3dIcons
+[   27400] cg_drawSnapshot
+[   27416] cg_drawFPS
+[   27427] cg_drawTimer
+[   27440] cg_drawStatus
+[   27454] cg_draw2D
+[   27464] cg_gibs
+[   27472] cg_shadows
+[   27487] cg_stereoSeparation
+[   27511] cg_viewsize
+[   27523] cg_drawcam
+[   27534] cg_camfov
+[   27547] cg_fov
+[   27554] cg_matchLagNotify
+[   27572] cg_flares
+[   27586] cg_zoomSpeed
+[   27599] cg_zoomFast
+[   27611] 10.0
+[   27616] cg_zoomfov
+[   27627] cg_drawGun
+[   27640] cg_autoswitch
+[   27656] cg_ignore
+[   27666] vmMain: unknown command %i
+[   27693] class
+[   27699] teamtask
+[   27708] stats
+[   27714] teamvote
+[   27723] callteamvote
+[   27736] vote
+[   27741] callvote
+[   27750] setviewpos
+[   27761] addbot
+[   27768] levelshot
+[   27778] follow
+[   27785] team
+[   27790] noclip
+[   27797] notarget
+[   27810] give
+[   27815] tell
+[   27820] say_team
+[   27833] kill
+[   27838] vstr %s-
+[   27848] ^2ALIASING^7: Sorry, too many held buttons
+[   27892] vstr %s+
+[   27902] Unable to assign new alias, all alias slots used.
+[   27956] debugsun
+[   27965] lastweapon
+[   27976] drugmenu
+[   27985] alias
+[   27991] assassinstrathelp
+[   28009] assassinweaphelp
+[   28026] assassingenhelp
+[   28042] assassinhelp
+[   28055] sniperstrathelp
+[   28071] sniperweaphelp
+[   28086] snipergenhelp
+[   28100] sniperhelp
+[   28111] gunnerstrathelp
+[   28127] gunnerweaphelp
+[   28142] gunnergenhelp
+[   28156] gunnerhelp
+[   28167] arsoniststrathelp
+[   28185] arsonistweaphelp
+[   28202] arsonistgenhelp
+[   28218] arsonisthelp
+[   28231] cyborgstrathelp
+[   28247] cyborgweaphelp
+[   28262] cyborggenhelp
+[   28276] cyborghelp
+[   28287] marinestrathelp
+[   28303] marineweaphelp
+[   28318] marinegenhelp
+[   28332] marinehelp
+[   28343] engineerstrathelp
+[   28361] engineerweaphelp
+[   28378] engineergenhelp
+[   28394] engineerhelp
+[   28407] nursestrathelp
+[   28422] nurseweaphelp
+[   28436] nursegenhelp
+[   28449] nursehelp
+[   28459] reconstrathelp
+[   28474] reconweaphelp
+[   28488] recongenhelp
+[   28501] reconhelp
+[   28511] classhelp
+[   28521] versioninfo
+[   28533] helpmenu
+[   28542] disguisemenu
+[   28555] reportmenu
+[   28566] defensemenu
+[   28578] offensemenu
+[   28590] radiomenu
+[   28600] classmenu
+[   28610] changeclass
+[   28622] teammenu
+[   28631] changeteam
+[   28642] autodrug
+[   28651] autospecial
+[   28663] special
+[   28671] loaddeferred
+[   28684] startOrbit
+[   28695] scoresUp
+[   28704] scoresDown
+[   28715] spLose
+[   28722] spWin
+[   28728] taskSuicide
+[   28740] prevTeamMember
+[   28755] nextTeamMember
+[   28770] loadhud
+[   28778] tcmd
+[   28783] tell_attacker
+[   28797] tell_target
+[   28809] weapon
+[   28816] weapprev
+[   28825] weapnext
+[   28834] sizedown
+[   28843] sizeup
+[   28850] -adjcam
+[   28858] +adjcam
+[   28866] -zoom
+[   28872] +zoom
+[   28878] -scores
+[   28886] +scores
+[   28894] viewpos
+[   28902] prevskin
+[   28911] nextskin
+[   28920] prevframe
+[   28930] nextframe
+[   28940] testmodel
+[   28950] testgun
+[   28960] developer
+[   28970] tell %i suicide
+[   28986] tell %i %s
+[   28997] YOU LOSE...
+[   29009] YOU WIN!
+[   29022] cg_thirdPersonRange
+[   29044] cg_thirdPersonAngle
+[   29066] cg_thirdPerson
+[   29084] cg_cameraOrbitDelay
+[   29106] cg_cameraOrbit
+[   29121] ui/hud.txt
+[   29132] cg_hudFiles
+[   29144] score
+[   29150] (%i %i %i) : %i
+[   29170] cg_viewsize
+[   29182] gc %i %i
+[   29192] CameraHud
+[   29202] CG_DrawActive: Undefined stereoView
+[   29238] cl_conXOffset
+[   29252] voiceMenu
+[   29262] Starts in: %i
+[   29277] Command Point
+[   29291] Capture the Flag
+[   29308] Team Deathmatch
+[   29324] Free For All
+[   29337] %s vs %s
+[   29346] Waiting for players
+[   29366] LOW AMMO WARNING
+[   29383] OUT OF AMMO
+[   29395] Press JUMP to stop following
+[   29424] score_menu
+[   29435] teamscore_menu
+[   29450] TEAMVOTE(%i):%s yes:%i no:%i
+[   29479] No voting allowed
+[   29497] ^7Yes(F1):^2%i^7 No(F2):^1%i^7
+[   29528] %s : ^5(^7%i^5)^7
+[   29546] use the TEAM menu to play
+[   29572] waiting to play
+[   29588] SPECTATOR
+[   29598] Armor: %d  Ammo: %d
+[   29618] %s's Level %d Sentry Gun
+[   29646] %s's Decoy
+[   29657] Armor: %3i  %s: %3i
+[   29677] Health: %3i  Armor: %3i
+[   29705] Cells
+[   29711] Slugs
+[   29717] Fuel
+[   29722] Rockets
+[   29730] Grenades
+[   29739] Shells
+[   29746] Bullets
+[   29754] None
+[   29763] gfx/2d/net.tga
+[   29778] Connection Interrupted
+[   29801] x%1.1f
+[   29811] The game will start in %i seconds.
+[   29848] cg_drawTimer
+[   29861] %3i %3i
+[   29869] unknown
+[   29877] %ifps
+[   29883] time:%i snap:%i cmd:%i
+[   29908] %i:%i%i
+[   29916] %i:%i%i(%i)
+[   29928] %i:%i%i(%i)[%i]
+[   29944] %i:%i%i(No Respawns)
+[   29965] OverTime
+[   29974] models/players/razor/icon_blueassassin.tga
+[   30017] models/players/razor/icon_redassassin.tga
+[   30059] models/players/razor/head_blueassassin.skin
+[   30103] models/players/razor/head_redassassin.skin
+[   30146] models/players/razor/head.md3
+[   30176] CG_MakeExplosion: msec = %i
+[   30204] Bad entity type: %i
+[   30225] Bad entity type in SkyPortal: %i
+[   30259] r_fastsky
+[   30269] CG_InterpoateEntityPosition: cg.nextSnap == NULL
+[   30318] models/weapons2/wfgrenade/magnotron
+[   30354] models/weapons2/wfgrenade/blueturret.md3
+[   30395] models/weapons2/wfgrenade/redturret.md3
+[   30435] team_CTF_blueflag
+[   30453] team_CTF_redflag
+[   30470] Bad item index %i on entity
+[   30498] Wall Hack somewhere else please.
+[   30531] say I am a cheater trying to Wall_Hack.
+[   30572] Unknown event: %i
+[   30590] UNKNOWN
+[   30599] EV_THROW_DEBRIS
+[   30616] EV_FLAGCAP_BLUE
+[   30633] EV_FLAGCAP_RED
+[   30649] EV_PLASMABOMB_EXPLODE
+[   30672] EV_DEBUG_LINE
+[   30687] EV_STOPLOOPINGSOUND
+[   30708] EV_GIB_FROZEN_PLAYER
+[   30730] EV_GIB_PLAYER
+[   30745] sound/specials/kamikaze/kami_cntdwn.wav
+[   30785] EV_POWERUP_KAMI
+[   30802] EV_POWERUP_REGEN
+[   30820] EV_POWERUP_BATTLESUIT
+[   30843] EV_POWERUP_QUAD
+[   30860] EV_OBITUARY
+[   30873] *death%i.wav
+[   30886] EV_DEATHx
+[   30897] EV_PAIN
+[   30906] EV_GLOBAL_TEAM_SOUND
+[   30928] EV_GLOBAL_SOUND
+[   30945] EV_GENERAL_SOUND
+[   30963] EV_SUPERSHOTGUN
+[   30980] EV_BULLET_TRACER
+[   30998] EV_MEGACHAIN_HIT_FLESH
+[   31022] EV_MEGACHAIN_HIT_WALL
+[   31045] EV_BULLET_HIT_FLESH
+[   31066] EV_BULLET_HIT_WALL
+[   31086] EV_IONFUSERTRAIL
+[   31104] EV_HYPERTRAIL
+[   31119] EV_TURRETTRAIL
+[   31135] EV_RAILTRAIL
+[   31149] EV_MISSILE_MISS_METAL
+[   31172] EV_MISSILE_MISS
+[   31189] EV_MISSILE_HIT
+[   31205] EV_SCOREPLUM
+[   31219] EV_GRENADE_BOUNCE
+[   31238] EV_ITEM_RESPAWN
+[   31255] EV_ITEM_POP
+[   31268] EV_PLAYER_TELEPORT_OUT
+[   31292] EV_PLAYER_TELEPORT_IN
+[   31315] EV_USE_ITEM14
+[   31330] EV_USE_ITEM13
+[   31345] EV_USE_ITEM12
+[   31360] EV_USE_ITEM11
+[   31375] EV_USE_ITEM10
+[   31390] EV_USE_ITEM9
+[   31404] EV_USE_ITEM8
+[   31418] EV_USE_ITEM7
+[   31432] EV_USE_ITEM6
+[   31446] EV_USE_ITEM5
+[   31460] EV_USE_ITEM4
+[   31474] EV_USE_ITEM3
+[   31488] EV_USE_ITEM2
+[   31502] EV_USE_ITEM1
+[   31516] EV_USE_ITEM0
+[   31530] EV_ALTFIRE_WEAPON
+[   31549] EV_FIRE_WEAPON
+[   31565] EV_CHANGE_WEAPON
+[   31583] EV_NOAMMO
+[   31594] EV_GLOBAL_ITEM_PICKUP
+[   31617] EV_ITEM_PICKUP
+[   31633] *gasp.wav
+[   31643] EV_WATER_CLEAR
+[   31659] EV_WATER_UNDER
+[   31675] EV_WATER_LEAVE
+[   31691] EV_WATER_TOUCH
+[   31707] *taunt.wav
+[   31718] EV_TAUNT
+[   31728] EV_JUMP
+[   31737] *jump1.wav
+[   31748] EV_JUMP_PAD
+[   31761] EV_STEP
+[   31770] *fall1.wav
+[   31781] EV_FALL_FAR
+[   31794] EV_FALL_MEDIUM
+[   31810] EV_FALL_SHORT
+[   31825] EV_SWIM
+[   31834] EV_FOOTWADE
+[   31847] EV_FOOTSPLASH
+[   31862] EV_FOOTSTEP_GRAVEL
+[   31882] EV_FOOTSTEP_SAND
+[   31900] EV_FOOTSTEP_GRASS
+[   31919] EV_FOOTSTEP_SNOW
+[   31937] EV_FOOTSTEP_METAL
+[   31956] EV_FOOTSTEP
+[   31969] ZEROEVENT
+[   31980] ent:%3i  event:%3i 
+[   32001] *pain100_1.wav
+[   32016] *pain75_1.wav
+[   32030] *pain50_1.wav
+[   32044] *pain25_1.wav
+[   32058] Use %s
+[   32065] menuactive blue %s
+[   32084] menuactive red %s
+[   32102] helpmenu
+[   32112] Sorry, that class is not available right now.
+[   32159] changeclass
+[   32176] %s died.
+[   32186] %s %s %s%s
+[   32198] was killed by
+[   32212] 's dart
+[   32220] was poisoned by
+[   32236] 's personal space
+[   32254] tried to invade
+[   32270] 's BFG
+[   32277] was knifed by
+[   32291] was electrocuted by
+[   32311] was railed by
+[   32325] 's Light
+[   32338] caught flak from
+[   32355] 's Turret Grenade
+[   32373] was plugged by
+[   32388] 's Napalm Grenade
+[   32406] was fried by
+[   32419] 's Goodyear Grenade
+[   32439] 's Magnotron Grenade
+[   32460] was sucked into
+[   32476] 's Pipe Bomb
+[   32489] fell for
+[   32498] 's Proximity Grenade
+[   32519] swallowed
+[   32529] 's Plasmabomb
+[   32543] 's Homing Missile
+[   32561] 's Sentry Gun Rocket
+[   32582] was liquidated by
+[   32600] 's Sentry Gun
+[   32614] was laid low by
+[   32630] 's Flames
+[   32640] was immolated by
+[   32657] 's Flamethrower
+[   32673] was broiled by
+[   32688] was frozen to death by
+[   32711] was frozen by
+[   32725] 's Plasmagun
+[   32738] was melted by
+[   32752] 's Napalm Rocket
+[   32769] was too close to
+[   32786] 's Sentry Killer
+[   32803] intercepted
+[   32815] almost dodged
+[   32829] 's Rocket
+[   32843] didn't see
+[   32854] 's Handgrenade
+[   32869] caught
+[   32876] 's Shrapnel Grenade
+[   32896] was shredded by
+[   32912] 's Grenade
+[   32923] was popped by
+[   32937] 's Flachette Gun
+[   32954] was aerated by
+[   32969] 's Super Shotgun
+[   32986] was gunned down by
+[   33005] was cored by
+[   33018] was blasted by
+[   33033] was assassinated by
+[   33053] 's Uzi
+[   33060] swallowed a burst from
+[   33083] was chewed up by
+[   33100] 's Kamikaze run
+[   33116] didn't survive
+[   33131] had his legs blown out from under him by
+[   33172] 's head was blown off by
+[   33197] was sniped by
+[   33211] 's plague.
+[   33222] fell prey to
+[   33235] 's minigun.
+[   33247] got torn up by
+[   33262] was pummeled by
+[   33278] was caught by
+[   33292] noname
+[   33299] You fragged %s
+[   33314] You fragged %s
+[   33329] %s place with %i
+[   33346] %s %s.
+[   33354] killed himself
+[   33369] killed itself
+[   33383] killed herself
+[   33398] should have used a smaller gun
+[   33429] immolated himself
+[   33447] immolated itself
+[   33464] immolated herself
+[   33482] burned himself
+[   33497] burned itself
+[   33511] burned herself
+[   33526] melted himself
+[   33541] melted itself
+[   33555] melted herself
+[   33570] has been EXECUTED for being a LOSER and holding the flag for more than 2 minutes
+[   33651] blew himself up
+[   33667] blew itself up
+[   33682] blew herself up
+[   33698] tripped on his own grenade
+[   33725] tripped on its own grenade
+[   33752] tripped on her own grenade
+[   33779] was in the wrong place
+[   33802] does a back flip into the lava
+[   33833] melted
+[   33840] sank like a rock
+[   33857] was squished
+[   33870] cratered
+[   33879] suicides
+[   33893] CG_Obituary: target out of range
+[   33926] %s%s
+[   33931] %ith
+[   33936] %ird
+[   33941] %ind
+[   33946] %ist
+[   33951] 13th
+[   33956] 12th
+[   33961] 11th
+[   33966] ^33rd^7
+[   33974] ^12nd^7
+[   33982] ^41st^7
+[   33991] Tied for 
+[   34004] weaponsfactoryarena.com
+[   34028] %i Control Points
+[   34046] %i Captures
+[   34058] Capture Limit
+[   34072] capturelimit
+[   34085] %i Frags
+[   34094] Frag Limit
+[   34105] fraglimit
+[   34115] %i Minutes
+[   34126] Time Limit
+[   34137] timelimit
+[   34147] Unknown Gametype
+[   34164] Command Point
+[   34178] Capture The Flag
+[   34195] Team Deathmatch
+[   34211] Tournament
+[   34222] Single Player
+[   34236] Free For All
+[   34249] Cheats Enabled
+[   34264] sv_cheats
+[   34274] Pure Server
+[   34286] sv_pure
+[   34294] sv_hostname
+[   34306] sv_running
+[   34317] Awaiting snapshot...
+[   34338] Loading... %s
+[   34352] 3.5b
+[   34360] WFA Version
+[   34372] menu/art/unknownmap
+[   34392] levelshots/%s.tga
+[   34410] mapname
+[   34419] ui/assets/load_light
+[   34440] ui/assets/done_load_light
+[   34466] sound/player/announce/%s.wav
+[   34497] sarge
+[   34503] models/players/characters/%s/icon_%s.tga
+[   34544] models/players/%s/icon_%s.tga
+[   34574] default
+[   34582] model
+[   34588] Bad leType: %i
+[   34603] models/weaphits/empwave.md3
+[   34631] models/specials/plasmabomb/blueplasmacore.md3
+[   34677] models/specials/plasmabomb/blueplasmawave.md3
+[   34723] models/specials/plasmabomb/redplasmacore.md3
+[   34768] models/specials/plasmabomb/redplasmawave.md3
+[   34813] CG_FreeLocalEntity: not active
+[   34844] CG_BloodPool pshader == ZERO!
+[   34875] CG_OilSlickRevove NULL id
+[   34902] CG_Particle_OilSlick == ZERO!
+[   34933] CG_Particle_OilParticle == ZERO!
+[   34967] CG_Particle_Bleed pshader == ZERO!
+[   35003] CG_ParticleImpactSmokePuff pshader == ZERO!
+[   35048] CG_ParticleExplosion: unknown animation string: %s
+[   35100] CG_ParticleExplosion: animStr is probably an index rather than a string
+[   35172] CG_ParticleSmoke == ZERO!
+[   35199] CG_ParticleSnow pshader == ZERO!
+[   35233] CG_ParticleSnowFlurry pshader == ZERO!
+[   35273] %s%i
+[   35278] explode1
+[   35287] CG_ImpactMark called with <= 0 radius
+[   35325] CG_FreeLocalEntity: not active
+[   35356] %i ResetPlayerEntity yaw=%i
+[   35385] tag_head
+[   35394] tag_torso
+[   35404] Bad clientNum on player entity
+[   35435] Wall Hack somewhere else please.
+[   35468] say I am a cheater trying to Wall_Hack.
+[   35509] Bad player movement angle
+[   35535] Clamp lf->frameTime
+[   35556] Anim: %i
+[   35566] Bad animation number: %i
+[   35591] Memory is low.  Using deferred model.
+[   35630] headmodel
+[   35640] hmodel
+[   35647] model
+[   35653] g_blueteam
+[   35664] g_redteam
+[   35693] skill
+[   35707] CG_SetDeferredClientInfo: no valid clients!
+[   35752] sound/player/%s/%s
+[   35771] tag_flag
+[   35780] DEFAULT_MODEL (%s) failed to register
+[   35818] sarge
+[   35824] CG_RegisterClientModelname( %s, %s, %s, %s %s ) failed
+[   35883] icon
+[   35888] Failed to load animation file %s
+[   35922] models/players/characters/%s/animation.cfg
+[   35965] models/players/%s/animation.cfg
+[   35997] CG Failed to load skin file: %s : %s, %s : %s
+[   36044] Pagans
+[   36051] Stroggs
+[   36063] CG Failed to load skin file: %s : %s : %s, %s : %s
+[   36115] CG Failed to load model file %s
+[   36148] models/players/%s/head.md3
+[   36175] models/players/heads/%s/%s.md3
+[   36206] models/players/characters/%s/upper.md3
+[   36245] models/players/%s/upper.md3
+[   36273] Failed to load model file %s
+[   36303] models/players/characters/%s/lower.md3
+[   36342] models/players/%s/lower.md3
+[   36370] Head skin load failure: %s
+[   36398] head
+[   36403] Torso skin load failure: %s
+[   36432] upper
+[   36438] Leg skin load failure: %s
+[   36465] skin
+[   36470] lower
+[   36476] models/players/%s%s/%s/%s_%s.%s
+[   36508] models/players/%s%s/%s/%s%s_%s.%s
+[   36542] heads/
+[   36549] characters/
+[   36561] models/players/%s%s/%s_%s.%s
+[   36590] models/players/%s%s/%s%s_%s.%s
+[   36621] models/players/%s%s/%s_%s_%s.%s
+[   36653] models/players/%s%s/%s%s_%s_%s.%s
+[   36691] blue
+[   36696] Error parsing animation file: %s
+[   36729] unknown token '%s' is %s
+[   36755] fixedtorso
+[   36766] fixedlegs
+[   36780] headoffset
+[   36791] Bad footsteps parm in %s: %s
+[   36821] energy
+[   36828] mech
+[   36833] flesh
+[   36839] boot
+[   36844] normal
+[   36851] default
+[   36859] footsteps
+[   36869] File %s too long
+[   36887] Unknown custom sound: %s
+[   36913] *taunt.wav
+[   36924] *fall1.wav
+[   36935] *drown.wav
+[   36946] *gasp.wav
+[   36956] *falling1.wav
+[   36970] *pain100_1.wav
+[   36985] *pain75_1.wav
+[   36999] *pain50_1.wav
+[   37013] *pain25_1.wav
+[   37027] *jump1.wav
+[   37038] *death3.wav
+[   37050] *death2.wav
+[   37062] *death1.wav
+[   37076] Over Time
+[   37086] WARNING: changed predicted event
+[   37120] say I am a cheater trying to use shownormals.
+[   37169] r_showNormals must be set to 0.
+[   37202] r_shownormals
+[   37216] WARNING: double event
+[   37239] WARNING: dropped event
+[   37263] not moved
+[   37274] [%i : %i] 
+[   37285] Double prediction decay: %f
+[   37314] Prediction miss: %f
+[   37335] prediction error
+[   37353] PredictionTeleport
+[   37378] pmove_msec
+[   37389] exceeded PACKET_BACKUP on commands
+[   37425] Blue Team
+[   37435] Red Team
+[   37444] %i:%i%i
+[   37452] Scoreboard
+[   37463] score
+[   37469] READY
+[   37475] %5i %4i %4i %s
+[   37490]  SPECT %3i %4i %s
+[   37508]  connecting    %s
+[   37526] %i/%i
+[   37535] Bad score->client: %i
+[   37560] Unknown client game command: %s
+[   37593] clientLevelShot
+[   37609] loaddeferred
+[   37622] remapShader
+[   37634] map_restart
+[   37646] tinfo
+[   37652] mapvotemenu
+[   37664] mapvotes
+[   37673] scores
+[   37684] cg_thirdPersonRange
+[   37706] cloakthirdperson
+[   37723] sendconsolecmd
+[   37742] Flag Defenses: %i, Killed Flag Carriers: %i, PowerPlayer Rating: %.2f, Player Rank: %i, Most Valuable Player: %s
+[   37856] Dmg Done: %i, Dmg Taken: %i, Flag Touches: %i, Flag Captures: %i, Flag Assists: %i
+[   37940] Time Played: %i, Kills: %i, Deaths: %i, Suicides: %i
+[   37994] Stats for %s on %s
+[   38014] statprint
+[   38024] statinfo
+[   38036] nursedrug
+[   38046] cameraavail
+[   38058] specactive
+[   38069] flash
+[   38075] disguise
+[   38084] usecamera
+[   38094] playervoted
+[   38106] votetarget
+[   38117] votetitle
+[   38127] nototal
+[   38135] yestotal
+[   38144] respawnsleft
+[   38157] respawntime
+[   38169] updatecloak
+[   38181] teamradio
+[   38191] radio
+[   38197] tchat
+[   38207] chat
+[   38212] print
+[   38226] cg_thirdPerson
+[   38241] set g_synchronousclients 1 ; record %s 
+[   38282] ui_matchStartTime
+[   38300] FIGHT!
+[   38307] CG_MapRestart
+[   38328] g_blueTeam
+[   38339] g_redTeam
+[   38349] maps/%s.bsp
+[   38361] mapname
+[   38369] g_wf_warmup
+[   38381] g_forceTeamBalance
+[   38400] g_mapCount
+[   38411] g_theNextMap
+[   38424] sv_maxclients
+[   38438] g_matchLimits
+[   38452] overtimelimit
+[   38466] timelimit
+[   38476] capturelimit
+[   38489] fraglimit
+[   38499] teamflags
+[   38509] wfflags
+[   38517] dmflags
+[   38528] g_gametype
+[   38539] cl_currentServerAddress
+[   38566] followflagcarrier
+[   38584] returnflag
+[   38595] followme
+[   38604] camp
+[   38609] patrol
+[   38616] defendflag
+[   38627] defend
+[   38634] offense
+[   38642] getflag
+[   38650] CG_ProcessSnapshots: cg.nextSnap->serverTime <= cg.time
+[   38706] CG_ProcessSnapshots: cg.snap == NULL
+[   38743] CG_ProcessSnapshots: Server time went backwards
+[   38791] CG_ProcessSnapshots: n < cg.latestSnapshotNum
+[   38837] WARNING: CG_ReadNextSnapshot: way out of range, %i > %i
+[   38893] CG_TransitionSnapshot: NULL cg.nextSnap
+[   38933] CG_TransitionSnapshot: NULL cg.snap
+[   38969] cg.clientFrame:%i
+[   38988] Your r_lightmap was set to 0.
+[   39019] say CHEAT NOTICE: My r_lightmap was set to 1.
+[   39066] r_lightmap
+[   39077] Your r_singleshader was set to 0.
+[   39112] say CHEAT NOTICE: My r_singleshader was set to 1.
+[   39163] r_singleshader
+[   39178] Your cl_timenudge was set to 100 because it was set too high.
+[   39241] say CHEAT NOTICE: My CL_timenudge was set higher than 100.
+[   39301] -100
+[   39306] Your cl_timenudge was set to -100 because it was set too low.
+[   39369] say CHEAT NOTICE: My CL_timenudge was set lower than -100.
+[   39429] cl_timenudge
+[   39445] Your snaps was set to 60 because it was set too high.
+[   39500] say CHEAT NOTICE: My snaps was set higher than 60.
+[   39552] Your snaps was set to 20 because it was set too low.
+[   39606] say CHEAT NOTICE: My snaps was set lower than 20.
+[   39657] snaps
+[   39666] Your cl_maxpackets was set to 20 because it was set too low.
+[   39728] say CHEAT NOTICE: My CL_MAXPACKETS was set lower than 20.
+[   39787] cl_maxpackets
+[   39801] Your com_maxfps was set to 30 because it was set too low.
+[   39860] say CHEAT NOTICE: My COM_MAXFPS was set lower than 30.
+[   39916] com_maxfps
+[   39927] vid_restart
+[   39940] Your cg_bobup was set to 0 because it was set too low.
+[   39996] say CHEAT NOTICE: My cg_bobup was set lower than 0.
+[   40051] Developer may only be used when cheats are enabled.
+[   40104] developer
+[   40117] timescale
+[   40134] cg_viewsize
+[   40146] skin %i
+[   40155] frame %i
+[   40165] Can't register model
+[   40188] explode1
+[   40197] CG_FireWeapon: ent->weapon >= WF_NUM_WEAPONS_SLOTS
+[   40248] menuactive blue %s
+[   40267] menuactive red %s
+[   40285] helpmenu
+[   40295] Sorry, that class is not available right now.
+[   40342] changeclass
+[   40359] tag_flash
+[   40369] tag_barrel
+[   40380] tag_weapon
+[   40391] models/weapons2/wfgrenade/magnotron
+[   40427] You must be on the ground to fire the MegaChaingun.
+[   40480] CG_RegisterItemVisuals: itemNum %d out of range [0-%d]
+[   40535] empExplosion
+[   40548] sound/weapons/dartgun/dart_fire.wav
+[   40584] models/weapons2/dartgun/dart.md3
+[   40617] models/weaphits/bfg.md3
+[   40641] bfgExplosion
+[   40654] sound/weapons/bfg/bfg_fire.wav
+[   40685] sound/weapons/bfg/bfg_hum.wav
+[   40715] railCore
+[   40724] railExplosion
+[   40738] sound/weapons/railgun/railgf1a.wav
+[   40773] railDisc
+[   40782] plasmaExplosion
+[   40798] sound/weapons/plasma/hyprbf1a.wav
+[   40832] sound/weapons/plasma/lasfly.wav
+[   40864] sound/weapons/grenade/grenlf1a.wav
+[   40899] models/weapons2/wfgrenade/pgrenade.md3
+[   40938] models/weapons2/wfgrenade/turret.md3
+[   40975] sound/weapons/change.wav
+[   41000] models/weapons2/wfgrenade/goodyear.md3
+[   41039] models/weapons2/wfgrenade/longgrenade.md3
+[   41081] models/weapons2/wfgrenade/detmine.md3
+[   41119] models/weapons2/wfgrenade/proxmine.md3
+[   41158] grenadeExplosion
+[   41175] sound/weapons/noammo.wav
+[   41200] models/ammo/grenade1.md3
+[   41225] models/wfammo/napalmrocket.md3
+[   41256] models/wfammo/sentrykiller.md3
+[   41287] sound/weapons/rocket/rocklf1a.wav
+[   41321] sound/weapons/rocket/rockfly.wav
+[   41354] models/ammo/rocket/rocket.md3
+[   41384] sound/weapons/flamethrower/ft_hit3.wav
+[   41423] sound/weapons/flamethrower/ft_hit2.wav
+[   41462] sound/weapons/flamethrower/ft_hit.wav
+[   41500] rocketExplosion
+[   41516] sound/weapons/flamethrower/ft_fire.wav
+[   41555] sound/weapons/flamethrower/ft_stream.wav
+[   41596] sound/weapons/flamethrower/ft_hum.wav
+[   41634] models/weapons2/flachettegun/flachettegun.wav
+[   41680] sound/weapons/shotgun/sshotf1b.wav
+[   41715] IonFuserCore
+[   41728] IonFuserDisc
+[   41741] models/weapons2/ionfuser/ionfuser.wav
+[   41779] hyperCore
+[   41789] hyperDisc
+[   41799] hyperExplosion
+[   41814] sound/weapons/hyperblaster/hyperblaster.wav
+[   41858] sound/weapons/railgun/rg_hum.wav
+[   41891] sound/weapons/uzi/uzi.wav
+[   41917] sound/weapons/pistol/pistol.wav
+[   41949] sound/weapons/megachaingun/megagf4b.wav
+[   41989] sound/weapons/megachaingun/megagf3b.wav
+[   42029] sound/weapons/megachaingun/megagf2b.wav
+[   42069] sound/weapons/megachaingun/megagf1b.wav
+[   42109] sound/weapons/sniperrifle/srfire.wav
+[   42146] bulletExplosion
+[   42162] sound/weapons/machinegun/machgf4b.wav
+[   42200] sound/weapons/machinegun/machgf3b.wav
+[   42238] sound/weapons/machinegun/machgf2b.wav
+[   42276] sound/weapons/machinegun/machgf1b.wav
+[   42314] sound/weapons/grapple/grpull.wav
+[   42347] models/weapons2/grapple/hook.md3
+[   42380] sound/weapons/lightning/lg_hit3.wav
+[   42416] sound/weapons/lightning/lg_hit2.wav
+[   42452] sound/weapons/lightning/lg_hit.wav
+[   42487] models/weaphits/crackle.md3
+[   42515] lightningBoltBlue
+[   42533] lightningBoltRed
+[   42550] lightningBoltNew
+[   42567] sound/weapons/lightning/lg_fire.wav
+[   42603] sound/weapons/lightning/lg_hum.wav
+[   42638] sound/weapons/melee/fsthum.wav
+[   42669] sound/weapons/melee/fstatck.wav
+[   42701] sound/weapons/melee/fstrun.wav
+[   42732] models/weapons2/shotgun/shotgun_hand.md3
+[   42773] _hand.md3
+[   42783] _barrel.md3
+[   42795] _flash.md3
+[   42806] Couldn't find weapon %i
+[   42830] sound/weapons/grapple/grhang.wav
+[   42867] %i:stepped
+[   42879] %i:bend can't step
+[   42900] %%% PmoveSingle Weapon 0 Bug Caught %%%
+[   42941] %%% PM_Weapon Weapon 0 Bug Caught %%%
+[   42980] %i:Land
+[   42989] %i:steep
+[   42999] %i:kickoff
+[   43011] %i:lift
+[   43020] %i:allsolid
+[   43036] (null)
+[   43044] EV_TAUNT
+[   43053] EV_STOPLOOPINGSOUND
+[   43073] EV_DEBUG_LINE
+[   43087] EV_SCOREPLUM
+[   43100] EV_GIB_FROZEN_PLAYER
+[   43121] EV_GIB_PLAYER
+[   43135] EV_POWERUP_REGEN
+[   43152] EV_POWERUP_BATTLESUIT
+[   43174] EV_POWERUP_QUAD
+[   43190] EV_OBITUARY
+[   43202] EV_DEATH3
+[   43212] EV_DEATH2
+[   43222] EV_DEATH1
+[   43232] EV_PAIN
+[   43240] EV_BULLET
+[   43250] EV_SHOTGUN
+[   43261] EV_RAILTRAIL
+[   43274] EV_MISSILE_MISS_METAL
+[   43296] EV_MISSILE_MISS
+[   43312] EV_MISSILE_HIT
+[   43327] EV_BULLET_HIT_WALL
+[   43346] EV_BULLET_HIT_FLESH
+[   43366] EV_GLOBAL_TEAM_SOUND
+[   43387] EV_GLOBAL_SOUND
+[   43403] EV_GENERAL_SOUND
+[   43420] EV_GRENADE_BOUNCE
+[   43438] EV_PLAYER_TELEPORT_OUT
+[   43461] EV_PLAYER_TELEPORT_IN
+[   43483] EV_ITEM_POP
+[   43495] EV_ITEM_RESPAWN
+[   43511] EV_USE_ITEM15
+[   43525] EV_USE_ITEM14
+[   43539] EV_USE_ITEM13
+[   43553] EV_USE_ITEM12
+[   43567] EV_USE_ITEM11
+[   43581] EV_USE_ITEM10
+[   43595] EV_USE_ITEM9
+[   43608] EV_USE_ITEM8
+[   43621] EV_USE_ITEM7
+[   43634] EV_USE_ITEM6
+[   43647] EV_USE_ITEM5
+[   43660] EV_USE_ITEM4
+[   43673] EV_USE_ITEM3
+[   43686] EV_USE_ITEM2
+[   43699] EV_USE_ITEM1
+[   43712] EV_USE_ITEM0
+[   43725] EV_FIRE_WEAPON
+[   43740] EV_CHANGE_WEAPON
+[   43757] EV_NOAMMO
+[   43767] EV_GLOBAL_ITEM_PICKUP
+[   43789] EV_ITEM_PICKUP
+[   43804] EV_WATER_CLEAR
+[   43819] EV_WATER_UNDER
+[   43834] EV_WATER_LEAVE
+[   43849] EV_WATER_TOUCH
+[   43864] EV_JUMP
+[   43872] EV_JUMP_PAD
+[   43884] EV_FALL_FAR
+[   43896] EV_FALL_MEDIUM
+[   43911] EV_FALL_SHORT
+[   43925] EV_STEP_16
+[   43936] EV_STEP_12
+[   43947] EV_STEP_8
+[   43957] EV_STEP_4
+[   43967] EV_SWIM
+[   43975] EV_FOOTWADE
+[   43987] EV_FOOTSPLASH
+[   44001] EV_FOOTSTEP_GRAVEL
+[   44020] EV_FOOTSTEP_SAND
+[   44037] EV_FOOTSTEP_GRASS
+[   44055] EV_FOOTSTEP_SNOW
+[   44072] EV_FOOTSTEP_METAL
+[   44090] EV_FOOTSTEP
+[   44102] EV_NONE
+[   44110] BG_EvaluateTrajectoryDelta: unknown trType: %i
+[   44157] BG_EvaluateTrajectory: unknown trType: %i
+[   44199] BG_CanItemBeGrabbed: IT_BAD
+[   44227] BG_CanItemBeGrabbed: index out of range
+[   44267] not found name %s
+[   44286] HoldableItem not found
+[   44309] Plague
+[   44316] item_plague
+[   44328] EMP Grenade
+[   44340] weapon_empgrenade
+[   44358] DartGun
+[   44366] icons/iconw_dartgun
+[   44386] models/weapons2/dartgun/dartgun.md3
+[   44422] weapon_dartlauncher
+[   44442] Knife
+[   44448] icons/iconw_knife
+[   44466] models/weapons2/knife/knife.md3
+[   44498] weapon_knife
+[   44511] Shrapnel Grenade
+[   44528] weapon_shrapnelgrenade
+[   44551] Pipe Bomb
+[   44561] models/weapons2/wfgrenade/detmine.md3
+[   44599] weapon_pipebombgrenade
+[   44622] Napalm Mine
+[   44634] weapon_napalmgrenade
+[   44655] Plague Grenade
+[   44670] icons/iconw_plague
+[   44689] models/weapons2/wfgrenade/w_pgrenade.md3
+[   44730] weapon_plaguegrenade
+[   44751] Flash Grenade
+[   44765] icons/iconw_flashgrenade
+[   44790] weapon_flashgrenade
+[   44810] Hand Grenade
+[   44823] icons/iconw_handgrenade
+[   44847] models/weapons2/wfgrenade/handgrenade.md3
+[   44889] weapon_handgrenade
+[   44908] Turret Grenade
+[   44923] icons/iconw_turret
+[   44942] models/weapons2/wfgrenade/turret.md3
+[   44979] weapon_turretgrenade
+[   45000] GoodYear Grenade
+[   45017] icons/iconw_goodyear
+[   45038] models/weapons2/wfgrenade/w_goodyear.md3
+[   45079] weapon_goodyeargrenade
+[   45102] Magnotron Grenade
+[   45120] icons/iconw_magnotron
+[   45142] models/weapons2/wfgrenade/w_longgrenade.md3
+[   45186] weapon_magnotrongrenade
+[   45210] Proximity Mine
+[   45225] icons/iconw_proxmine
+[   45246] models/weapons2/wfgrenade/proxmine.md3
+[   45285] weapon_proximitygrenade
+[   45313] item_emp
+[   45322] sound/specials/kamikaze/kami_cntdwn.wav
+[   45362] Kamikaze
+[   45371] icons/kamikaze
+[   45386] item_kami
+[   45396] Burst into Flames
+[   45414] item_onfire
+[   45426] Cloaking Device
+[   45442] item_cloak
+[   45457] icons/iconw_uzi
+[   45473] models/weapons2/uzi/uzi.md3
+[   45501] weapon_uzi
+[   45512] Freeze Gun
+[   45523] weapon_freezegun
+[   45540] FlameThrower
+[   45553] icons/iconw_flamethrower
+[   45578] models/weapons2/flamethrower/flamethrower.md3
+[   45624] weapon_flamethrower
+[   45644] Sentry Killer
+[   45658] weapon_sentrykiller
+[   45678] Napalm Launcher
+[   45694] icons/iconw_napalmlauncher
+[   45721] weapon_napalmlauncher
+[   45743] Flachette Gun
+[   45757] icons/iconw_flachettegun
+[   45782] models/weapons2/flachettegun/flachettegun.md3
+[   45828] weapon_flachettegun
+[   45848] Shotgun
+[   45856] icons/iconw_singleshotgun
+[   45882] models/weapons2/singleshotgun/singleshotgun.md3
+[   45930] weapon_singleshotgun
+[   45951] Hyperblaster
+[   45964] icons/iconw_hyperblaster
+[   45989] models/weapons2/hyperblaster/hyperblaster.md3
+[   46035] weapon_hyperblaster
+[   46055] Pistol
+[   46062] icons/iconw_pistol
+[   46081] models/weapons2/pistol/pistol.md3
+[   46115] weapon_pistol
+[   46129] Mega ChainGun
+[   46143] icons/iconw_megachaingun
+[   46168] models/weapons2/megachaingun/megachaingun.md3
+[   46214] weapon_megachaingun
+[   46234] SniperRifle
+[   46246] icons/iconw_sniperrifle
+[   46270] models/weapons2/sniperrifle/sniperrifle.md3
+[   46314] weapon_sniperrifle
+[   46333] Antidote
+[   46342] item_antidote
+[   46356] Ammo Pack
+[   46366] icons/icon_ammopack
+[   46386] models/mapobjects/ammopack/ammopack.md3
+[   46426] item_pack
+[   46436] sound/feedback/flagcap_blu.wav sound/feedback/flagtk_blu.wav sound/feedback/flagret_blu.wav
+[   46528] Blue Flag
+[   46538] icons/iconf_blu1
+[   46555] models/flags/b_flag.md3
+[   46579] sound/feedback/flagtk_blu.wav
+[   46609] team_CTF_blueflag
+[   46627] sound/feedback/flagcap_red.wav sound/feedback/flagtk_red.wav sound/feedback/flagret_red.wav
+[   46719] Red Flag
+[   46728] icons/iconf_red1
+[   46745] models/flags/r_flag.md3
+[   46769] sound/feedback/flagtk_red.wav
+[   46799] team_CTF_redflag
+[   46816] Flight
+[   46823] icons/flight
+[   46836] models/powerups/instant/flight_ring.md3
+[   46876] models/powerups/instant/flight.md3
+[   46911] sound/items/flight.wav
+[   46934] item_flight
+[   46946] sound/items/regen.wav
+[   46968] Regeneration
+[   46981] icons/regen
+[   46993] models/powerups/instant/regen_ring.md3
+[   47032] models/powerups/instant/regen.md3
+[   47066] sound/items/regeneration.wav
+[   47095] item_regen
+[   47106] Frozen
+[   47113] item_frozen
+[   47125] Invisibility
+[   47138] icons/invis
+[   47150] models/powerups/instant/invis_ring.md3
+[   47189] models/powerups/instant/invis.md3
+[   47223] sound/items/invisibility.wav
+[   47252] item_invis
+[   47263] Speed
+[   47269] icons/haste
+[   47281] models/powerups/instant/haste_ring.md3
+[   47320] models/powerups/instant/haste.md3
+[   47354] sound/items/haste.wav
+[   47376] item_haste
+[   47387] sound/items/airout.wav sound/items/protect3.wav
+[   47435] Rebreather
+[   47446] icons/envirosuit
+[   47463] models/powerups/instant/enviro_ring.md3
+[   47503] models/powerups/instant/enviro.md3
+[   47538] sound/items/protect.wav
+[   47562] item_enviro
+[   47574] sound/items/damage2.wav sound/items/damage3.wav
+[   47622] Quad Damage
+[   47634] icons/quad
+[   47645] models/powerups/instant/quad_ring.md3
+[   47683] models/powerups/instant/quad.md3
+[   47716] sound/items/quaddamage.wav
+[   47743] item_quad
+[   47753] sound/items/use_medkit.wav
+[   47780] Medkit
+[   47787] icons/medkit
+[   47800] models/powerups/holdable/medkit_sphere.md3
+[   47843] models/powerups/holdable/medkit.md3
+[   47879] holdable_medkit
+[   47895] Personal Teleporter
+[   47915] icons/teleporter
+[   47932] models/powerups/holdable/teleporter.md3
+[   47972] sound/items/holdable.wav
+[   47997] holdable_teleporter
+[   48021] icons/icona_bfg
+[   48037] models/powerups/ammo/bfgam.md3
+[   48068] ammo_bfg
+[   48077] Slugs
+[   48083] icons/icona_railgun
+[   48103] models/powerups/ammo/railgunam.md3
+[   48138] ammo_slugs
+[   48149] Rockets
+[   48157] icons/icona_rocket
+[   48176] models/powerups/ammo/rocketam.md3
+[   48210] ammo_rockets
+[   48223] Lightning
+[   48233] icons/icona_lightning
+[   48255] models/powerups/ammo/lightningam.md3
+[   48292] ammo_lightning
+[   48307] Cells
+[   48313] icons/icona_plasma
+[   48332] models/powerups/ammo/plasmaam.md3
+[   48366] ammo_cells
+[   48377] Grenades
+[   48386] icons/icona_grenade
+[   48406] models/powerups/ammo/grenadeam.md3
+[   48441] ammo_grenades
+[   48455] Bullets
+[   48463] icons/icona_machinegun
+[   48486] models/powerups/ammo/machinegunam.md3
+[   48524] ammo_bullets
+[   48537] Shells
+[   48544] icons/icona_shotgun
+[   48564] models/powerups/ammo/shotgunam.md3
+[   48599] sound/misc/am_pkup.wav
+[   48622] ammo_shells
+[   48634] Grappling Hook
+[   48649] icons/iconw_grapple
+[   48669] models/weapons2/grapple/grapple.md3
+[   48705] weapon_grapplinghook
+[   48726] BFG10K
+[   48733] icons/iconw_bfg
+[   48749] models/weapons2/bfg/bfg.md3
+[   48777] weapon_bfg
+[   48788] Plasma Gun
+[   48799] icons/iconw_plasma
+[   48818] models/weapons2/plasma/plasma.md3
+[   48852] weapon_plasmagun
+[   48869] IonFuser
+[   48878] Railgun
+[   48886] icons/iconw_railgun
+[   48906] models/weapons2/railgun/railgun.md3
+[   48942] weapon_railgun
+[   48957] Lightning Gun
+[   48971] icons/iconw_lightning
+[   48993] models/weapons2/lightning/lightning.md3
+[   49033] weapon_lightning
+[   49050] Rocket Launcher
+[   49066] icons/iconw_rocket
+[   49085] models/weapons2/rocketl/rocketl.md3
+[   49121] weapon_rocketlauncher
+[   49143] sound/weapons/grenade/hgrenb1a.wav sound/weapons/grenade/hgrenb2a.wav
+[   49213] Grenade Launcher
+[   49230] icons/iconw_grenade
+[   49250] models/weapons2/grenadel/grenadel.md3
+[   49288] weapon_grenadelauncher
+[   49311] Minigun
+[   49319] icons/iconw_machinegun
+[   49342] models/weapons2/machinegun/machinegun.md3
+[   49384] weapon_machinegun
+[   49402] SuperShotgun
+[   49415] icons/iconw_shotgun
+[   49435] models/weapons2/shotgun/shotgun.md3
+[   49471] weapon_shotgun
+[   49486] Gauntlet
+[   49495] icons/iconw_gauntlet
+[   49516] models/weapons2/gauntlet/gauntlet.md3
+[   49554] sound/misc/w_pkup.wav
+[   49576] weapon_gauntlet
+[   49592] Mega Health
+[   49604] icons/iconh_mega
+[   49621] models/powerups/health/mega_sphere.md3
+[   49660] models/powerups/health/mega_cross.md3
+[   49698] sound/items/m_health.wav
+[   49723] item_health_mega
+[   49740] 50 Health
+[   49750] icons/iconh_red
+[   49766] models/powerups/health/large_sphere.md3
+[   49806] models/powerups/health/large_cross.md3
+[   49845] sound/items/l_health.wav
+[   49870] item_health_large
+[   49888] 25 Health
+[   49898] icons/iconh_yellow
+[   49917] models/powerups/health/medium_sphere.md3
+[   49958] models/powerups/health/medium_cross.md3
+[   49998] sound/items/n_health.wav
+[   50023] item_health
+[   50035] 5 Health
+[   50044] icons/iconh_green
+[   50062] models/powerups/health/small_sphere.md3
+[   50102] models/powerups/health/small_cross.md3
+[   50141] sound/items/s_health.wav
+[   50166] item_health_small
+[   50184] Heavy Armor
+[   50196] icons/iconr_red
+[   50212] models/powerups/armor/armor_red.md3
+[   50248] sound/misc/ar3_pkup.wav
+[   50272] item_armor_body
+[   50288] Armor
+[   50294] icons/iconr_yellow
+[   50313] models/powerups/armor/armor_yel.md3
+[   50349] sound/misc/ar2_pkup.wav
+[   50373] item_armor_combat
+[   50391] Armor Shard
+[   50403] icons/iconr_shard
+[   50421] models/powerups/armor/shard_sphere.md3
+[   50460] models/powerups/armor/shard.md3
+[   50492] sound/misc/ar1_pkup.wav
+[   50516] item_armor_shard
+[   50536] BIG Info string length exceeded
+[   50569] Info string length exceeded
+[   50598] \%s\%s
+[   50605] Can't use keys or values with a "
+[   50640] Can't use keys or values with a semicolon
+[   50683] Can't use keys or values with a \
+[   50718] Info_SetValueForKey: oversize infostring
+[   50759] Info_RemoveKey_Big: oversize infostring
+[   50799] Info_RemoveKey: oversize infostring
+[   50835] Info_ValueForKey: oversize infostring
+[   50874] Com_sprintf: overflow of %i in %i
+[   50909] Com_sprintf: overflowed bigbuffer
+[   50943] Q_strcat: already overflowed
+[   50972] Q_strncpyz: destsize < 1
+[   50997] Q_strncpyz: NULL src
+[   51018] Q_strncpyz: NULL dest
+[   51044] MatchToken: %s != %s
+[   51065] WARNING: %s, line %d: %s
+[   51091] ERROR: %s, line %d: %s
+[   51118] %s%s
+[   51123] Disguise
+[   51132] disguisemenu
+[   51145] Cloak
+[   51151] cloak
+[   51157] assassin
+[   51166] razor
+[   51172] Assassin
+[   51181] sniper
+[   51188] bitterman
+[   51198] Sniper
+[   51205] Laser Defense
+[   51219] laserd
+[   51226] gunner
+[   51233] major
+[   51239] Gunner
+[   51246] arsonist
+[   51255] visor
+[   51261] Arsonist
+[   51270] Defuse Plasma
+[   51284] defuse
+[   51291] Long Plasmabomb
+[   51307] Plasmabomb long
+[   51323] Med Plasmabomb
+[   51338] Plasmabomb medium
+[   51356] Short Plasmabomb
+[   51373] Plasmabomb short
+[   51390] Kamikaze
+[   51399] kamikaze
+[   51408] Cyborg
+[   51415] marine
+[   51422] ranger
+[   51429] Marine
+[   51436] Alarm
+[   51442] alarm
+[   51448] Supply Depot
+[   51461] supplydepot
+[   51473] Upgrade Sentry
+[   51488] sentry upgrade
+[   51503] Sentry On/Off
+[   51517] sentry
+[   51524] engineer
+[   51533] sarge
+[   51539] Engineer
+[   51548] Injection Menu
+[   51563] drugmenu
+[   51572] Medical Depot
+[   51586] meddepot
+[   51595] nurse
+[   51601] mynx
+[   51606] Nurse
+[   51612] Camera
+[   51619] spycam
+[   51626] Create Decoy
+[   51639] decoy
+[   51645] recon
+[   51651] slash
+[   51657] Recon
+[   51663] keel
+[   51668] cyborg
+[   51676] tag_flash2
+[   51687] tag_flash
+[   51697] models/specials/sentrygun/sentrygun_flash1.md3
+[   51744] tag_wall
+[   51753] tag_sentry
+[   51764] models/specials/sentrygun/bluesentry
+[   51801] models/specials/sentrygun/redsentry
+[   51837] models/specials/sentrygun/sentrystand.md3
+[   51879] sound/weapons/rocket/rockfly.wav
+[   51912] bluePlasmaBombExplosion
+[   51936] redPlasmaBombExplosion
+[   51959] models/specials/plasmabomb/blueplasmabomb.md3
+[   52005] models/specials/plasmabomb/redplasmabomb.md3
+[   52050] beamlarge
+[   52060] beamsmall
+[   52074] DEBUG: Illegal sound directory
+[   52106] /music
+[   52113] /sound
+[   52120] music
+[   52126] sound
+[   52132] blue
+[   52144] Player Stats for %s
+[   52164] %s is lagging.
+[   52179] DebugSun Yaw is %f, Pitch is %f
+[   52212] You can only use this command when cheats are enabled.
+[   52268] setdrug 7
+[   52278] setdrug 6
+[   52288] setdrug 5
+[   52298] setdrug 4
+[   52308] setdrug 3
+[   52318] setdrug 2
+[   52328] setdrug 1
+[   52338] Injection Menu
+[   52353] Only Nurses can administer drugs.
+[   52387] Next Map:%s
+[   52399] mvote %d
+[   52408] disguisemenu
+[   52421] disguise %s
+[   52434] Disguise Menu
+[   52448] Only assassins can disguise themselves.
+[   52488] wfteamplay %s/s_neg.wav Negative!
+[   52522] Negative!
+[   52532] wfteamplay %s/s_affirm.wav Affirmative!
+[   52572] Affirmative!
+[   52585] wfteamplay %s/o_sniper.wav WARNING: Snipers in Midfield!
+[   52642] Kill Snipers!
+[   52656] wfteamplay %s/d_spy.wav WARNING: Assassin spotted!
+[   52707] Assassin Seen!
+[   52722] wfteamplay %s/s_%s.wav Reporting For Duty!
+[   52765] Report For Duty
+[   52781] wfdradio %s/d_water.wav INCOMING: Water
+[   52821] Inc. Water
+[   52832] wfdradio %s/d_balcony.wav INCOMING: Balcony
+[   52876] Inc. Balcony
+[   52889] wfdradio %s/d_ramp.wav INCOMING: Ramp
+[   52927] Inc. Ramp
+[   52937] wfdradio %s/d_elevator.wav INCOMING: Elevator
+[   52983] Inc. Elevator
+[   52997] wfteamplay %s/d_need.wav We Need More Defense!
+[   53044] Need More Def!
+[   53059] wfdradio %s/d_net.wav Defensive Network Set!
+[   53104] Defense Set!
+[   53117] wfdradio %s/d_secured.wav Flagroom Is Secure!
+[   53163] Flag Rm. Secure
+[   53179] wfteamplay %s/d_danger.wav Flag In Danger!
+[   53222] Flag In Danger!
+[   53238] wfdradio %s/d_on.wav %s On Defense!
+[   53274] On Defense!
+[   53286] Defense Comm
+[   53299] wforadio %s/s_%s.wav At Meeting Point!
+[   53338] At Meeting Pt!
+[   53353] wforadio %s/s_patrol.wav %s On Patrol!
+[   53392] On Patrol!
+[   53403] wforadio %s/o_flag.wav Enemy Flag Unprotected!
+[   53450] Flag Exposed!
+[   53464] wforadio %s/o_net.wav Enemy Defenses Are Down!
+[   53511] Enemy Def Down!
+[   53527] wforadio %s/o_escort.wav Have Flag, Need Escort!
+[   53576] Have Flag!
+[   53587] wforadio %s/o_strike.wav Launching Offensive Strike!
+[   53640] Off. Strike!
+[   53653] wforadio %s/o_attack.wav Attack Now!
+[   53690] Attack Now!
+[   53702] wforadio %s/o_on.wav %s On Offense!
+[   53738] On Offense!
+[   53750] Offense Comm
+[   53763] reportmenu
+[   53774] Report Comm
+[   53786] defensemenu
+[   53798] Defensive Comm
+[   53813] offensemenu
+[   53825] Offensive Comm
+[   53840] Radio Menu
+[   53851] Class Menu
+[   53862] You must pick a team before you can chose a class.
+[   53914] team spectator
+[   53929] Team Spectator
+[   53944] helpmenu
+[   53953] Online Help
+[   53965] Team Menu
+[   53975] You must stop chasing another player before you can join the game.
+[   54043] depotdrug 7
+[   54055] BioSphere
+[   54065] depotdrug 6
+[   54077] Armor
+[   54083] depotdrug 5
+[   54095] Damage
+[   54102] depotdrug 4
+[   54114] Speed
+[   54120] depotdrug 3
+[   54132] Jump
+[   54137] depotdrug 2
+[   54149] Resistance
+[   54160] depotdrug 1
+[   54172] Regeneration
+[   54185] Med-Depot Menu
+[   54203] Specials Menu
+[   54217] sound/menu/menu_down.wav
+[   54242] sound/menu/menu_up.wav
+[   54265] sound/menu/menu_open.wav
+[   54290] sound/menu/menu_close.wav
+[   54316] ^2Time to vote ^5%i, Please Select A Map
+[   54357] %s.^1[^7%s^1]^3 %s
+[   54430] BackSpace to Exit
+[   54448] Use ENTER To Select
+[   54468] Use [   ] To Scroll
+[   54488] %d. %s
+[   54495] 0. Exit Menu
+[   54508] Press ENTER or 0 To Exit
+[   54533] M.V.P.: [%i] %s  Rating: %.2f
+[   54563] Player Rank: 
+[   54577] PowerPlayer Rating: 
+[   54598] Suicides: 
+[   54609] Flag Carriers Killed: 
+[   54632] Defenses Per Capture: 
+[   54655] Flag Assists: 
+[   54670] Touches Per Capture: 
+[   54692] Flag Defenses: 
+[   54708] Touches Per Minute: 
+[   54729] Flag Touches: 
+[   54744] Captures Per Minute: 
+[   54766] Flag Captures: 
+[   54782] %.1f
+[   54787] Kills Per Minute: 
+[   54806] Damage Received: 
+[   54824] Damage Per Minute: 
+[   54844] Damage Dealt: 
+[   54859] Damage Dealt/Taken: 
+[   54880] Deaths To Enemies: 
+[   54900] %.2f
+[   54907] Kill/Death Ratio: 
+[   54929] Enemy Kills: 
+[   54943] voteMenu8
+[   54953] voteMenu7
+[   54963] voteMenu6
+[   54973] voteMenu5
+[   54983] voteMenu4
+[   54993] voteMenu3
+[   55003] voteMenu2
+[   55013] voteMenu1
+[   55023] assassin will hide, ambush, and then repeat.        
+[   55076] to withstand an attack from any other class.  A good
+[   55129] confusion.  Assassins should not expect to be able  
+[   55182] a defender or making a grab for the flag in the     
+[   55235] defense and can help during an attack by taking out 
+[   55288] give your teammates intelligence reports on flag    
+[   55341] sneak in to the enemy flagroom.  Once there you can 
+[   55394] This class should spend most of its time trying to  
+[   55447] patient players will be able to use this class well.
+[   55500] The Assassin is a stealth class.  Only the most     
+[   55553] used directly behind an enemy to assassinate them.  
+[   55606] ineffective on proximity hits.  The knife can be    
+[   55659] Assassins have 2 main weapons, a pistol and an uzi. 
+[   55712] enemy players with his knife makes him feared.      
+[   55765] surprise on his side.  His ability to assassinate   
+[   55818] make 95% of kills by ambush with the advantage of   
+[   55871] far less armor and speed.  The assassin needs to    
+[   55924] has the same light weapons loadout as a Recon but   
+[   55977] invisible.  The assassin is not a combat class.  He 
+[   56030] enemy and to cloak, rendering himself almost totally
+[   56083] possesses the ability to disguise himself as the    
+[   56136] specializes in covert movements and deception.  He  
+[   56189] The Assassin is a master of stealth.  This class    
+[   56242] the power of the rifle and speed of the railgun.    
+[   56295] snipers MUST learn to switch weapons fluidly between
+[   56348] where to find him, making him a sitting duck.  Good 
+[   56401] sniper holes in-between kills or his enemy will know
+[   56454] his base.  Its important for the sniper to change   
+[   56507] midfield and snipe enemy players as they run towards
+[   56560] will want to find several hiding places near the    
+[   56613] backup on flagroom assaults.  Usually the sniper    
+[   56666] on defense but he can definately be found providing 
+[   56719] The Sniper is roaming class.  His main strength is  
+[   56772] allow full movement and still packs a decent punch. 
+[   56825] of choice for raids, dueling, and chasing.  It will 
+[   56878] using the rifle.  The railgun is the sniper's weapon
+[   56931] concentration to use.  The sniper can only walk when
+[   56984] downside to this weapon is that it takes a lot of   
+[   57037] and a single shot to the head will kill anyone.  The
+[   57090] easily kill most classes with two hits to the body  
+[   57143] rifle is large-bore weapon of destruction.   It can 
+[   57196] sniperrifle and the versatile railgun.  The sniper- 
+[   57249] The Sniper has two main weapons.  He has the deadly 
+[   57302] while using the sniper rifle.                       
+[   57355] for everyone because of the limits to his mobility  
+[   57408] lines of fire in the midfield.  The sniper is not   
+[   57461] patience, timing, and stealth to setup ambushes and 
+[   57514] The sniper is a very high skill class requiring     
+[   57567] accurate and he lives or dies on his personal aim.  
+[   57620] master of long range death.  His weapons are very   
+[   57673] for their lethality as the sniper.  The sniper is a 
+[   57726] rewarding one to master.  Few classes are as feared 
+[   57779] The Sniper is a difficult class to play but a very  
+[   57832] both gone from the flagroom.                        
+[   57885] of times that both gunners (or other defenders) are 
+[   57938] gunners alternate ammo runs to minimize the number  
+[   57991] You also need to watch your ammo level.  The best   
+[   58044] give them some protection from attacking enemies.   
+[   58097] important to pick positions for your lasers that    
+[   58150] are laser placement and ammo awareness.  Its very   
+[   58203] most important skills for a gunner (aside from aim) 
+[   58256] should always be the protection of the flag.  The   
+[   58309] The Gunner is a defensive class.  Her main concern  
+[   58362] fires fairly quickly but allows the gunner to move. 
+[   58415] move.  The chaingun is a lighter weapon that still  
+[   58468] must plant her feet to fight the recoil and cannnot 
+[   58521] the gunner. When using the megachaingun the gunner  
+[   58574] time.  It also tends to push the target away from   
+[   58627] a huge amount of damage in a very short period of   
+[   58680] load of ammunition in under 15 seconds.  It delivers
+[   58733] gun is a massive weapon that can run through a full 
+[   58786] chaingun and the standard chaingun.  The megachain- 
+[   58839] The Gunner has two main weapons.  She has the mega- 
+[   58892] gunner can be used on offense- but not very well.   
+[   58945] can afford to let her opponents come to her.  The   
+[   58998] defense because she need not move very quickly and  
+[   59051] these reasons she is mostly commonly used for flag  
+[   59104] is the slowest moving class in the game.  For all   
+[   59157] runs out of ammo extremely quickly.  In addition she
+[   59210] she is immobilized due to the massive recoil and she
+[   59263] destruction.  Unfortunately when using this weapon  
+[   59316] Her megachaingun is a devastating weapon of mass    
+[   59369] The Gunner is the backbone of any flagroom defense. 
+[   59422] damage.  He can also freeze fleeing flagrunners.    
+[   59475] drop back a bit and let the fire do additional      
+[   59528] walking classes.  Once he sets them on fire he can  
+[   59581] should be looking for enemy cyborgs and other       
+[   59634] enemies with his flamethrower.  In particular he    
+[   59687] the inside of his base looking to engage incoming   
+[   59740] with his napalm launcher.  Mainly he should patrol  
+[   59793] although he CAN support an attack from long range   
+[   59846] not quite good enough to join most flagroom assaults
+[   59899] The Arsonist is a patrolling class.  His armor is   
+[   59952] immobilize an enemy for several seconds if it hits. 
+[   60005] his freezegun.  This weapon fires slowly but will   
+[   60058] its blast radius on fire.  The last weapon is the   
+[   60111] does decent impact damage but also sets enemies in  
+[   60164] other flame weapon is the napalm launcher... it     
+[   60217] the flamethrower is no longer hitting the enemy. The
+[   60270] will continue to burn for several seconds even after
+[   60323] flame damage and sets his target on fire.  The fire 
+[   60376] is a short range stream of fire that does massive   
+[   60429] Arsonists have three main weapons.  His Flamethrower
+[   60482] their targets unexpectedly at close range.          
+[   60535] arsonists quickly adopt guerilla tactics and ambush 
+[   60588] the flagroom directly like a Marine or Cyborg.  Good
+[   60641] napalm but his armor is not good enough to assault  
+[   60694] an attack and saturate the enemy flagroom with      
+[   60747] ineffective during the assault.  He can also join   
+[   60800] room entirely or weakening them enough that they are
+[   60853] stopping walking classes from making it to the flag 
+[   60906] purpose in Weapons Factory is to patrol his base    
+[   60959] The Arsonist is a fairly versitile class.  His main 
+[   61012] the static defenses and enemy defenders as possible.
+[   61065] and blows himself up, hopefully taking out as many  
+[   61118] able to penetrate the flagroom he drops a plasmabomb
+[   61171] SentryKillers at enemy sentries.  Once he has been  
+[   61224] Recons.  As he approaches the flagroom he fires his 
+[   61277] Generally a cyborg will attack ahead of Marines and 
+[   61330] kamikaze attack runs at the enemy flagroom defenses.
+[   61383] typical cyborg will spend most of the game making   
+[   61436] the glory of the capture should look elsewhere.  The
+[   61489] The Cyborg is a very selfless class.  Those seeking 
+[   61542] on his way to the enemy flagroom.                   
+[   61595] quickly dispatch enemies that get too close to him  
+[   61648] an upclose and personal weapon allowing him to very 
+[   61701] distance exploding on impact.  His lightning gun is 
+[   61754] a short distance, bouncing around corners or a huge 
+[   61807] general purpose weapon capable of launching grenades
+[   61860] amount of damage.  His grenade launcher is a good   
+[   61913] rocket that tracks sentryguns and does a massive    
+[   61966] is used to destory sentryguns.  It fires a huge slow
+[   62019] The Cyborg has three main weapons.  His SentryKiller
+[   62072] that decimates an enemy flagroom and its defenders. 
+[   62125] then blows himself up in a spectacular explosion    
+[   62178] into a flagroom, drops a viscious plasmabomb, and   
+[   62231] attempt to grab the flag.  Instead he usually rushes
+[   62284] cyborg usually does not live long enough to make an 
+[   62337] destroying enemy sentryguns and static defenses.  A 
+[   62390] an engineer's worst nightmare- being optimized for  
+[   62443] juggernaut smashing through enemy defenses.  He is  
+[   62496] purpose in Weapons Factory is to be an offensive    
+[   62549] The Cyborg is a suicide flagroom bomber.  His main  
+[   62602] is very important to be flexible as a marine.       
+[   62655] sentryguns in the flagroom before engaging fully. It
+[   62708] enemies in to the line of sight of the gunners and  
+[   62761] very important for the marine to move around drawing
+[   62814] positions to defend the flag.  When on defense its  
+[   62867] agent keeping his turrets and proximity grenades in 
+[   62920] the flag.  On defense a marine needs to be a roving 
+[   62973] and recons to crack the enemy defense and flee with 
+[   63026] offense needs to coordinate his attacks with cyborgs
+[   63079] The Marine is the backbone of any team.  A marine on
+[   63132] range and then explode doing fairly strong damage.  
+[   63185] lay on the ground waiting for an enemy to enter its 
+[   63238] that enter its range.  The Marine's proxy grenades  
+[   63291] the air firing rail slugs at passing enemy players  
+[   63344] The Marine also has turret grenades which hover in  
+[   63397] that fires extremely quickly but does low damage.   
+[   63450] and high damage.  The Hyperblaster is a chase weapon
+[   63503] most common weapon used because of its blast radius 
+[   63556] and the Hyperblaster.  The Rocket Launcher is the   
+[   63609] The Marine has two main weapons, the Rocket Launcher
+[   63662] best class for new players because of these reasons.
+[   63715] prevailing battlefield conditions.  This class the  
+[   63768] rapidly redeploy to either role as necessary based  
+[   63821] defense.  The mobility of his grapple allows him to 
+[   63874] him the ability to be a strong asset in a flagroom  
+[   63927] flagroom.  His turrets and proximity grenades give  
+[   63980] protection and firepower needed to assault an enemy 
+[   64033] On offense his armor and rocket launcher provide all
+[   64086] The Marine can be found performing almost any role. 
+[   64139] The Marine is the Weapons Factory swiss army-knife. 
+[   64192] flag-defenders fully stocked with ammo and armor.   
+[   64245] diligent about keeping hallways alarmed and fellow  
+[   64298] The most successful engineers will also be extremely
+[   64351] a new position to keep enemy attackers off-guard.   
+[   64404] that whenever it is destroyed you try to move it to 
+[   64457] from long-range fire.  You also need to make sure   
+[   64510] it has a good firing arch without being vulnerable  
+[   64563] in the placement.  You want to place your gun where 
+[   64616] engineers know the key to an effective sentrygun is 
+[   64669] The Engineer is rarely a popular class.  The best   
+[   64722] the trademark weapon of engineers everywhere.        
+[   64776] almost as hard as a standard grenade and has become 
+[   64829] in to the grenade's blast radius.  This grenade hits
+[   64882] grenades actively seek enemy players and suck them  
+[   64935] barrel shotgun is a devastating weapon.  Magnotron 
+[   64987] range when firing.  At that range however the double
+[   65040] that requires the engineer to be near point blank   
+[   65093] barrel shotgun is an upclose and personal weapon    
+[   65146] shotgun and the feared magnotron grenade. The double
+[   65199] The Engineer has two main weapons, a double-barrel  
+[   65252] in forward positions to occupy and harass the enemy.
+[   65305] not unknown for some engineers to place their sentry
+[   65358] you will want to use all of them carefully.  It is  
+[   65411] devices to assist them in defending their flag and  
+[   65464] protection of your sentrygun.  Engineers have many  
+[   65517] assault classes unless you do your fighting with the
+[   65570] not be able to go toe-to-toe with most of the heavy 
+[   65623] his team's flag with his awesome sentrygun. You will
+[   65676] found almost exclusively in the flagroom protecting 
+[   65729] The Engineer's job is to defend and resupply.  He is
+[   65782] in the extreme... be sure you are helping your team!
+[   65835] nurse on their team.  Nurses should be team players 
+[   65888] disease-free if the enemy happens to also have a    
+[   65941] need to be diligent in keeping her own teammates    
+[   65994] make her very popular on any team.  She will also   
+[   66047] to assist teammates in attacking and defending will 
+[   66100] infecting, and injecting.  Using her various drugs  
+[   66153] valuable to her team when she is busy healing,      
+[   66206] her own in close quarters fighting, she is most     
+[   66259] The Nurse is a support class.  While she can hold   
+[   66312] the uzi to spray bullets at the enemy while chasing.
+[   66365] be feared.  When she needs to flag-chase she can use
+[   66418] quarters the supershotgun is definately a weapon to 
+[   66471] supershotgun for close combat support.  In tight    
+[   66524] In addition to these plague attacks she also has a  
+[   66577] gauntlet can also be used to infect enemy players.  
+[   66630] infect large groups of enemies simultaneously.  Her 
+[   66683] from a distance.  She also has a plague grenade to  
+[   66736] launcher to heal her teammates and infect enemies   
+[   66789] The Nurse has many unique weapons.  She has a dart  
+[   66842] the enemy flagroom harassing base defenders.        
+[   66895] nurses choose to spend most of their time outside   
+[   66948] but in close quarters she can hold her own.  Many   
+[   67001] harassing the enemy.  Her arms are very short range 
+[   67054] while spending the remaining time infecting and     
+[   67107] most of their time healing and injecting teammates  
+[   67160] offensive support class.  The best nurses will spend
+[   67213] flagroom while her drug injector makes her a stellar
+[   67266] healing abilities make her an enormous asset in any 
+[   67319] The nurse is the ultimate support class.  Her quick 
+[   67372] behind the marines and cyborgs during flag assaults.
+[   67425] Recons should concentrate their efforts on following
+[   67478] recon is with splash damage from rockets & grenades.
+[   67531] The easiest way for other classes to kill the agile 
+[   67584] to keep moving and stay AWAY from walls and floors. 
+[   67637] opponent.  The best way for a recon to stay alive is
+[   67690] her speed and agility to harass and wear down an    
+[   67743] the game.  The key to a successful Recon is using   
+[   67796] to be able to go head-to-head versus most classes in
+[   67849] The Recon is not a fighter.  She should not expect  
+[   67902] is a floating mine that hits an enemy in its range.
+[   67954] ineffective on proximity hits.  The goodyear grenade
+[   68007] players for a while on a direct hit but is fairly   
+[   68060] a little bit easier. The flash grenade will blind   
+[   68113] has a fairly high ROF to make hitting while running 
+[   68166] The uzi is a chase weapon.  It is low in damage but 
+[   68219] a flag carrier. It does fairly good damage quickly. 
+[   68272] should be used most of the time unless chasing down 
+[   68325] The pistol is mainly used as a harassment weapon. It
+[   68378] The Recon has two main weapons, a pistol and an uzi.
+[   68431] Press 1 to return to the Help Menu or 0 to Exit
+[   68479] sights on a cloaked assassin reveals his name to her.
+[   68533] for enemy assassins with her crosshairs. Placing her
+[   68586] an assassin hunter when necessary.  A Recon can scan
+[   68639] her flagroom.  Her secondary responsibility is to be
+[   68692] making them too low on health to successfully attack
+[   68745] harass enemy snipers & offensive troops in hopes of 
+[   68798] primary responsibility is to patrol the midfield and
+[   68851] and therefore makes an ideal flag runner.  Her other
+[   68904] purpose.  The Recon is the fastest class in the game
+[   68957] The Recon has two primary purposes and one secondary
+[   69010] 3. Assassin Strategy Information
+[   69043] 2. Assassin Weapon Information
+[   69074] 1. Assassin Class Summary
+[   69100] models/players/razor/icon_redassassin
+[   69138] models/players/razor/icon_blueassassin
+[   69177] 3. Sniper Strategy Information
+[   69208] 2. Sniper Weapon Information
+[   69237] 1. Sniper Class Summary
+[   69261] models/players/bitterman/icon_redsniper
+[   69301] models/players/bitterman/icon_bluesniper
+[   69342] 3. Gunner Strategy Information
+[   69373] 2. Gunner Weapon Information
+[   69402] 1. Gunner Class Summary
+[   69426] models/players/major/icon_redgunner
+[   69462] models/players/major/icon_bluegunner
+[   69499] 3. Arsonist Strategy Information
+[   69532] 2. Arsonist Weapon Information
+[   69563] 1. Arsonist Class Summary
+[   69589] models/players/visor/icon_redarsonist
+[   69627] models/players/visor/icon_bluearsonist
+[   69666] 3. Cyborg Strategy Information
+[   69697] 2. Cyborg Weapon Information
+[   69726] 1. Cyborg Class Summary
+[   69750] models/players/keel/icon_redcyborg
+[   69785] models/players/keel/icon_bluecyborg
+[   69821] models/powerups/ammo/lightningam.md3
+[   69858] 3. Marine Strategy Information
+[   69889] 2. Marine Weapon Information
+[   69918] 1. Marine Class Summary
+[   69942] models/players/ranger/icon_redmarine
+[   69979] models/players/ranger/icon_bluemarine
+[   70017] 3. Engineer Strategy Information
+[   70050] 2. Engineer Weapon Information
+[   70081] 1. Engineer Class Summary
+[   70107] models/players/sarge/icon_redengineer
+[   70145] models/players/sarge/icon_blueengineer
+[   70184] models/powerups/ammo/rocketam.md3
+[   70218] models/powerups/ammo/railgunam.md3
+[   70253] 3. Nurse Strategy Information
+[   70283] 2. Nurse Weapon Information
+[   70311] 1. Nurse Class Summary
+[   70334] models/players/mynx/icon_rednurse
+[   70368] models/players/mynx/icon_bluenurse
+[   70403] models/powerups/ammo/bfgam.md3
+[   70434] models/powerups/ammo/plasmaam.md3
+[   70468] 3. Recon Strategy Information
+[   70498] 2. Recon Weapon Information
+[   70526] 1. Recon Class Summary
+[   70549] 0. Exit Help System
+[   70569] models/players/slash/icon_redrecon
+[   70604] models/players/slash/icon_bluerecon
+[   70640] models/powerups/instant/haste.md3
+[   70674] models/powerups/ammo/grenadeam.md3
+[   70709] models/powerups/ammo/machinegunam.md3
+[   70747] models/powerups/ammo/shotgunam.md3
+[   70782] models/powerups/health/medium_sphere.md3
+[   70823] models/powerups/health/medium_cross.md3
+[   70866] Press ENTER or 0 to Exit
+[   70891] Copyright Weapons Factory Software
+[   70926] Version 3.5b, Build Date 12/31/2002
+[   70962] This is Weapons Factory Arena for Quake 3
+[   71004] changeclass
+[   71016] class %s
+[   71026] %s [%d/%d]
+[   71037] Team Blue [%d]
+[   71052] Team Red [%d]
+[   71066] team blue
+[   71076] team red
+[   71085] AUTOSELECT TEAM
+[   71101] CG_FireWeapon: ent->weapon >= WF_NUM_WEAPONS_SLOTS
+[   71152] Assassin Summary
+[   71169] Assassin Strategy
+[   71187] assassinhelp
+[   71200] Return to Assassin Help Menu
+[   71229] Assassin Weapons
+[   71246] assassinstrathelp
+[   71264] assassinweaphelp
+[   71281] assassingenhelp
+[   71297] Assassin Data Sheet
+[   71317] Sniper Summary
+[   71332] Sniper Strategy
+[   71348] sniperhelp
+[   71359] Return to Sniper Help Menu
+[   71386] Sniper Weapons
+[   71401] sniperstrathelp
+[   71417] sniperweaphelp
+[   71432] snipergenhelp
+[   71446] Sniper Data Sheet
+[   71464] Gunner Summary
+[   71479] Gunner Strategy
+[   71495] gunnerhelp
+[   71506] Return to Gunner Help Menu
+[   71533] Gunner Weapons
+[   71548] gunnerstrathelp
+[   71564] gunnerweaphelp
+[   71579] gunnergenhelp
+[   71593] Gunner Data Sheet
+[   71611] Arsonist Summary
+[   71628] Arsonist Strategy
+[   71646] arsonisthelp
+[   71659] Return to Arsonist Help Menu
+[   71688] Arsonist Weapons
+[   71705] arsoniststrathelp
+[   71723] arsonistweaphelp
+[   71740] arsonistgenhelp
+[   71756] Arsonist Data Sheet
+[   71776] Cyborg Summary
+[   71791] Cyborg Strategy
+[   71807] cyborghelp
+[   71818] Return to Cyborg Help Menu
+[   71845] Cyborg Weapons
+[   71860] cyborgstrathelp
+[   71876] cyborgweaphelp
+[   71891] cyborggenhelp
+[   71905] Cyborg Data Sheet
+[   71923] Marine Summary
+[   71938] Marine Strategy
+[   71954] marinehelp
+[   71965] Return to Marine Help Menu
+[   71992] Marine Weapons
+[   72007] marinestrathelp
+[   72023] marineweaphelp
+[   72038] marinegenhelp
+[   72052] Marine Data Sheet
+[   72070] Engineer Summary
+[   72087] Engineer Strategy
+[   72105] engineerhelp
+[   72118] Return to Engineer Help Menu
+[   72147] Engineer Weapons
+[   72164] engineerstrathelp
+[   72182] engineerweaphelp
+[   72199] engineergenhelp
+[   72215] Engineer Data Sheet
+[   72235] Nurse General Info
+[   72254] Nurse Strategy Info
+[   72274] nursehelp
+[   72284] Return to Nurse Help Menu
+[   72310] Nurse Weapons Info
+[   72329] nursestrathelp
+[   72344] nurseweaphelp
+[   72358] nursegenhelp
+[   72371] Nurse Data Sheet
+[   72388] Recon General Info
+[   72407] Recon Strategy Info
+[   72427] reconhelp
+[   72437] Return to Recon Help Menu
+[   72463] Recon Weapons Info
+[   72482] reconstrathelp
+[   72497] Strategy Info
+[   72511] reconweaphelp
+[   72525] Weapons Info
+[   72538] recongenhelp
+[   72551] General Info
+[   72564] Recon Data Sheet
+[   72581] %shelp
+[   72592] Help Class Menu
+[   72608] versioninfo
+[   72620] Version Info
+[   72633] classhelp
+[   72643] Classes/Weapons
+[   72659] Help Menu
+[   72669] sound/menu/menu_down.wav
+[   72694] sound/menu/menu_up.wav
+[   72717] sound/menu/menu_open.wav
+[   72742] sound/menu/menu_close.wav
+[   72768] models/mapobjects/debris/debris4.md3
+[   72805] models/mapobjects/debris/debris2.md3
+[   72842] models/mapobjects/debris/debris3.md3
+[   72879] models/mapobjects/debris/debris1.md3
+[   72919] cl_conXOffset
+[   72933] voiceMenu
+[   72947] getMenu
+[   72955] teamMenu
+[   72964] DEBUG ownerDraw = %i
+[   72990] %i%%
+[   72995] Command Point
+[   73009] Harvester
+[   73019] Overload
+[   73028] One Flag CTF
+[   73041] Capture the Flag
+[   73058] Team Deathmatch
+[   73074] Free For All
+[   73087] Blue leads Red, %i to %i
+[   73112] Red leads Blue, %i to %i
+[   73137] Teams are tied at %i
+[   73158] %s place with %i
+[   73179] Fragged by %s
+[   73194] AP %i
+[   73200] %s %i
+[   73208] models/powerups/health/medium_sphere.md3
+[   73249] models/powerups/health/medium_cross.md3
+[   73289] BioSphere
+[   73299] Armor
+[   73305] Damage
+[   73312] Speed
+[   73318] Jump
+[   73323] Resistance
+[   73334] Regeneration
+[   73347] models/powerups/instant/invis.md3
+[   73381] unknown
+[   73389] icons/icona_BFG
+[   73405] icons/icona_plasma
+[   73424] icons/icona_railgun
+[   73444] icons/icona_lightning
+[   73466] icons/icona_rocket
+[   73485] icons/icona_grenade
+[   73505] icons/icona_shotgun
+[   73525] icons/icona_machinegun
+[   73554] Everyone
+[   73566] cg_selectedPlayer
+[   73584] cg_selectedPlayerName
+[   73606] cmd vtell %d %s
+[   73623] teamtask %i
+[   73636] cmd vsay_team %s
+[   73654] followflagcarrier
+[   73672] onfollowcarrier
+[   73688] returnflag
+[   73699] ongetflag
+[   73709] camp
+[   73714] oncamp
+[   73721] +button10; wait; -button10
+[   73748] followme
+[   73757] onfollow
+[   73766] +button9; wait; -button9
+[   73791] patrol
+[   73798] onpatrol
+[   73807] +button8; wait; -button8
+[   73832] defend
+[   73839] ondefense
+[   73849] +button7; wait; -button7
+[   73874] offense
+[   73882] onoffense
+[   73892] fps: %f
+[   73900] couldn't parse menu keyword %s
+[   73931] unknown menu keyword %s
+[   73955] end of file inside menu
+[   73980] fadeAmount
+[   73991] fadeCycle
+[   74001] fadeClamp
+[   74011] popup
+[   74017] itemDef
+[   74025] soundLoop
+[   74035] outOfBoundsClick
+[   74052] disablecolor
+[   74065] focuscolor
+[   74076] borderSize
+[   74087] onESC
+[   74093] onClose
+[   74101] onOpen
+[   74108] fullscreen
+[   74119] font
+[   74124] main
+[   74129] couldn't parse menu item keyword %s
+[   74165] unknown menu item keyword %s
+[   74194] linkcvar
+[   74203] execcvar
+[   74212] dropimage
+[   74222] cvarStrBoxList
+[   74237] cvarFloatBoxList
+[   74254] doubleclick
+[   74266] cinematic
+[   74276] hideCvar
+[   74285] showCvar
+[   74294] disableCvar
+[   74306] cvarTest
+[   74315] enableCvar
+[   74326] ownerdrawFlag
+[   74340] addColorRange
+[   74354] cvarFloatList
+[   74368] cvarStrList
+[   74380] cvarFloat
+[   74390] focusSound
+[   74401] maxPaintChars
+[   74415] maxChars
+[   74424] cvar
+[   74429] action
+[   74436] mouseExitText
+[   74450] mouseEnterText
+[   74465] mouseExit
+[   74475] mouseEnter
+[   74486] leaveFocus
+[   74497] onFocus
+[   74505] background
+[   74516] outlinecolor
+[   74529] textstyle
+[   74539] textscale
+[   74549] textaligny
+[   74560] textalignx
+[   74571] textalign
+[   74581] align
+[   74587] ownerdraw
+[   74597] visible
+[   74605] bordersize
+[   74616] border
+[   74623] columns
+[   74631] elementtype
+[   74643] feeder
+[   74650] elementheight
+[   74664] elementwidth
+[   74677] type
+[   74682] horizontalscroll
+[   74699] autowrapped
+[   74711] wrapped
+[   74719] notselectable
+[   74733] decoration
+[   74744] style
+[   74750] rect
+[   74755] model_angle
+[   74767] model_rotation
+[   74782] model_fovy
+[   74793] model_fovx
+[   74804] model_origin
+[   74817] asset_shader
+[   74830] asset_model
+[   74842] group
+[   74848] text
+[   74853] name
+[   74858] end of file inside menu item
+[   74888] Ready
+[   74894] FIXME
+[   74900]  { %0.2f }
+[   74915]  or 
+[   74920] in_restart
+[   74932] cl_freelook
+[   74944] m_filter
+[   74953] joy_threshold
+[   74967] in_joystick
+[   74979] sensitivity
+[   74991] cg_autoswitch
+[   75005] cl_run
+[   75012] Radio Menu
+[   75023] radiomenu
+[   75033] Class Menu
+[   75044] classmenu
+[   75054] Team Menu
+[   75064] teammenu
+[   75073] Special Menu
+[   75086] special
+[   75094] Gesture
+[   75102] gesture
+[   75110] JetPack
+[   75118] +button6
+[   75127] Grapple
+[   75135] +button5
+[   75144] Say Attacker
+[   75157] messagemode4
+[   75170] Say Target
+[   75181] messagemode3
+[   75194] Say Team
+[   75203] messagemode2
+[   75220] messagemode
+[   75232] Scroll Scores Down
+[   75251] scoresDown
+[   75262] Scroll Scores Up
+[   75279] scoresUp
+[   75288] Target Suicide
+[   75303] taskSuicide
+[   75315] Next Team Member
+[   75332] nextTeamMember
+[   75347] Prev Team Member
+[   75364] prevTeamMember
+[   75379] NONE
+[   75384] +button4
+[   75393] Alt Attack
+[   75404] +button3
+[   75413] Next Weapon
+[   75425] weapnext
+[   75434] Previous Weapon
+[   75450] weapprev
+[   75459] Attack
+[   75466] +attack
+[   75478] weapon 9
+[   75487] Plasma Gun
+[   75498] weapon 8
+[   75507] Railgun
+[   75515] weapon 7
+[   75524] Lightning Gun
+[   75538] weapon 6
+[   75547] Rocket Launcher
+[   75563] weapon 5
+[   75572] Grenade Launcher
+[   75589] weapon 4
+[   75598] Shotgun
+[   75606] weapon 3
+[   75615] MachineGun
+[   75626] weapon 2
+[   75635] Gauntlet
+[   75644] weapon 1
+[   75653] Zoom View
+[   75663] +zoom
+[   75669] Center View
+[   75681] centerview
+[   75692] Mouse Look
+[   75703] +mlook
+[   75710] Look Down
+[   75720] +lookdown
+[   75730] Look Up
+[   75738] +lookup
+[   75746] Sidestep / Turn
+[   75762] +strafe
+[   75770] Turn Right
+[   75781] +right
+[   75788] Turn Left
+[   75798] +left
+[   75804] Down / Crouch
+[   75818] +movedown
+[   75828] Up / Jump
+[   75838] +moveup
+[   75846] Step Right
+[   75857] +moveright
+[   75868] Step Left
+[   75878] +moveleft
+[   75888] Backpedal
+[   75898] +back
+[   75904] Walk Forward
+[   75917] +forward
+[   75926] Run / Walk
+[   75937] +speed
+[   75944] Use Item
+[   75953] +button2
+[   75962] Show Scores
+[   75974] +scores
+[   75989] screenshot
+[   76001] developer
+[   76011] m_pitch
+[   76019] mouse2
+[   76026] mouse1
+[   76033] %s %s
+[   76045] ui_currentNetMap
+[   76062] ui_actualnetGameType
+[   76083] ui_gameType
+[   76095] ui_netGameType
+[   76113] orbit
+[   76119] playlooped
+[   76130] play
+[   76135] exec
+[   76140] setcvar
+[   76148] transition
+[   76159] setplayerhead
+[   76173] setplayermodel
+[   76188] setfocus
+[   76197] setteamcolor
+[   76210] setitemcolor
+[   76223] setbackground
+[   76237] setasset
+[   76246] close
+[   76252] open
+[   76257] setcolor
+[   76266] hide
+[   76271] show
+[   76276] fadeout
+[   76284] fadein
+[   76291] %s ; 
+[   76297] team_headmodel
+[   76312] team_model
+[   76323] bordercolor
+[   76335] forecolor
+[   76345] backcolor
+[   76357] "%s"
+[   76366] expected integer but found %s
+[   76397] expected float but found %s
+[   76426] ^1ERROR: %s, line %d: %s
+[   76452] ^3WARNING: %s, line %d: %s
+[   76480] Memory Pool is %.1f%% full, %i bytes out of %i used.
+[   76534] String Pool is %.1f%% full, %i bytes out of %i used.
+[   76588] ----------------
+[   76606] Memory/String Pool Info
+[   76632] UI_Alloc: Failure. Out of memory!

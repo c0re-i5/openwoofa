@@ -1,0 +1,362 @@
+# SLEIGH specification for Q3 Virtual Machine (QVM) bytecode
+# For use with the flat binary format (8 bytes per instruction)
+#
+# In the flat binary format:
+#   - Each instruction is exactly 8 bytes
+#   - Bytes 0-3: opcode (LE uint32, only low byte used)
+#   - Bytes 4-7: parameter (LE int32)
+#
+# Address space: each instruction at addr = insn_index * 8
+# This gives predictable addressing for all branch targets.
+
+define endian=little;
+define alignment=8;
+
+define space ram type=ram_space size=4 default;
+define space register type=register_space size=4;
+
+# QVM is a stack machine - no general-purpose registers visible in bytecode
+# But we define pseudo-registers for Ghidra's analysis
+define register offset=0x00 size=4 [
+    TOS      # Top of stack (accumulator concept)
+    NOS      # Next on stack
+    PC       # Program counter
+    SP       # Stack pointer (data stack)
+    FP       # Frame pointer
+    OPSTACK  # Operand stack pointer
+];
+
+# Token for instruction decoding
+# 8 bytes = 64 bits per instruction slot
+define token insn(64)
+    op      = (0,7)       # opcode byte (bits 0-7 of first dword)
+    unused1 = (8,31)      # padding in first dword
+    param   = (32,63)     # parameter dword (signed)
+    uparam  = (32,63)     # parameter dword (unsigned)
+;
+
+# Branch target: param * 8 gives the flat binary address
+# We define an attach for branch targets
+brTarget: loc is param [ loc = param * 8; ] { export *:4 loc; }
+absAddr:  loc is uparam [ loc = uparam; ] { export *:4 loc; }
+
+# ============================================================
+# INSTRUCTIONS
+# ============================================================
+
+# 0x00 UNDEF - undefined opcode
+:UNDEF is op=0x00 { goto inst_next; }
+
+# 0x01 IGNORE - no operation
+:IGNORE is op=0x01 { }
+
+# 0x02 BREAK - debugger breakpoint
+:BREAK is op=0x02 { 
+    local tmp:4 = 0;
+    tmp = tmp; # breakpoint placeholder
+}
+
+# 0x03 ENTER - function prologue, allocate locals
+:ENTER param is op=0x03 & param {
+    SP = SP - param;
+}
+
+# 0x04 LEAVE param - function epilogue, deallocate locals and return
+:LEAVE param is op=0x04 & param {
+    SP = SP + param;
+    return [TOS];
+}
+
+# 0x05 CALL - call function (target on operand stack TOS)
+:CALL is op=0x05 {
+    call [TOS];
+}
+
+# 0x06 PUSH - push undefined value to operand stack
+:PUSH is op=0x06 {
+    OPSTACK = OPSTACK + 4;
+}
+
+# 0x07 POP - pop and discard top of operand stack  
+:POP is op=0x07 {
+    OPSTACK = OPSTACK - 4;
+}
+
+# 0x08 CONST - push 32-bit constant
+:CONST param is op=0x08 & param {
+    TOS = param;
+    OPSTACK = OPSTACK + 4;
+}
+
+# 0x09 LOCAL - push address of local variable (FP + offset)
+:LOCAL param is op=0x09 & param {
+    TOS = FP + param;
+    OPSTACK = OPSTACK + 4;
+}
+
+# 0x0A JUMP - indirect jump (target on operand stack)
+:JUMP is op=0x0A {
+    goto [TOS];
+}
+
+# 0x0B-0x10: Signed integer comparisons (branch if true)
+:EQ brTarget is op=0x0B & brTarget {
+    if (NOS == TOS) goto brTarget;
+}
+
+:NE brTarget is op=0x0C & brTarget {
+    if (NOS != TOS) goto brTarget;
+}
+
+:LTI brTarget is op=0x0D & brTarget {
+    if (NOS s< TOS) goto brTarget;
+}
+
+:LEI brTarget is op=0x0E & brTarget {
+    if (NOS s<= TOS) goto brTarget;
+}
+
+:GTI brTarget is op=0x0F & brTarget {
+    if (NOS s> TOS) goto brTarget;
+}
+
+:GEI brTarget is op=0x10 & brTarget {
+    if (NOS s>= TOS) goto brTarget;
+}
+
+# 0x11-0x14: Unsigned integer comparisons
+:LTU brTarget is op=0x11 & brTarget {
+    if (NOS < TOS) goto brTarget;
+}
+
+:LEU brTarget is op=0x12 & brTarget {
+    if (NOS <= TOS) goto brTarget;
+}
+
+:GTU brTarget is op=0x13 & brTarget {
+    if (NOS > TOS) goto brTarget;
+}
+
+:GEU brTarget is op=0x14 & brTarget {
+    if (NOS >= TOS) goto brTarget;
+}
+
+# 0x15-0x1A: Float comparisons
+:EQF brTarget is op=0x15 & brTarget {
+    local a:4 = float2float(NOS);
+    local b:4 = float2float(TOS);
+    if (a f== b) goto brTarget;
+}
+
+:NEF brTarget is op=0x16 & brTarget {
+    local a:4 = float2float(NOS);
+    local b:4 = float2float(TOS);
+    if (a f!= b) goto brTarget;
+}
+
+:LTF brTarget is op=0x17 & brTarget {
+    local a:4 = float2float(NOS);
+    local b:4 = float2float(TOS);
+    if (a f< b) goto brTarget;
+}
+
+:LEF brTarget is op=0x18 & brTarget {
+    local a:4 = float2float(NOS);
+    local b:4 = float2float(TOS);
+    if (a f<= b) goto brTarget;
+}
+
+:GTF brTarget is op=0x19 & brTarget {
+    local a:4 = float2float(NOS);
+    local b:4 = float2float(TOS);
+    if (a f> b) goto brTarget;
+}
+
+:GEF brTarget is op=0x1A & brTarget {
+    local a:4 = float2float(NOS);
+    local b:4 = float2float(TOS);
+    if (a f>= b) goto brTarget;
+}
+
+# 0x1B-0x1D: Memory loads
+:LOAD1 is op=0x1B {
+    local addr:4 = TOS;
+    local val:1 = *:1 addr;
+    TOS = zext(val);
+}
+
+:LOAD2 is op=0x1C {
+    local addr:4 = TOS;
+    local val:2 = *:2 addr;
+    TOS = zext(val);
+}
+
+:LOAD4 is op=0x1D {
+    local addr:4 = TOS;
+    TOS = *:4 addr;
+}
+
+# 0x1E-0x20: Memory stores
+:STORE1 is op=0x1E {
+    local addr:4 = NOS;
+    *:1 addr = TOS:1;
+    OPSTACK = OPSTACK - 8;
+}
+
+:STORE2 is op=0x1F {
+    local addr:4 = NOS;
+    *:2 addr = TOS:2;
+    OPSTACK = OPSTACK - 8;
+}
+
+:STORE4 is op=0x20 {
+    local addr:4 = NOS;
+    *:4 addr = TOS;
+    OPSTACK = OPSTACK - 8;
+}
+
+# 0x21 ARG - marshal argument for system call (1-byte offset)
+# In flat binary format, the param is still in the 4-byte field
+:ARG param is op=0x21 & param {
+    local offset:4 = param;
+    local addr:4 = SP + offset;
+    *:4 addr = TOS;
+    OPSTACK = OPSTACK - 4;
+}
+
+# 0x22 BLOCK_COPY - memcpy(NOS_addr, TOS_addr, param_size)
+:BLOCK_COPY param is op=0x22 & param {
+    local dst:4 = NOS;
+    local src:4 = TOS;
+    local size:4 = param;
+    # Ghidra doesn't have a built-in memcpy pcode op
+    # Represent as a store for decompilation purposes
+    *:4 dst = *:4 src;
+    OPSTACK = OPSTACK - 8;
+}
+
+# 0x23-0x24: Sign extension
+:SEX8 is op=0x23 {
+    TOS = sext(TOS:1);
+}
+
+:SEX16 is op=0x24 {
+    TOS = sext(TOS:2);
+}
+
+# 0x25: Integer negation
+:NEGI is op=0x25 {
+    TOS = -TOS;
+}
+
+# 0x26-0x2D: Integer arithmetic (binary ops: NOS op TOS -> TOS, pop one)
+:ADD is op=0x26 {
+    TOS = NOS + TOS;
+    OPSTACK = OPSTACK - 4;
+}
+
+:SUB is op=0x27 {
+    TOS = NOS - TOS;
+    OPSTACK = OPSTACK - 4;
+}
+
+:DIVI is op=0x28 {
+    TOS = NOS s/ TOS;
+    OPSTACK = OPSTACK - 4;
+}
+
+:DIVU is op=0x29 {
+    TOS = NOS / TOS;
+    OPSTACK = OPSTACK - 4;
+}
+
+:MODI is op=0x2A {
+    TOS = NOS s% TOS;
+    OPSTACK = OPSTACK - 4;
+}
+
+:MODU is op=0x2B {
+    TOS = NOS % TOS;
+    OPSTACK = OPSTACK - 4;
+}
+
+:MULI is op=0x2C {
+    TOS = NOS * TOS;
+    OPSTACK = OPSTACK - 4;
+}
+
+:MULU is op=0x2D {
+    TOS = NOS * TOS;
+    OPSTACK = OPSTACK - 4;
+}
+
+# 0x2E-0x31: Bitwise operations
+:BAND is op=0x2E {
+    TOS = NOS & TOS;
+    OPSTACK = OPSTACK - 4;
+}
+
+:BOR is op=0x2F {
+    TOS = NOS | TOS;
+    OPSTACK = OPSTACK - 4;
+}
+
+:BXOR is op=0x30 {
+    TOS = NOS ^ TOS;
+    OPSTACK = OPSTACK - 4;
+}
+
+:BCOM is op=0x31 {
+    TOS = ~TOS;
+}
+
+# 0x32-0x34: Shift operations
+:LSH is op=0x32 {
+    TOS = NOS << TOS;
+    OPSTACK = OPSTACK - 4;
+}
+
+:RSHI is op=0x33 {
+    TOS = NOS s>> TOS;
+    OPSTACK = OPSTACK - 4;
+}
+
+:RSHU is op=0x34 {
+    TOS = NOS >> TOS;
+    OPSTACK = OPSTACK - 4;
+}
+
+# 0x35: Float negation
+:NEGF is op=0x35 {
+    TOS = f- TOS;
+}
+
+# 0x36-0x39: Float arithmetic
+:ADDF is op=0x36 {
+    TOS = NOS f+ TOS;
+    OPSTACK = OPSTACK - 4;
+}
+
+:SUBF is op=0x37 {
+    TOS = NOS f- TOS;
+    OPSTACK = OPSTACK - 4;
+}
+
+:DIVF is op=0x38 {
+    TOS = NOS f/ TOS;
+    OPSTACK = OPSTACK - 4;
+}
+
+:MULF is op=0x39 {
+    TOS = NOS f* TOS;
+    OPSTACK = OPSTACK - 4;
+}
+
+# 0x3A-0x3B: Type conversions
+:CVIF is op=0x3A {
+    TOS = int2float(TOS);
+}
+
+:CVFI is op=0x3B {
+    TOS = trunc(TOS);
+}

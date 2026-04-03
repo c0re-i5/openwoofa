@@ -1,0 +1,1418 @@
+[   11178] t>m;]?
+[   11194] t?z7
+[   11215] >hxs?
+[   11278] Y?z7
+[   11322] t>m;]?
+[   11329] [&>_
+[   11335] >hxs?
+[   11371] >I-0?D
+[   11411] >I-0
+[   11430] O?z7
+[   11440] m;]?
+[   11452] I-0?
+[   11478] O?z7
+[   11512] m;]?
+[   11536] hxs?
+[   11572] hxs?
+[   11582] t>m;]?
+[   11595] >hxs?
+[   11610] O?z7
+[   11618] t>m;]?
+[   11631] >hxs?
+[   11646] O?z7
+[   11703] >I-0?
+[   11711] ?m;]?
+[   11722] t>I-0?
+[   11738] O?z7
+[   11767] >I-0?
+[   11796] hxs?
+[   11801] [&>_
+[   11832] m;]?
+[   11842] t>hxs?
+[   11858] O?z7
+[   11877] p7?D
+[   11891] ?m;]?
+[   11906] O?z7
+[   11916] hxs?
+[   11921] [&>_
+[   11978] O?z7
+[   11988] m;]?
+[   12000] hxs?
+[   12039] >I-0?
+[   12054] t>m;]
+[   12067] >I-0
+[   12072] I-0?
+[   12138] t>m;]
+[   12163] >hxs
+[   12193] [&>_
+[   12199] >hxs
+[   12313] [&>_
+[   12326] t>m;]
+[   12351] >I-0
+[   12372] I-0?
+[   12423] >hxs
+[   12458] t>m;]
+[   12471] >hxs
+[   12633] [&>m;]
+[   12659] ?I-0
+[   12692] m;]?
+[   12704] I-0?z7
+[   12752] hxs?
+[   12764] m;]?
+[   12769] [&>_
+[   12776] hxs?z7
+[   12819] >I-0
+[   12836] I-0?I-0?
+[   12869] [&>_
+[   12923] >m;]
+[   12941] [&>_
+[   13051] >I-0
+[   13060] I-0?
+[   13144] Visit www.quake3world.com - News, Community, Events, Files
+[   13204] Downloading:
+[   13217] Estimated time left:
+[   13238] Transfer rate:
+[   13256] globalservers %d %d full empty
+[   13288] globalservers %d %s full empty
+[   13320] localservers
+[   13334] %s-%i, %i at %i:%i
+[   13353] cl_maxPing
+[   13364] %d servers not listed due to packet loss or pings higher than %d
+[   13430] %d servers listed in browser with %d players.
+[   13477] mouse2
+[   13484] mouse1
+[   13491] none
+[   13496] 7000
+[   13501] ui_serverStatusTimeOut
+[   13524] ui_teamArenaFirstRun
+[   13545] ui/hud.txt
+[   13556] cg_hudFiles
+[   13568] ui_q3model
+[   13579] Sarge
+[   13589] ui_bigFont
+[   13600] 0.25
+[   13605] ui_smallFont
+[   13618] ui_scoreShutoutBonus
+[   13639] ui_scoreSkillBonus
+[   13658] ui_scoreTimeBonus
+[   13676] 00:00
+[   13682] ui_scoreTime
+[   13695] ui_scoreBase
+[   13708] 0 to 0
+[   13715] ui_scoreTeam
+[   13728] ui_scorePerfect
+[   13744] ui_scoreScore
+[   13758] ui_scoreGauntlets
+[   13776] ui_scoreAssists
+[   13792] ui_scoreDefends
+[   13808] ui_scoreCaptures
+[   13825] ui_scoreExcellents
+[   13844] ui_scoreImpressives
+[   13864] ui_scoreAccuracy
+[   13881] ui_lastServerRefresh_3
+[   13904] ui_lastServerRefresh_2
+[   13927] ui_lastServerRefresh_1
+[   13950] ui_lastServerRefresh_0
+[   13973] ui_currentOpponent
+[   13992] ui_blueteam5
+[   14005] ui_blueteam4
+[   14018] ui_blueteam3
+[   14031] ui_blueteam2
+[   14044] ui_blueteam1
+[   14057] ui_redteam5
+[   14069] ui_redteam4
+[   14081] ui_redteam3
+[   14093] ui_redteam2
+[   14105] ui_redteam1
+[   14117] ui_actualNetGametype
+[   14138] ui_netGametype
+[   14153] ui_joinGametype
+[   14171] ui_gametype
+[   14183] ui_dedicated
+[   14196] ui_blueteam
+[   14208] ui_redteam
+[   14219] Stroggs
+[   14227] Pagans
+[   14234] ui_initialized
+[   14249] ui_debug
+[   14258] ui_new
+[   14265] ui_cdkeychecked
+[   14281] server16
+[   14290] server15
+[   14299] server14
+[   14308] server13
+[   14317] server12
+[   14326] server11
+[   14335] server10
+[   14344] server9
+[   14352] server8
+[   14360] server7
+[   14368] server6
+[   14376] server5
+[   14384] server4
+[   14392] server3
+[   14400] server2
+[   14408] server1
+[   14416] cg_marks
+[   14425] cg_drawCrosshairNames
+[   14447] 2500
+[   14452] ui_browserShowEmpty
+[   14472] ui_browserShowFull
+[   14491] ui_browserSortKey
+[   14509] ui_browserGameType
+[   14528] ui_browserMaster
+[   14545] ui_spSelection
+[   14560] g_spVideos
+[   14571] g_spAwards
+[   14582] g_spScores5
+[   14594] g_spScores4
+[   14606] g_spScores3
+[   14618] g_spScores2
+[   14630] g_spScores1
+[   14642] g_botsFile
+[   14653] g_arenasFile
+[   14666] ui_ctf_friendly
+[   14682] ui_ctf_timelimit
+[   14701] ui_ctf_capturelimit
+[   14721] ui_team_friendly
+[   14738] ui_team_timelimit
+[   14756] ui_team_fraglimit
+[   14774] ui_tourney_timelimit
+[   14795] ui_tourney_fraglimit
+[   14816] ui_ffa_timelimit
+[   14833] ui_ffa_fraglimit
+[   14850] Awaiting gamestate...
+[   14872] cl_downloadName
+[   14888] Awaiting challenge...%i
+[   14912] Awaiting connection...%i
+[   14937] motd
+[   14942] Connecting to %s
+[   14959] Starting up...
+[   14974] localhost
+[   14984] Loading %s
+[   14995] Connect
+[   15003] %s/Sec
+[   15010] (%s copied)
+[   15022] (%s of %s copied)
+[   15040] estimating
+[   15051] %s (%d%%)
+[   15061] cl_downloadTime
+[   15077] cl_downloadCount
+[   15094] cl_downloadSize
+[   15110] %d sec
+[   15117] %d min %d sec
+[   15131] %d hr %d min
+[   15144] %d bytes
+[   15153] %d KB
+[   15159] .%02d MB
+[   15168] .%02d GB
+[   15177] ingame_video
+[   15190] ingame
+[   15197] endofgame
+[   15207] error_popmenu
+[   15221] debug_protocol
+[   15240] s_musicvolume
+[   15258] s_volume
+[   15267] ui_TeamArenaFirstRun
+[   15288] ui/ingame.txt
+[   15302] teaminfo.txt
+[   15315] white
+[   15321] menu/art/3_cursor2
+[   15340] models/players/%s/%s
+[   15361] %s/%s
+[   15367] icon_default
+[   15380] icon_red
+[   15389] icon_blue
+[   15399] icon_
+[   15409] models/players/%s
+[   15434] models/players
+[   15449] maps
+[   15454] joingametypes
+[   15468] gametypes
+[   15478] Too many maps, last one replaced!
+[   15513] Too many game types, last one replace!
+[   15553] Too many net game types, last one replace!
+[   15597] aliases
+[   15605] characters
+[   15616] teams
+[   15622] Too many aliases, last alias replaced!
+[   15662] Too many characters, last character replaced!
+[   15709] Loaded %s character %s.
+[   15734] male
+[   15739] Janet
+[   15745] female
+[   15752] models/players/heads/%s/icon_default.tga
+[   15793] Too many teams, last team replaced!
+[   15838] Unknown
+[   15846] %s (%s)
+[   15857] (A) %s
+[   15864] sv_allowAnonymous
+[   15882] nettype
+[   15890] %s [%s]
+[   15900] %d server%s found with player %s
+[   15933] no servers found
+[   15950] searching %d/%d...
+[   15969] searching %d...
+[   15985] cl_serverStatusResendTime
+[   16011] ui_findPlayer
+[   16025] ping
+[   16030] score
+[   16040] version
+[   16052] mapname
+[   16060] Game type
+[   16070] Game name
+[   16080] gamename
+[   16089] Address
+[   16097] Name
+[   16102] sv_hostname
+[   16114] game
+[   16119] gametype
+[   16128] clients
+[   16136] Welcome to Weapons Factory Arena!
+[   16170] cl_motdString
+[   16184] models/players/characters/%s/%s/lower_default.skin
+[   16235] models/players/%s/%s/lower_default.skin
+[   16275] unknown UI script %s
+[   16297] setPbClStatus
+[   16311] update
+[   16320] glCustom
+[   16329] voiceOrders
+[   16341] voiceOrdersTeam
+[   16359] orders
+[   16366] ui_favoriteName
+[   16382] createFavorite
+[   16397] deleteFavorite
+[   16412] Added favorite server %s
+[   16438] Favorite list full
+[   16458] Favorite already in list
+[   16484] addr
+[   16489] hostname
+[   16498] addFavorite
+[   16510] addbot %s %i %s
+[   16527] addBot
+[   16534] callvote teamkick %s
+[   16556] voteKickTeam
+[   16569] callteamvote leader %s
+[   16593] voteLeader
+[   16604] callvote g_gametype %i
+[   16628] voteGame
+[   16637] callvote kick %s
+[   16655] voteKick
+[   16664] ref_observer all
+[   16682] ref_observerAll
+[   16698] ref_observer %s
+[   16715] ref_observer
+[   16728] ref_kick %s
+[   16741] ref_kick
+[   16750] ref_nextmap %s
+[   16766] ref_nextmap
+[   16778] ref_map %s
+[   16790] ref_map
+[   16798] callvote map %s
+[   16815] voteMap
+[   16823] closeingame
+[   16835] SkirmishStart
+[   16849] nextSkirmish
+[   16862] ServerSort
+[   16873] disconnect
+[   16885] Leave
+[   16891] setup_menu2
+[   16903] cl_paused
+[   16913] Controls
+[   16922] quit
+[   16927] Quit
+[   16932] FoundPlayerJoinServer
+[   16954] JoinServer
+[   16965] FindPlayer
+[   16976] FoundPlayerServerStatus
+[   17000] ServerStatus
+[   17013] UpdateFilter
+[   17026] StopRefresh
+[   17038] main
+[   17043] joinserver
+[   17054] closeJoin
+[   17064] Quake3
+[   17071] demo %s
+[   17080] RunDemo
+[   17088] vid_restart;
+[   17101] fs_game
+[   17109] RunMod
+[   17116] cinematic %s.roq 2
+[   17136] playMovie
+[   17146] connect %s
+[   17158] ui_favoriteAddress
+[   17177] SpecifyIP
+[   17187] LoadMods
+[   17196] LoadMovies
+[   17207] LoadDemos
+[   17217] demo %s_%i
+[   17229] RunSPDemo
+[   17239] RefreshFilter
+[   17253] RefreshServers
+[   17268] resetScores
+[   17280] loadGameInfo
+[   17293] com_errorMessage
+[   17310] clearError
+[   17321] loadControls
+[   17334] saveControls
+[   17347] createserver
+[   17360] loadArenas
+[   17371] CD Key does not appear to be valid.
+[   17407] CD Key Appears to be valid.
+[   17435] Please enter your CD Key
+[   17460] ui_cdkeyvalid
+[   17474] cdkey
+[   17480] verifyCDKey
+[   17492] cdkey4
+[   17499] cdkey3
+[   17506] cdkey2
+[   17513] cdkey1
+[   17520] getCDKey
+[   17529] Defaults
+[   17538] vid_restart
+[   17551] com_introPlayed
+[   17567] cvar_restart
+[   17581] exec default.cfg
+[   17599] resetDefaults
+[   17613] updateSPMenu
+[   17626] addbot %s %f 
+[   17641] addbot %s %f %s
+[   17658] dedicated
+[   17668] StartServer
+[   17680] ui_GetCapLimit
+[   17695] ui_CapLimit
+[   17707] ref_caplimit %s
+[   17724] ui_SetCapLimit
+[   17739] ui_GetTimeLimit
+[   17755] ui_TimeLimit
+[   17768] ref_matchtime %s
+[   17786] ui_SetTimeLimit
+[   17802] ui_GetServerPass
+[   17819] ref_pspass %s
+[   17834] ui_SerPassmenu
+[   17849] ui_ServerPass
+[   17863] ui_SetServerPass
+[   17880] ui_GetRefPass
+[   17894] ref_password %s
+[   17911] ui_RefPassmenu
+[   17926] ui_RefPass
+[   17937] ui_SetRefPass
+[   17951] m_pitch
+[   17959] ui_mousePitch
+[   17973] GL_LINEAR_MIPMAP_NEAREST
+[   17998] GL_LINEAR_MIPMAP_LINEAR
+[   18022] r_texturemode
+[   18036] cg_brassTime
+[   18049] cg_shadows
+[   18060] r_inGameVideo
+[   18074] r_fastSky
+[   18084] r_texturebits
+[   18098] r_mode
+[   18105] r_picmip
+[   18114] r_vertexlight
+[   18128] r_fullScreen
+[   18141] ui_glCustom
+[   18153] r_subdivisions
+[   18168] r_lodbias
+[   18178] r_stencilbits
+[   18192] r_depthbits
+[   18204] r_colorbits
+[   18216] ui_GetName
+[   18227] cl_packetdup
+[   18240] cl_maxpackets
+[   18254] rate
+[   18259] ui_setRate
+[   18270] ui_Name
+[   18278] ui_SetName
+[   18289] timelimit
+[   18299] wait 5; team Red
+[   18317] addbot %s %f %s %i %s
+[   18340] wait ; addbot %s %f , %i 
+[   18369] ui_recordSPDemoName
+[   18389] %s_%i
+[   18395] ui_recordSPDemo
+[   18411] g_blueTeam
+[   18422] g_redTeam
+[   18432] ui_pure
+[   18440] sv_pure
+[   18448] ui_Warmup
+[   18458] g_warmup
+[   18467] ui_maxClients
+[   18481] sv_maxClients
+[   18495] ui_friendlyFire
+[   18511] g_friendlyFire
+[   18526] ui_doWarmup
+[   18538] g_doWarmup
+[   18549] ui_drawTimer
+[   18562] cg_drawTimer
+[   18575] ui_saveFragLimit
+[   18592] ui_saveCaptureLimit
+[   18612] ui_singlePlayerActive
+[   18634] ui_scoreMap
+[   18646] wait ; wait ; map %s
+[   18668] ui_mapIndex
+[   18680] skirmish
+[   18689] .dm_%d
+[   18696] demos
+[   18702] protocol
+[   18711] dm_%d
+[   18717] .roq
+[   18726] video
+[   18732] team
+[   18737] $modlist
+[   18746] Everyone
+[   18755] cg_drawCrosshair
+[   18772] ui_netSource
+[   18785] ui_actualnetGameType
+[   18806] ui_gameType
+[   18818] color1
+[   18828] PIXELFORMAT: color(%d-bits) Z(%d-bits) stencil(%d-bits)
+[   18884] VERSION: %s: %s
+[   18900] VENDOR: %s
+[   18911] Refresh Time: %s
+[   18928] Getting info for %d servers (ESC to cancel)
+[   18972] name
+[   18977] cg_selectedPlayerName
+[   18999] cg_selectedPlayer
+[   19019] sv_maxclients
+[   19038] g_gametype
+[   19049] ui_lastServerRefresh_%i
+[   19073] Press ENTER or CLICK to change, Press BACKSPACE to clear
+[   19130] Waiting for new key... Press ESCAPE to cancel
+[   19176] %i. %s
+[   19183] ui_opponentModel
+[   19200] James
+[   19206] ui_opponentName
+[   19222] levelshots/%s
+[   19236] Tier: %s
+[   19245] ui_currentTier
+[   19260] Filter: %s
+[   19271] Source: %s
+[   19282] team_headmodel
+[   19297] team_model
+[   19308] headmodel
+[   19318] model
+[   19324] ui_Q3Model
+[   19335] %02i:%02i
+[   19345] menu/art/unknownmap
+[   19365] ui_currentMap
+[   19379] ui_currentNetMap
+[   19396] Human
+[   19402] Closed
+[   19409] ui_redteam%i
+[   19422] ui_blueteam%i
+[   19440] Blue
+[   19445] %s: %s
+[   19452] ui_redTeam
+[   19463] ui_blueTeam
+[   19475] g_spSkill
+[   19485] %s.roq
+[   19492] intro.roq
+[   19502] %s_name
+[   19510] %s_metal
+[   19519] ui_joinGameType
+[   19535] ui_actualNetGameType
+[   19556] ui_netGameType
+[   19571] fraglimit
+[   19581] capturelimit
+[   19594] ui_fragLimit
+[   19610] ui_captureLimit
+[   19626] ui_teamName
+[   19638] handicap
+[   19703] None
+[   19708] gameinfo.txt
+[   19721] ui_menuFiles
+[   19734] UI menu load time = %d milli seconds
+[   19772] loadmenu
+[   19781] ^1default menu file not found: ui/menus.txt, unable to continue!
+[   19847] ui/menus.txt
+[   19860] ^3menu file not found: %s, using default
+[   19902] menudef
+[   19910] assetGlobalDef
+[   19925] Glyph handle %i: %i
+[   19946] =========
+[   19957] Font Info
+[   19968] shadowColor
+[   19980] shadowY
+[   19988] shadowX
+[   19996] fadeAmount
+[   20007] fadeCycle
+[   20017] fadeClamp
+[   20027] cursor
+[   20034] menuBuzzSound
+[   20048] itemFocusSound
+[   20063] menuExitSound
+[   20077] menuEnterSound
+[   20092] gradientbar
+[   20104] bigFont
+[   20112] smallFont
+[   20122] font
+[   20131] ^1menu file too large: %s is %i, max allowed is %i
+[   20182] ^1menu file not found: %s, using default
+[   20226] sv_killserver
+[   20240] cg_thirdPerson
+[   20257] cg_cameraOrbit
+[   20272] gfx/2d/crosshair%c
+[   20291] ui/assets/sliderbutt_1.tga
+[   20318] ui/assets/slider2.tga
+[   20340] ui/assets/hscrollbar.tga
+[   20365] ui/assets/scrollbar_thumb.tga
+[   20395] ui/assets/scrollbar_arrow_right.tga
+[   20431] ui/assets/scrollbar_arrow_left.tga
+[   20466] ui/assets/scrollbar_arrow_up_a.tga
+[   20501] ui/assets/scrollbar_arrow_dwn_a.tga
+[   20537] ui/assets/scrollbar.tga
+[   20561] menu/art/fx_white
+[   20579] menu/art/fx_cyan
+[   20596] menu/art/fx_blue
+[   20613] menu/art/fx_teal
+[   20630] menu/art/fx_grn
+[   20646] menu/art/fx_yel
+[   20662] menu/art/fx_red
+[   20678] menu/art/fx_base
+[   20695] ui/assets/gradientbar2.tga
+[   20734] Ping Time
+[   20744] Game Type
+[   20754] Open Player Spots
+[   20772] Map Name
+[   20781] Server Name
+[   20793] Command Point
+[   20807] Harvester
+[   20817] Overload
+[   20826] One Flag CTF
+[   20839] Capture the Flag
+[   20856] Team Deathmatch
+[   20872] Single Player
+[   20886] Tournament
+[   20897] Free For All
+[   20914] HARVESTER
+[   20924] OVERLOAD
+[   20933] 1FCTF
+[   20943] TEAM DM
+[   20954] TOURNAMENT
+[   20977] alliance
+[   20986] Alliance
+[   20995] arena
+[   21001] Rocket Arena
+[   21014] missionpack
+[   21026] Team Arena
+[   21037] Quake 3 Arena
+[   21055] WeaponsFactory
+[   21075] Favorites
+[   21085] Internet
+[   21094] Mplayer
+[   21102] Local
+[   21108] Nightmare
+[   21118] Hardcore
+[   21127] Hurt Me Plenty
+[   21142] Bring It On
+[   21154] I Can Win
+[   21212] ui_cdkey
+[   21221] ui_teamOrders
+[   21235] ui_cache
+[   21244] postgame
+[   21253] remapShader
+[   21265] ui_load
+[   21273] ui_report
+[   21283] ui_test
+[   21291] ui_friendlyFire
+[   21307] g_friendlyFire
+[   21322] ui_pure
+[   21330] sv_pure
+[   21338] ui_Warmup
+[   21348] g_Warmup
+[   21357] ui_doWarmup
+[   21369] g_doWarmup
+[   21380] ui_drawTimer
+[   21393] cg_drawTimer
+[   21406] ui_saveFragLimit
+[   21423] fraglimit
+[   21433] ui_saveCaptureLimit
+[   21453] capturelimit
+[   21466] g_spSkill
+[   21476] ui_matchStartTime
+[   21494] g_gametype
+[   21505] mapname
+[   21513] games/%s
+[   21522] game
+[   21527] games
+[   21533] protocol
+[   21542] demos/%s_%d.dm_%d
+[   21560] games/%s_%i.game
+[   21577] ui_scoreCaptures2
+[   21595] ui_scoreTime2
+[   21609] ui_scoreShutoutBonus2
+[   21631] ui_scoreSkillBonus2
+[   21651] ui_scoreTimeBonus2
+[   21670] ui_scoreBase2
+[   21684] ui_scoreTeam2
+[   21698] ui_scorePerfect2
+[   21715] ui_scoreScore2
+[   21730] ui_scoreGauntlets2
+[   21749] ui_scoreAssists2
+[   21766] ui_scoreDefends2
+[   21783] ui_scoreExcellents2
+[   21803] ui_scoreImpressives2
+[   21824] ui_scoreAccuracy2
+[   21842] ui_scoreCaptures
+[   21859] %02i:%02i
+[   21869] ui_scoreTime
+[   21882] ui_scoreShutoutBonus
+[   21903] ui_scoreSkillBonus
+[   21922] ui_scoreTimeBonus
+[   21940] ui_scoreBase
+[   21953] %i to %i
+[   21962] ui_scoreTeam
+[   21975] ui_scorePerfect
+[   21991] ui_scoreScore
+[   22005] ui_scoreGauntlets
+[   22023] ui_scoreAssists
+[   22039] ui_scoreDefends
+[   22055] ui_scoreExcellents
+[   22077] ui_scoreImpressives
+[   22097] %i%%
+[   22102] ui_scoreAccuracy
+[   22128] Failed to load animation file %s
+[   22162] models/players/characters/%s/animation.cfg
+[   22205] models/players/%s/animation.cfg
+[   22237] Failed to load skin file: %s : %s
+[   22272] models/players/%s/head.md3
+[   22299] models/players/heads/%s/%s.md3
+[   22330] models/players/characters/%s/upper.md3
+[   22369] models/players/%s/upper.md3
+[   22397] Failed to load model file %s
+[   22427] models/players/characters/%s/lower.md3
+[   22466] models/players/%s/lower.md3
+[   22494] Error parsing animation file: %s
+[   22527] unknown token '%s' is %s
+[   22557] headoffset
+[   22568] footsteps
+[   22578] File %s too long
+[   22596] skin
+[   22601] head
+[   22606] models/players/characters/%s/upper_%s.skin
+[   22649] models/players/characters/%s/%s/upper_%s.skin
+[   22695] models/players/%s/upper_%s.skin
+[   22727] models/players/%s/%s/upper_%s.skin
+[   22762] models/players/characters/%s/lower_%s.skin
+[   22805] models/players/characters/%s/%s/lower_%s.skin
+[   22851] models/players/%s/lower_%s.skin
+[   22883] models/players/%s/%s/lower_%s.skin
+[   22918] models/players/%s%s/%s_%s.%s
+[   22947] models/players/%s%s/%s%s_%s.%s
+[   22978] models/players/%s%s/%s/%s_%s.%s
+[   23010] models/players/%s%s/%s/%s%s_%s.%s
+[   23045] heads/
+[   23052] default
+[   23060] sprites/balloon3
+[   23077] tag_flash
+[   23087] tag_barrel
+[   23098] tag_weapon
+[   23109] tag_head
+[   23118] tag_torso
+[   23128] Bad animation number: %i
+[   23153] _flash.md3
+[   23164] _barrel.md3
+[   23176] fps: %f
+[   23184] couldn't parse menu keyword %s
+[   23215] unknown menu keyword %s
+[   23239] end of file inside menu
+[   23264] fadeAmount
+[   23275] fadeCycle
+[   23285] fadeClamp
+[   23295] popup
+[   23301] itemDef
+[   23309] soundLoop
+[   23319] outOfBoundsClick
+[   23336] disablecolor
+[   23349] focuscolor
+[   23360] borderSize
+[   23371] onESC
+[   23377] onClose
+[   23385] onOpen
+[   23392] fullscreen
+[   23403] font
+[   23408] main
+[   23413] couldn't parse menu item keyword %s
+[   23449] unknown menu item keyword %s
+[   23478] linkcvar
+[   23487] execcvar
+[   23496] dropimage
+[   23506] cvarStrBoxList
+[   23521] cvarFloatBoxList
+[   23538] doubleclick
+[   23550] cinematic
+[   23560] hideCvar
+[   23569] showCvar
+[   23578] disableCvar
+[   23590] cvarTest
+[   23599] enableCvar
+[   23610] ownerdrawFlag
+[   23624] addColorRange
+[   23638] cvarFloatList
+[   23652] cvarStrList
+[   23664] cvarFloat
+[   23674] focusSound
+[   23685] maxPaintChars
+[   23699] maxChars
+[   23708] cvar
+[   23713] action
+[   23720] mouseExitText
+[   23734] mouseEnterText
+[   23749] mouseExit
+[   23759] mouseEnter
+[   23770] leaveFocus
+[   23781] onFocus
+[   23789] background
+[   23800] outlinecolor
+[   23813] textstyle
+[   23823] textscale
+[   23833] textaligny
+[   23844] textalignx
+[   23855] textalign
+[   23865] align
+[   23871] ownerdraw
+[   23881] visible
+[   23889] bordersize
+[   23900] border
+[   23907] columns
+[   23915] elementtype
+[   23927] feeder
+[   23934] elementheight
+[   23948] elementwidth
+[   23961] type
+[   23966] horizontalscroll
+[   23983] autowrapped
+[   23995] wrapped
+[   24003] notselectable
+[   24017] decoration
+[   24028] style
+[   24034] rect
+[   24039] model_angle
+[   24051] model_rotation
+[   24066] model_fovy
+[   24077] model_fovx
+[   24088] model_origin
+[   24101] asset_shader
+[   24114] asset_model
+[   24126] group
+[   24132] text
+[   24137] name
+[   24142] end of file inside menu item
+[   24172] Ready
+[   24178] FIXME
+[   24184]  { %0.2f }
+[   24199]  or 
+[   24204] in_restart
+[   24216] cl_freelook
+[   24228] m_filter
+[   24237] joy_threshold
+[   24251] in_joystick
+[   24263] sensitivity
+[   24275] cg_autoswitch
+[   24289] cl_run
+[   24296] Radio Menu
+[   24307] radiomenu
+[   24317] Class Menu
+[   24328] classmenu
+[   24338] Team Menu
+[   24348] teammenu
+[   24357] Special Menu
+[   24370] special
+[   24378] Gesture
+[   24386] gesture
+[   24394] JetPack
+[   24402] +button6
+[   24411] Grapple
+[   24419] +button5
+[   24428] Say Attacker
+[   24441] messagemode4
+[   24454] Say Target
+[   24465] messagemode3
+[   24478] Say Team
+[   24487] messagemode2
+[   24504] messagemode
+[   24516] Scroll Scores Down
+[   24535] scoresDown
+[   24546] Scroll Scores Up
+[   24563] scoresUp
+[   24572] Target Suicide
+[   24587] taskSuicide
+[   24599] Next Team Member
+[   24616] nextTeamMember
+[   24631] Prev Team Member
+[   24648] prevTeamMember
+[   24663] NONE
+[   24668] +button4
+[   24677] Alt Attack
+[   24688] +button3
+[   24697] Next Weapon
+[   24709] weapnext
+[   24718] Previous Weapon
+[   24734] weapprev
+[   24743] Attack
+[   24750] +attack
+[   24762] weapon 9
+[   24771] Plasma Gun
+[   24782] weapon 8
+[   24791] Railgun
+[   24799] weapon 7
+[   24808] Lightning Gun
+[   24822] weapon 6
+[   24831] Rocket Launcher
+[   24847] weapon 5
+[   24856] Grenade Launcher
+[   24873] weapon 4
+[   24882] Shotgun
+[   24890] weapon 3
+[   24899] MachineGun
+[   24910] weapon 2
+[   24919] Gauntlet
+[   24928] weapon 1
+[   24937] Zoom View
+[   24947] +zoom
+[   24953] Center View
+[   24965] centerview
+[   24976] Mouse Look
+[   24987] +mlook
+[   24994] Look Down
+[   25004] +lookdown
+[   25014] Look Up
+[   25022] +lookup
+[   25030] Sidestep / Turn
+[   25046] +strafe
+[   25054] Turn Right
+[   25065] +right
+[   25072] Turn Left
+[   25082] +left
+[   25088] Down / Crouch
+[   25102] +movedown
+[   25112] Up / Jump
+[   25122] +moveup
+[   25130] Step Right
+[   25141] +moveright
+[   25152] Step Left
+[   25162] +moveleft
+[   25172] Backpedal
+[   25182] +back
+[   25188] Walk Forward
+[   25201] +forward
+[   25210] Run / Walk
+[   25221] +speed
+[   25228] Use Item
+[   25237] +button2
+[   25246] Show Scores
+[   25258] +scores
+[   25273] screenshot
+[   25285] developer
+[   25295] m_pitch
+[   25303] mouse2
+[   25310] mouse1
+[   25317] %s %s
+[   25329] ui_currentNetMap
+[   25346] ui_actualnetGameType
+[   25367] ui_gameType
+[   25379] ui_netGameType
+[   25397] orbit
+[   25403] playlooped
+[   25414] play
+[   25419] exec
+[   25424] setcvar
+[   25432] transition
+[   25443] setplayerhead
+[   25457] setplayermodel
+[   25472] setfocus
+[   25481] setteamcolor
+[   25494] setitemcolor
+[   25507] setbackground
+[   25521] setasset
+[   25530] close
+[   25536] open
+[   25541] setcolor
+[   25550] hide
+[   25555] show
+[   25560] fadeout
+[   25568] fadein
+[   25575] %s ; 
+[   25581] team_headmodel
+[   25596] team_model
+[   25607] bordercolor
+[   25619] forecolor
+[   25629] backcolor
+[   25641] "%s"
+[   25650] expected integer but found %s
+[   25681] expected float but found %s
+[   25710] ^1ERROR: %s, line %d: %s
+[   25736] ^3WARNING: %s, line %d: %s
+[   25764] Memory Pool is %.1f%% full, %i bytes out of %i used.
+[   25818] String Pool is %.1f%% full, %i bytes out of %i used.
+[   25872] ----------------
+[   25890] Memory/String Pool Info
+[   25916] UI_Alloc: Failure. Out of memory!
+[   25951] Sarge
+[   25957] name
+[   25962] ^1Invalid bot number: %i
+[   25988] %i bots parsed
+[   26004] .bot
+[   26009] scripts/bots.txt
+[   26026] g_botsFile
+[   26037] commandpoint
+[   26050] harvester
+[   26060] overload
+[   26069] oneflag
+[   26081] tourney
+[   26093] type
+[   26098] levelshots/%s
+[   26112] longname
+[   26125] ^3WARNING: not anough memory in pool to load all arenas
+[   26182] %i arenas parsed
+[   26200] scripts/
+[   26209] .arena
+[   26216] scripts
+[   26224] scripts/arenas.txt
+[   26244] g_arenasFile
+[   26257] ^1file too large: %s is %i, max allowed is %i
+[   26303] ^1file not found: %s
+[   26328] \num\
+[   26334] <NULL>
+[   26343] Unexpected end of info file
+[   26372] Max infos exceeded
+[   26392] Missing { in info file
+[   26420] EV_TAUNT
+[   26429] EV_STOPLOOPINGSOUND
+[   26449] EV_DEBUG_LINE
+[   26463] EV_SCOREPLUM
+[   26476] EV_GIB_FROZEN_PLAYER
+[   26497] EV_GIB_PLAYER
+[   26511] EV_POWERUP_REGEN
+[   26528] EV_POWERUP_BATTLESUIT
+[   26550] EV_POWERUP_QUAD
+[   26566] EV_OBITUARY
+[   26578] EV_DEATH3
+[   26588] EV_DEATH2
+[   26598] EV_DEATH1
+[   26608] EV_PAIN
+[   26616] EV_BULLET
+[   26626] EV_SHOTGUN
+[   26637] EV_RAILTRAIL
+[   26650] EV_MISSILE_MISS_METAL
+[   26672] EV_MISSILE_MISS
+[   26688] EV_MISSILE_HIT
+[   26703] EV_BULLET_HIT_WALL
+[   26722] EV_BULLET_HIT_FLESH
+[   26742] EV_GLOBAL_TEAM_SOUND
+[   26763] EV_GLOBAL_SOUND
+[   26779] EV_GENERAL_SOUND
+[   26796] EV_GRENADE_BOUNCE
+[   26814] EV_PLAYER_TELEPORT_OUT
+[   26837] EV_PLAYER_TELEPORT_IN
+[   26859] EV_ITEM_POP
+[   26871] EV_ITEM_RESPAWN
+[   26887] EV_USE_ITEM15
+[   26901] EV_USE_ITEM14
+[   26915] EV_USE_ITEM13
+[   26929] EV_USE_ITEM12
+[   26943] EV_USE_ITEM11
+[   26957] EV_USE_ITEM10
+[   26971] EV_USE_ITEM9
+[   26984] EV_USE_ITEM8
+[   26997] EV_USE_ITEM7
+[   27010] EV_USE_ITEM6
+[   27023] EV_USE_ITEM5
+[   27036] EV_USE_ITEM4
+[   27049] EV_USE_ITEM3
+[   27062] EV_USE_ITEM2
+[   27075] EV_USE_ITEM1
+[   27088] EV_USE_ITEM0
+[   27101] EV_FIRE_WEAPON
+[   27116] EV_CHANGE_WEAPON
+[   27133] EV_NOAMMO
+[   27143] EV_GLOBAL_ITEM_PICKUP
+[   27165] EV_ITEM_PICKUP
+[   27180] EV_WATER_CLEAR
+[   27195] EV_WATER_UNDER
+[   27210] EV_WATER_LEAVE
+[   27225] EV_WATER_TOUCH
+[   27240] EV_JUMP
+[   27248] EV_JUMP_PAD
+[   27260] EV_FALL_FAR
+[   27272] EV_FALL_MEDIUM
+[   27287] EV_FALL_SHORT
+[   27301] EV_STEP_16
+[   27312] EV_STEP_12
+[   27323] EV_STEP_8
+[   27333] EV_STEP_4
+[   27343] EV_SWIM
+[   27351] EV_FOOTWADE
+[   27363] EV_FOOTSPLASH
+[   27377] EV_FOOTSTEP_GRAVEL
+[   27396] EV_FOOTSTEP_SAND
+[   27413] EV_FOOTSTEP_GRASS
+[   27431] EV_FOOTSTEP_SNOW
+[   27448] EV_FOOTSTEP_METAL
+[   27466] EV_FOOTSTEP
+[   27478] EV_NONE
+[   27486] BG_EvaluateTrajectoryDelta: unknown trType: %i
+[   27533] BG_EvaluateTrajectory: unknown trType: %i
+[   27575] BG_CanItemBeGrabbed: IT_BAD
+[   27603] BG_CanItemBeGrabbed: index out of range
+[   27643] not found name %s
+[   27662] HoldableItem not found
+[   27685] Plague
+[   27692] item_plague
+[   27704] EMP Grenade
+[   27716] weapon_empgrenade
+[   27734] DartGun
+[   27742] icons/iconw_dartgun
+[   27762] models/weapons2/dartgun/dartgun.md3
+[   27798] weapon_dartlauncher
+[   27818] Knife
+[   27824] icons/iconw_knife
+[   27842] models/weapons2/knife/knife.md3
+[   27874] weapon_knife
+[   27887] Shrapnel Grenade
+[   27904] weapon_shrapnelgrenade
+[   27927] Pipe Bomb
+[   27937] models/weapons2/wfgrenade/detmine.md3
+[   27975] weapon_pipebombgrenade
+[   27998] Napalm Mine
+[   28010] weapon_napalmgrenade
+[   28031] Plague Grenade
+[   28046] icons/iconw_plague
+[   28065] models/weapons2/wfgrenade/w_pgrenade.md3
+[   28106] weapon_plaguegrenade
+[   28127] Flash Grenade
+[   28141] icons/iconw_flashgrenade
+[   28166] weapon_flashgrenade
+[   28186] Hand Grenade
+[   28199] icons/iconw_handgrenade
+[   28223] models/weapons2/wfgrenade/handgrenade.md3
+[   28265] weapon_handgrenade
+[   28284] Turret Grenade
+[   28299] icons/iconw_turret
+[   28318] models/weapons2/wfgrenade/turret.md3
+[   28355] weapon_turretgrenade
+[   28376] GoodYear Grenade
+[   28393] icons/iconw_goodyear
+[   28414] models/weapons2/wfgrenade/w_goodyear.md3
+[   28455] weapon_goodyeargrenade
+[   28478] Magnotron Grenade
+[   28496] icons/iconw_magnotron
+[   28518] models/weapons2/wfgrenade/w_longgrenade.md3
+[   28562] weapon_magnotrongrenade
+[   28586] Proximity Mine
+[   28601] icons/iconw_proxmine
+[   28622] models/weapons2/wfgrenade/proxmine.md3
+[   28661] weapon_proximitygrenade
+[   28689] item_emp
+[   28698] sound/specials/kamikaze/kami_cntdwn.wav
+[   28738] Kamikaze
+[   28747] icons/kamikaze
+[   28762] item_kami
+[   28772] Burst into Flames
+[   28790] item_onfire
+[   28802] Cloaking Device
+[   28818] item_cloak
+[   28833] icons/iconw_uzi
+[   28849] models/weapons2/uzi/uzi.md3
+[   28877] weapon_uzi
+[   28888] Freeze Gun
+[   28899] weapon_freezegun
+[   28916] FlameThrower
+[   28929] icons/iconw_flamethrower
+[   28954] models/weapons2/flamethrower/flamethrower.md3
+[   29000] weapon_flamethrower
+[   29020] Sentry Killer
+[   29034] weapon_sentrykiller
+[   29054] Napalm Launcher
+[   29070] icons/iconw_napalmlauncher
+[   29097] weapon_napalmlauncher
+[   29119] Flachette Gun
+[   29133] icons/iconw_flachettegun
+[   29158] models/weapons2/flachettegun/flachettegun.md3
+[   29204] weapon_flachettegun
+[   29224] Shotgun
+[   29232] icons/iconw_singleshotgun
+[   29258] models/weapons2/singleshotgun/singleshotgun.md3
+[   29306] weapon_singleshotgun
+[   29327] Hyperblaster
+[   29340] icons/iconw_hyperblaster
+[   29365] models/weapons2/hyperblaster/hyperblaster.md3
+[   29411] weapon_hyperblaster
+[   29431] Pistol
+[   29438] icons/iconw_pistol
+[   29457] models/weapons2/pistol/pistol.md3
+[   29491] weapon_pistol
+[   29505] Mega ChainGun
+[   29519] icons/iconw_megachaingun
+[   29544] models/weapons2/megachaingun/megachaingun.md3
+[   29590] weapon_megachaingun
+[   29610] SniperRifle
+[   29622] icons/iconw_sniperrifle
+[   29646] models/weapons2/sniperrifle/sniperrifle.md3
+[   29690] weapon_sniperrifle
+[   29709] Antidote
+[   29718] item_antidote
+[   29732] Ammo Pack
+[   29742] icons/icon_ammopack
+[   29762] models/mapobjects/ammopack/ammopack.md3
+[   29802] item_pack
+[   29812] sound/feedback/flagcap_blu.wav sound/feedback/flagtk_blu.wav sound/feedback/flagret_blu.wav
+[   29904] Blue Flag
+[   29914] icons/iconf_blu1
+[   29931] models/flags/b_flag.md3
+[   29955] sound/feedback/flagtk_blu.wav
+[   29985] team_CTF_blueflag
+[   30003] sound/feedback/flagcap_red.wav sound/feedback/flagtk_red.wav sound/feedback/flagret_red.wav
+[   30095] Red Flag
+[   30104] icons/iconf_red1
+[   30121] models/flags/r_flag.md3
+[   30145] sound/feedback/flagtk_red.wav
+[   30175] team_CTF_redflag
+[   30192] Flight
+[   30199] icons/flight
+[   30212] models/powerups/instant/flight_ring.md3
+[   30252] models/powerups/instant/flight.md3
+[   30287] sound/items/flight.wav
+[   30310] item_flight
+[   30322] sound/items/regen.wav
+[   30344] Regeneration
+[   30357] icons/regen
+[   30369] models/powerups/instant/regen_ring.md3
+[   30408] models/powerups/instant/regen.md3
+[   30442] sound/items/regeneration.wav
+[   30471] item_regen
+[   30482] Frozen
+[   30489] item_frozen
+[   30501] Invisibility
+[   30514] icons/invis
+[   30526] models/powerups/instant/invis_ring.md3
+[   30565] models/powerups/instant/invis.md3
+[   30599] sound/items/invisibility.wav
+[   30628] item_invis
+[   30639] Speed
+[   30645] icons/haste
+[   30657] models/powerups/instant/haste_ring.md3
+[   30696] models/powerups/instant/haste.md3
+[   30730] sound/items/haste.wav
+[   30752] item_haste
+[   30763] sound/items/airout.wav sound/items/protect3.wav
+[   30811] Rebreather
+[   30822] icons/envirosuit
+[   30839] models/powerups/instant/enviro_ring.md3
+[   30879] models/powerups/instant/enviro.md3
+[   30914] sound/items/protect.wav
+[   30938] item_enviro
+[   30950] sound/items/damage2.wav sound/items/damage3.wav
+[   30998] Quad Damage
+[   31010] icons/quad
+[   31021] models/powerups/instant/quad_ring.md3
+[   31059] models/powerups/instant/quad.md3
+[   31092] sound/items/quaddamage.wav
+[   31119] item_quad
+[   31129] sound/items/use_medkit.wav
+[   31156] Medkit
+[   31163] icons/medkit
+[   31176] models/powerups/holdable/medkit_sphere.md3
+[   31219] models/powerups/holdable/medkit.md3
+[   31255] holdable_medkit
+[   31271] Personal Teleporter
+[   31291] icons/teleporter
+[   31308] models/powerups/holdable/teleporter.md3
+[   31348] sound/items/holdable.wav
+[   31373] holdable_teleporter
+[   31397] icons/icona_bfg
+[   31413] models/powerups/ammo/bfgam.md3
+[   31444] ammo_bfg
+[   31453] Slugs
+[   31459] icons/icona_railgun
+[   31479] models/powerups/ammo/railgunam.md3
+[   31514] ammo_slugs
+[   31525] Rockets
+[   31533] icons/icona_rocket
+[   31552] models/powerups/ammo/rocketam.md3
+[   31586] ammo_rockets
+[   31599] Lightning
+[   31609] icons/icona_lightning
+[   31631] models/powerups/ammo/lightningam.md3
+[   31668] ammo_lightning
+[   31683] Cells
+[   31689] icons/icona_plasma
+[   31708] models/powerups/ammo/plasmaam.md3
+[   31742] ammo_cells
+[   31753] Grenades
+[   31762] icons/icona_grenade
+[   31782] models/powerups/ammo/grenadeam.md3
+[   31817] ammo_grenades
+[   31831] Bullets
+[   31839] icons/icona_machinegun
+[   31862] models/powerups/ammo/machinegunam.md3
+[   31900] ammo_bullets
+[   31913] Shells
+[   31920] icons/icona_shotgun
+[   31940] models/powerups/ammo/shotgunam.md3
+[   31975] sound/misc/am_pkup.wav
+[   31998] ammo_shells
+[   32010] Grappling Hook
+[   32025] icons/iconw_grapple
+[   32045] models/weapons2/grapple/grapple.md3
+[   32081] weapon_grapplinghook
+[   32102] BFG10K
+[   32109] icons/iconw_bfg
+[   32125] models/weapons2/bfg/bfg.md3
+[   32153] weapon_bfg
+[   32164] Plasma Gun
+[   32175] icons/iconw_plasma
+[   32194] models/weapons2/plasma/plasma.md3
+[   32228] weapon_plasmagun
+[   32245] IonFuser
+[   32254] Railgun
+[   32262] icons/iconw_railgun
+[   32282] models/weapons2/railgun/railgun.md3
+[   32318] weapon_railgun
+[   32333] Lightning Gun
+[   32347] icons/iconw_lightning
+[   32369] models/weapons2/lightning/lightning.md3
+[   32409] weapon_lightning
+[   32426] Rocket Launcher
+[   32442] icons/iconw_rocket
+[   32461] models/weapons2/rocketl/rocketl.md3
+[   32497] weapon_rocketlauncher
+[   32519] sound/weapons/grenade/hgrenb1a.wav sound/weapons/grenade/hgrenb2a.wav
+[   32589] Grenade Launcher
+[   32606] icons/iconw_grenade
+[   32626] models/weapons2/grenadel/grenadel.md3
+[   32664] weapon_grenadelauncher
+[   32687] Minigun
+[   32695] icons/iconw_machinegun
+[   32718] models/weapons2/machinegun/machinegun.md3
+[   32760] weapon_machinegun
+[   32778] SuperShotgun
+[   32791] icons/iconw_shotgun
+[   32811] models/weapons2/shotgun/shotgun.md3
+[   32847] weapon_shotgun
+[   32862] Gauntlet
+[   32871] icons/iconw_gauntlet
+[   32892] models/weapons2/gauntlet/gauntlet.md3
+[   32930] sound/misc/w_pkup.wav
+[   32952] weapon_gauntlet
+[   32968] Mega Health
+[   32980] icons/iconh_mega
+[   32997] models/powerups/health/mega_sphere.md3
+[   33036] models/powerups/health/mega_cross.md3
+[   33074] sound/items/m_health.wav
+[   33099] item_health_mega
+[   33116] 50 Health
+[   33126] icons/iconh_red
+[   33142] models/powerups/health/large_sphere.md3
+[   33182] models/powerups/health/large_cross.md3
+[   33221] sound/items/l_health.wav
+[   33246] item_health_large
+[   33264] 25 Health
+[   33274] icons/iconh_yellow
+[   33293] models/powerups/health/medium_sphere.md3
+[   33334] models/powerups/health/medium_cross.md3
+[   33374] sound/items/n_health.wav
+[   33399] item_health
+[   33411] 5 Health
+[   33420] icons/iconh_green
+[   33438] models/powerups/health/small_sphere.md3
+[   33478] models/powerups/health/small_cross.md3
+[   33517] sound/items/s_health.wav
+[   33542] item_health_small
+[   33560] Heavy Armor
+[   33572] icons/iconr_red
+[   33588] models/powerups/armor/armor_red.md3
+[   33624] sound/misc/ar3_pkup.wav
+[   33648] item_armor_body
+[   33664] Armor
+[   33670] icons/iconr_yellow
+[   33689] models/powerups/armor/armor_yel.md3
+[   33725] sound/misc/ar2_pkup.wav
+[   33749] item_armor_combat
+[   33767] Armor Shard
+[   33779] icons/iconr_shard
+[   33797] models/powerups/armor/shard_sphere.md3
+[   33836] models/powerups/armor/shard.md3
+[   33868] sound/misc/ar1_pkup.wav
+[   33892] item_armor_shard
+[   33912] (null)
+[   33920] BIG Info string length exceeded
+[   33953] Info string length exceeded
+[   33982] \%s\%s
+[   33989] Can't use keys or values with a "
+[   34024] Can't use keys or values with a semicolon
+[   34067] Can't use keys or values with a \
+[   34102] Info_SetValueForKey: oversize infostring
+[   34143] Info_RemoveKey_Big: oversize infostring
+[   34183] Info_RemoveKey: oversize infostring
+[   34219] Info_ValueForKey: oversize infostring
+[   34258] Com_sprintf: overflow of %i in %i
+[   34293] Com_sprintf: overflowed bigbuffer
+[   34327] Q_strcat: already overflowed
+[   34356] Q_strncpyz: destsize < 1
+[   34381] Q_strncpyz: NULL src
+[   34402] Q_strncpyz: NULL dest
+[   34428] MatchToken: %s != %s
+[   34449] WARNING: %s, line %d: %s
+[   34475] ERROR: %s, line %d: %s
+[   34502] %s%s
+[   34507] Disguise
+[   34516] disguisemenu
+[   34529] Cloak
+[   34535] cloak
+[   34541] assassin
+[   34550] razor
+[   34556] Assassin
+[   34565] sniper
+[   34572] bitterman
+[   34582] Sniper
+[   34589] Laser Defense
+[   34603] laserd
+[   34610] gunner
+[   34617] major
+[   34623] Gunner
+[   34630] arsonist
+[   34639] visor
+[   34645] Arsonist
+[   34654] Defuse Plasma
+[   34668] defuse
+[   34675] Long Plasmabomb
+[   34691] Plasmabomb long
+[   34707] Med Plasmabomb
+[   34722] Plasmabomb medium
+[   34740] Short Plasmabomb
+[   34757] Plasmabomb short
+[   34774] Kamikaze
+[   34783] kamikaze
+[   34792] Cyborg
+[   34799] marine
+[   34806] ranger
+[   34813] Marine
+[   34820] Alarm
+[   34826] alarm
+[   34832] Supply Depot
+[   34845] supplydepot
+[   34857] Upgrade Sentry
+[   34872] sentry upgrade
+[   34887] Sentry On/Off
+[   34901] sentry
+[   34908] engineer
+[   34917] sarge
+[   34923] Engineer
+[   34932] Injection Menu
+[   34947] drugmenu
+[   34956] Medical Depot
+[   34970] meddepot
+[   34979] nurse
+[   34985] mynx
+[   34990] Nurse
+[   34996] Camera
+[   35003] spycam
+[   35010] Create Decoy
+[   35023] decoy
+[   35029] recon
+[   35035] slash
+[   35041] Recon
+[   35047] keel
+[   35052] cyborg

@@ -1,0 +1,117 @@
+=== QVM Analysis: ui.qvm ===
+Module type: qagame
+Instructions: 91618
+Code: 274752 bytes
+Data: 13144 bytes
+Lit (strings): 21916 bytes
+BSS: 1889676 bytes
+Functions: 645
+Unique internal calls: 408
+System calls used: 72
+String literals: 1728
+
+--- System Calls ---
+  syscall_51: 4 calls
+  syscall_52: 1 calls
+  syscall_54: 1 calls
+  syscall_55: 1 calls
+  syscall_56: 3 calls
+  syscall_59: 3 calls
+  syscall_60: 2 calls
+  syscall_61: 25 calls
+  syscall_62: 2 calls
+  syscall_65: 1 calls
+  syscall_66: 5 calls
+  syscall_67: 3 calls
+  syscall_68: 6 calls
+  syscall_69: 7 calls
+  syscall_70: 1 calls
+  syscall_71: 2 calls
+  syscall_72: 1 calls
+  syscall_73: 1 calls
+  syscall_74: 2 calls
+  syscall_75: 1 calls
+  syscall_76: 7 calls
+  syscall_77: 9 calls
+  syscall_78: 5 calls
+  syscall_79: 5 calls
+  syscall_80: 5 calls
+  syscall_81: 1 calls
+  syscall_83: 4 calls
+  syscall_84: 1 calls
+  syscall_85: 1 calls
+  syscall_86: 2 calls
+  syscall_87: 1 calls
+  trap_AdjustAreaPortalState: 1 calls
+  trap_AreasConnected: 2 calls
+  trap_BotLibDefine: 21 calls
+  trap_BotLibLoadMap: 3 calls
+  trap_BotLibShutdown: 36 calls
+  trap_BotLibStartFrame: 8 calls
+  trap_BotLibUpdateEntity: 4 calls
+  trap_BotLibVarGet: 2 calls
+  trap_BotLibVarSet: 20 calls
+  trap_Cvar_Register: 170 calls
+  trap_Cvar_Set: 5 calls
+  trap_Cvar_Update: 63 calls
+  trap_Cvar_VariableIntegerValue: 66 calls
+  trap_DebugPolygonCreate: 7 calls
+  trap_DebugPolygonDelete: 7 calls
+  trap_DropClient: 15 calls
+  trap_EntitiesInBox: 1 calls
+  trap_EntityContactCapsule: 2 calls
+  trap_Error: 11 calls
+  trap_FS_FCloseFile: 12 calls
+  trap_FS_FOpenFile: 1 calls
+  trap_FS_Read: 1 calls
+  trap_FS_Seek: 6 calls
+  trap_FS_Write: 49 calls
+  trap_GetConfigstring: 5 calls
+  trap_GetServerinfo: 7 calls
+  trap_GetUserinfo: 58 calls
+  trap_InPVS: 40 calls
+  trap_InPVSIgnorePortals: 12 calls
+  trap_LocateGameData: 4 calls
+  trap_Milliseconds: 3 calls
+  trap_PointContents: 1 calls
+  trap_Print: 4 calls
+  trap_RealTime: 14 calls
+  trap_SendConsoleCommand: 8 calls
+  trap_SendServerCommand: 9 calls
+  trap_SetConfigstring: 9 calls
+  trap_SetUserinfo: 1 calls
+  trap_Trace: 3 calls
+  trap_TraceCapsule: 1 calls
+  trap_UnlinkEntity: 4 calls
+
+--- Largest Functions (by instruction count) ---
+  func_16454: 3369 insns, locals=1404 near "StartServer"
+  func_60521: 1696 insns, locals=184
+  func_63975: 1217 insns, locals=116
+  func_15272: 1091 insns, locals=1148 near "capturelimit"
+  func_62218: 1064 insns, locals=176
+  func_59562: 958 insns, locals=232
+  func_77303: 952 insns, locals=128
+  func_35204: 884 insns, locals=1344
+  func_39958: 850 insns, locals=96
+  func_53137: 833 insns, locals=664
+  func_14465: 806 insns, locals=1200 near "ui_mapIndex"
+  func_10549: 739 insns, locals=56
+  func_55623: 718 insns, locals=1152
+  func_63283: 691 insns, locals=132
+  func_30001: 654 insns, locals=164 near "%i%%"
+  func_24324: 651 insns, locals=72
+  func_22363: 629 insns, locals=4456
+  func_30927: 624 insns, locals=1484 near "mapname"
+  func_1409: 585 insns, locals=136
+  func_56612: 564 insns, locals=1176
+  func_73181: 541 insns, locals=1552 near "g_arenasFile"
+  func_76498: 538 insns, locals=44
+  func_8336: 532 insns, locals=132
+  func_75972: 525 insns, locals=44
+  func_28512: 506 insns, locals=344 near "cl_downloadSize"
+  func_37816: 503 insns, locals=52
+  func_75028: 496 insns, locals=112
+  func_65798: 485 insns, locals=96
+  func_85376: 468 insns, locals=112
+  func_20653: 459 insns, locals=1124 near "cl_motdString"

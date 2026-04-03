@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- Language definition for Q3 Virtual Machine processor -->
+<language_definitions>
+  <language processor="QVM"
+           endian="little"
+           size="32"
+           variant="default"
+           version="1.0"
+           slafile="QVM.sla"
+           processorspec="QVM.pspec"
+           id="QVM:LE:32:default">
+    <description>Quake III Arena Virtual Machine (QVM) bytecode</description>
+    <compiler name="default" spec="QVM.cspec" id="default"/>
+  </language>
+</language_definitions>

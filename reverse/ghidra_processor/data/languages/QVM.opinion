@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- Opinion file maps file format traits to language -->
+<opinions>
+  <constraint loader="Raw Binary" compilerSpecID="default">
+    <constraint primary="0" processor="QVM" endian="little" size="32"/>
+  </constraint>
+</opinions>

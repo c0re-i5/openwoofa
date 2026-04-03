@@ -1,0 +1,39 @@
+# Build artifacts
+wfa/build/
+*.o
+*.so
+*.dylib
+*.dll
+
+# Downloaded archives and distributions
+*.zip
+*.tar.gz
+*.pk3
+
+# Third-party source / engine (not our code)
+q3e/
+q3src/
+
+# Game distribution packages (downloaded from WFA site)
+FullWFA35b/
+MapPack/
+Standard_Configs/
+WFAHD-Full-Installer/
+
+# Reverse engineering - large extracted assets & project files
+reverse/pak35_extract/
+reverse/pak35b_extract/
+reverse/pak35_vm/
+reverse/pak35b_vm/
+reverse/ghidra_project/
+reverse/__pycache__/
+__pycache__/
+*.pyc
+
+# Editor / OS junk
+*.swp
+*.swo
+*~
+.DS_Store
+Thumbs.db
+.vscode/

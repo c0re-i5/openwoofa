@@ -1,0 +1,403 @@
+#!/usr/bin/env python3
+"""
+QVM to Flat Binary Converter for Ghidra Import
+
+Converts a QVM bytecode file to a flat binary where each instruction
+occupies exactly 8 bytes (4-byte opcode + 4-byte param), making instruction
+addresses predictable at insn_index * 8.
+
+Also generates:
+ - A Ghidra Python script for importing labels, comments, and cross-references
+ - A symbol file mapping addresses to function names
+
+Usage:
+    python3 qvm_to_binary.py <qvm_file> [--type qagame|cgame|ui] [--output-dir DIR]
+
+Then in Ghidra:
+  1. File -> Import File -> select the .bin file
+  2. Language: "DATA:LE:32:default" or create a custom processor
+  3. Once open, run the generated _ghidra_annotate.py script via Script Manager
+"""
+
+import struct
+import sys
+import os
+import json
+import argparse
+
+# Import shared opcode/syscall definitions
+sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
+from qvm_disasm import OPCODES, QAGAME_SYSCALLS, CGAME_SYSCALLS, QVMFile
+
+
+def convert_to_flat_binary(qvm, output_path):
+    """Convert QVM instructions to 8-byte-per-instruction flat binary.
+    
+    Format per instruction:
+      Bytes 0-3: opcode (LE uint32)
+      Bytes 4-7: parameter (LE int32, 0 if no param)
+    
+    This gives predictable addressing: instruction N is at offset N*8.
+    """
+    with open(output_path, 'wb') as f:
+        for byte_off, op, param in qvm.instructions:
+            f.write(struct.pack('<I', op))
+            f.write(struct.pack('<i', param if param is not None else 0))
+    
+    return len(qvm.instructions) * 8
+
+
+def generate_ghidra_script(qvm, script_path, bin_name, module_type):
+    """Generate a Ghidra Jython script that annotates the flat binary."""
+    
+    functions = qvm.find_functions()
+    calls, syscall_refs = qvm.find_call_targets()
+    string_refs = qvm.find_string_refs()
+    
+    # Build function info: start_insn -> (end_insn, locals_size, first_string_hint)
+    func_info = {}
+    for i, (start_idx, locals_size) in enumerate(functions):
+        # Find end of function
+        end_idx = start_idx
+        for j in range(start_idx + 1, min(start_idx + 10000, len(qvm.instructions))):
+            if qvm.instructions[j][1] == 0x04:  # LEAVE
+                end_idx = j
+                break
+            if qvm.instructions[j][1] == 0x03 and j > start_idx:  # next ENTER
+                end_idx = j - 1
+                break
+        
+        # Find first string reference in function body
+        hint = ""
+        for j in range(start_idx, min(start_idx + 40, end_idx + 1)):
+            if j in string_refs:
+                s = string_refs[j]
+                if len(s) >= 3 and len(s) < 60:
+                    hint = s
+                    break
+        
+        func_info[start_idx] = (end_idx, locals_size, hint)
+    
+    # Determine meaningful function names from string hints
+    func_names = {}
+    name_counts = {}
+    
+    for start_idx, (end_idx, locals, hint) in func_info.items():
+        if hint:
+            # Try to derive a name from the string hint
+            name = _derive_func_name(hint)
+            if name:
+                count = name_counts.get(name, 0)
+                name_counts[name] = count + 1
+                if count > 0:
+                    name = f"{name}_{count}"
+                func_names[start_idx] = name
+            else:
+                func_names[start_idx] = f"func_{start_idx}"
+        else:
+            func_names[start_idx] = f"func_{start_idx}"
+    
+    # Known vmMain entry points (from Q3 SDK)
+    if module_type == "qagame":
+        vmMain_cases = {
+            0: "GAME_INIT",
+            1: "GAME_SHUTDOWN",
+            2: "GAME_CLIENT_CONNECT",
+            3: "GAME_CLIENT_BEGIN",
+            4: "GAME_CLIENT_USERINFO_CHANGED",
+            5: "GAME_CLIENT_DISCONNECT",
+            6: "GAME_CLIENT_COMMAND",
+            7: "GAME_CLIENT_THINK",
+            8: "GAME_RUN_FRAME",
+            9: "GAME_CONSOLE_COMMAND",
+        }
+    elif module_type == "cgame":
+        vmMain_cases = {
+            0: "CG_INIT",
+            1: "CG_SHUTDOWN",
+            2: "CG_CONSOLE_COMMAND",
+            3: "CG_DRAW_ACTIVE_FRAME",
+            4: "CG_CROSSHAIR_PLAYER",
+            5: "CG_LAST_ATTACKER",
+            6: "CG_KEY_EVENT",
+            7: "CG_MOUSE_EVENT",
+            8: "CG_EVENT_HANDLING",
+        }
+    elif module_type == "ui":
+        vmMain_cases = {
+            0: "UI_GETAPIVERSION",
+            1: "UI_INIT",
+            2: "UI_SHUTDOWN",
+            3: "UI_KEY_EVENT",
+            4: "UI_MOUSE_EVENT",
+            5: "UI_REFRESH",
+            6: "UI_IS_FULLSCREEN",
+            7: "UI_SET_ACTIVE_MENU",
+            8: "UI_CONSOLE_COMMAND",
+            9: "UI_DRAW_CONNECT_SCREEN",
+        }
+    else:
+        vmMain_cases = {}
+    
+    # Write the Ghidra Python script
+    with open(script_path, 'w') as f:
+        f.write(f'''# Ghidra Python Annotation Script for {bin_name}
+# Auto-generated by qvm_to_binary.py
+# Module type: {module_type}
+#
+# This script annotates a flat binary converted from QVM bytecode.
+# Each instruction is 8 bytes: 4-byte opcode + 4-byte parameter.
+#
+# Usage: Run this script from Ghidra's Script Manager after importing
+#        the .bin file as a raw binary (Language: DATA:LE:32:default).
+#
+# @category QVM
+# @author WFA Reverse Engineering Toolkit
+
+from ghidra.program.model.symbol import SourceType
+from ghidra.program.model.listing import CodeUnit
+from ghidra.app.cmd.label import AddLabelCmd
+import ghidra.program.model.data as data
+import base64
+
+def get_addr(insn_idx):
+    """Convert instruction index to flat binary address."""
+    return currentProgram.getAddressFactory().getDefaultAddressSpace().getAddress(insn_idx * 8)
+
+def set_label(addr, name):
+    """Set a label at an address."""
+    cmd = AddLabelCmd(addr, name, SourceType.USER_DEFINED)
+    cmd.applyTo(currentProgram)
+
+def set_comment(addr, comment, comment_type=CodeUnit.EOL_COMMENT):
+    """Set a comment at an address."""
+    listing = currentProgram.getListing()
+    cu = listing.getCodeUnitAt(addr)
+    if cu is not None:
+        cu.setComment(comment_type, comment)
+
+def set_plate_comment(addr, comment):
+    """Set a plate (function header) comment."""
+    set_comment(addr, comment, CodeUnit.PLATE_COMMENT)
+
+def b(s):
+    """Decode base64 string."""
+    return base64.b64decode(s).decode("utf-8")
+
+print("=== QVM Annotation Script ===")
+print("Module: {module_type}")
+print("")
+
+# --- Apply function labels ---
+print("Applying function labels...")
+''')
+        
+        def _b64(s):
+            """Base64 encode a string for safe embedding in generated script."""
+            import base64 as b64mod
+            return b64mod.b64encode(s.encode('utf-8')).decode('ascii')
+        
+        for start_idx, name in sorted(func_names.items()):
+            end_idx, locals, hint = func_info[start_idx]
+            f.write(f'set_label(get_addr({start_idx}), "{name}")\n')
+            if hint:
+                plate = f"Locals: {locals} bytes | First string: {hint}"
+                f.write(f'set_plate_comment(get_addr({start_idx}), b("{_b64(plate)}"))\n')
+        
+        f.write(f'\nprint("Applied {len(func_names)} function labels")\n\n')
+        
+        # String reference comments
+        f.write('# --- Apply string reference comments ---\n')
+        f.write('print("Applying string references...")\n')
+        
+        for insn_idx, s in sorted(string_refs.items()):
+            safe_s = s[:80]
+            f.write(f'set_comment(get_addr({insn_idx}), b("{_b64(safe_s)}"))\n')
+        
+        f.write(f'\nprint("Applied {len(string_refs)} string references")\n\n')
+        
+        # Syscall comments
+        f.write('# --- Apply syscall comments ---\n')
+        f.write('print("Applying syscall labels...")\n')
+        
+        for name, callers in sorted(syscall_refs.items()):
+            for caller_idx in callers:
+                f.write(f'set_comment(get_addr({caller_idx}), "CALL {name}")\n')
+        
+        total_syscalls = sum(len(v) for v in syscall_refs.values())
+        f.write(f'\nprint("Applied {total_syscalls} syscall annotations")\n\n')
+        
+        # vmMain entry metadata 
+        f.write('# --- vmMain entry point ---\n')
+        f.write('set_label(get_addr(0), "vmMain")\n')
+        vmMain_comment = "vmMain - VM entry point\\n"
+        for case_num, case_name in sorted(vmMain_cases.items()):
+            vmMain_comment += f"  case {case_num}: {case_name}\\n"
+        f.write(f'set_plate_comment(get_addr(0), "{vmMain_comment}")\n\n')
+        
+        f.write('print("=== Annotation complete ===")\n')
+
+
+def generate_symbols_file(qvm, output_path, module_type):
+    """Generate a JSON symbols file with all analysis data."""
+    functions = qvm.find_functions()
+    calls, syscall_refs = qvm.find_call_targets()
+    string_refs = qvm.find_string_refs()
+    
+    symbols = {
+        "module_type": module_type,
+        "instruction_count": len(qvm.instructions),
+        "code_length": qvm.code_length,
+        "data_length": qvm.data_length,
+        "lit_length": qvm.lit_length,
+        "bss_length": qvm.bss_length,
+        "functions": [],
+        "strings": {},
+        "syscall_refs": {},
+    }
+    
+    for start_idx, locals_size in functions:
+        # Find end of function
+        end_idx = start_idx
+        for j in range(start_idx + 1, min(start_idx + 10000, len(qvm.instructions))):
+            if qvm.instructions[j][1] == 0x04:  # LEAVE
+                end_idx = j
+                break
+        
+        # String hints
+        hints = []
+        for j in range(start_idx, min(start_idx + 40, end_idx + 1)):
+            if j in string_refs:
+                hints.append(string_refs[j])
+        
+        # Internal calls made
+        internal_calls = []
+        for j in range(start_idx, end_idx + 1):
+            byte_off, op, param = qvm.instructions[j]
+            if op == 0x05 and j > 0:  # CALL
+                prev_off, prev_op, prev_param = qvm.instructions[j - 1]
+                if prev_op == 0x08 and prev_param is not None and prev_param >= 0:
+                    internal_calls.append(prev_param)
+        
+        symbols["functions"].append({
+            "start": start_idx,
+            "end": end_idx, 
+            "size": end_idx - start_idx,
+            "locals": locals_size,
+            "string_hints": hints[:5],
+            "calls": internal_calls,
+            "called_by": calls.get(start_idx, []),
+        })
+    
+    for idx, s in string_refs.items():
+        symbols["strings"][str(idx)] = s
+    
+    for name, callers in syscall_refs.items():
+        symbols["syscall_refs"][name] = callers
+    
+    with open(output_path, 'w') as f:
+        json.dump(symbols, f, indent=2)
+
+
+def generate_data_binary(qvm, output_path):
+    """Export the data segment as a separate binary for Ghidra import."""
+    with open(output_path, 'wb') as f:
+        f.write(bytes(qvm.data))
+
+
+def _derive_func_name(hint):
+    """Try to derive a short function name from a string hint."""
+    import re
+    
+    # Known patterns
+    patterns = [
+        (r'^G_', lambda m: hint.split('(')[0].split(':')[0].strip()),
+        (r'^CG_', lambda m: hint.split('(')[0].split(':')[0].strip()),
+        (r'^UI_', lambda m: hint.split('(')[0].split(':')[0].strip()),
+        (r'^BG_', lambda m: hint.split('(')[0].split(':')[0].strip()),
+        (r'^weapon_', lambda m: f"spawn_{hint.split()[0]}"),
+        (r'^item_', lambda m: f"spawn_{hint.split()[0]}"),
+        (r'^team_', lambda m: f"spawn_{hint.split()[0]}"),
+        (r'^info_', lambda m: f"spawn_{hint.split()[0]}"),
+        (r'^trigger_', lambda m: f"spawn_{hint.split()[0]}"),
+        (r'^func_', lambda m: f"spawn_{hint.split()[0]}"),
+        (r'^target_', lambda m: f"spawn_{hint.split()[0]}"),
+        (r'^misc_', lambda m: f"spawn_{hint.split()[0]}"),
+        (r'^MOD_', lambda m: f"handle_{hint}"),
+    ]
+    
+    for pattern, namer in patterns:
+        m = re.match(pattern, hint)
+        if m:
+            name = namer(m)
+            # Sanitize
+            name = re.sub(r'[^a-zA-Z0-9_]', '_', name)
+            name = name[:48]
+            return name
+    
+    # For command strings
+    if hint in ("class", "special", "alarm", "cloak", "disguise",
+                "kamikaze", "plasmabomb", "sentry", "meddepot",
+                "supplydepot", "laserd", "detpipes", "decoy"):
+        return f"cmd_{hint}"
+    
+    return None
+
+
+def main():
+    parser = argparse.ArgumentParser(description="QVM to Flat Binary Converter for Ghidra")
+    parser.add_argument("qvm_file", help="Path to .qvm file")
+    parser.add_argument("--type", choices=["qagame", "cgame", "ui"], default="qagame",
+                        help="Module type (default: qagame)")
+    parser.add_argument("--output-dir", default=None,
+                        help="Output directory (default: same as input)")
+    args = parser.parse_args()
+    
+    if args.output_dir is None:
+        args.output_dir = os.path.dirname(os.path.abspath(args.qvm_file))
+    
+    os.makedirs(args.output_dir, exist_ok=True)
+    
+    basename = os.path.splitext(os.path.basename(args.qvm_file))[0]
+    
+    print(f"Loading {args.qvm_file} (type: {args.type})...")
+    qvm = QVMFile(args.qvm_file, args.type)
+    
+    print(f"  Instructions: {len(qvm.instructions)}")
+    print(f"  Code: {qvm.code_length} bytes")
+    print(f"  Data: {qvm.data_length} bytes")
+    print(f"  Lit: {qvm.lit_length} bytes")
+    print(f"  Strings: {len(qvm.strings)}")
+    
+    # 1. Flat binary
+    bin_path = os.path.join(args.output_dir, f"{basename}_flat.bin")
+    size = convert_to_flat_binary(qvm, bin_path)
+    print(f"\nFlat binary: {bin_path} ({size} bytes)")
+    
+    # 2. Data segment binary
+    data_path = os.path.join(args.output_dir, f"{basename}_data.bin")
+    generate_data_binary(qvm, data_path)
+    print(f"Data segment: {data_path} ({len(qvm.data)} bytes)")
+    
+    # 3. Ghidra annotation script
+    script_path = os.path.join(args.output_dir, f"{basename}_ghidra_annotate.py")
+    generate_ghidra_script(qvm, script_path, basename, args.type)
+    print(f"Ghidra script: {script_path}")
+    
+    # 4. Symbols JSON
+    sym_path = os.path.join(args.output_dir, f"{basename}_symbols.json")
+    generate_symbols_file(qvm, sym_path, args.type)
+    print(f"Symbols: {sym_path}")
+    
+    print(f"\n=== Import Instructions ===")
+    print(f"1. In Ghidra, File -> Import File")
+    print(f"2. Select: {bin_path}")
+    print(f"3. Format: Raw Binary")
+    print(f"4. Language: DATA:LE:32:default (or x86:LE:32:default for navigability)")
+    print(f"5. After import, open in CodeBrowser")
+    print(f"6. Run script: {script_path}")
+    print(f"7. Optionally import data segment at a separate base address")
+
+
+if __name__ == "__main__":
+    main()

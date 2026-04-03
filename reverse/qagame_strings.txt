@@ -1,0 +1,2989 @@
+[ 695686] t>m;]?
+[ 695702] t?z7
+[ 695723] >hxs?
+[ 695786] Y?z7
+[ 695830] t>m;]?
+[ 695843] >hxs?
+[ 695879] >I-0?D
+[ 695919] >I-0
+[ 695938] O?z7
+[ 695948] m;]?
+[ 695960] I-0?
+[ 695986] O?z7
+[ 696020] m;]?
+[ 696044] hxs?
+[ 696080] hxs?
+[ 696090] t>m;]?
+[ 696103] >hxs?
+[ 696118] O?z7
+[ 696126] t>m;]?
+[ 696139] >hxs?
+[ 696154] O?z7
+[ 696211] >I-0?
+[ 696219] ?m;]?
+[ 696230] t>I-0?
+[ 696246] O?z7
+[ 696275] >I-0?
+[ 696304] hxs?
+[ 696340] m;]?
+[ 696350] t>hxs?
+[ 696366] O?z7
+[ 696385] p7?D
+[ 696399] ?m;]?
+[ 696414] O?z7
+[ 696424] hxs?
+[ 696486] O?z7
+[ 696496] m;]?
+[ 696508] hxs?
+[ 696547] >I-0?
+[ 696562] t>m;]
+[ 696575] >I-0
+[ 696580] I-0?
+[ 696646] t>m;]
+[ 696671] >hxs
+[ 696707] >hxs
+[ 696834] t>m;]
+[ 696859] >I-0
+[ 696880] I-0?
+[ 696931] >hxs
+[ 696966] t>m;]
+[ 696979] >hxs
+[ 697141] [&>m;]
+[ 697167] ?I-0
+[ 697200] m;]?
+[ 697212] I-0?z7
+[ 697260] hxs?
+[ 697272] m;]?
+[ 697284] hxs?z7
+[ 697327] >I-0
+[ 697344] I-0?I-0?
+[ 697431] >m;]
+[ 697559] >I-0
+[ 697568] I-0?
+[ 701500] %4i: %s
+
+[ 701509] NULL ent->think
+[ 701525] Warning Please report NULL THINK: %s LOG on the bug forum
+
+[ 701584] none
+[ 701589] leader
+[ 701596] print "Team vote passed.
+"
+[ 701623] print "Team vote failed.
+"
+[ 701650] print "%s is the new team leader
+"
+[ 701685] print "%s is not on the team anymore
+"
+[ 701724] print "%s is not connected
+"
+[ 701761] g_gametype 4
+[ 701774] commandpoint
+[ 701787] g_gametype 8
+[ 701800] Warmup:
+
+[ 701809] print "Blue hit the capturelimit.
+"
+[ 701845] Capturelimit hit.
+[ 701863] print "Red hit the capturelimit.
+"
+[ 701898] print "%s^7 hit the fraglimit.
+"
+[ 701931] print "Blue hit the fraglimit.
+"
+[ 701964] Fraglimit hit.
+[ 701979] print "Red hit the fraglimit.
+"
+[ 702011] Timelimit hit.
+[ 702026] print "Timelimit hit.
+"
+[ 702050] OverTime limit hit.
+[ 702070] print "OverTime limit hit.
+"
+[ 702099] spLose
+
+[ 702107] spWin
+
+[ 702114] score: %i  ping: %i  client: %i %s
+
+[ 702150] red:%i  blue:%i
+
+[ 702167] Exit: %s
+
+[ 702177] %3i:%i%i 
+[ 702187]  changing to %s
+
+[ 702204] map q3ctf1
+
+[ 702219] map %s
+
+[ 702227] map_restart 0
+
+[ 702242] mapvotemenu "%i"
+[ 702259] ml "%s"
+[ 702267] info_player_intermission
+[ 702302] ShutdownGame:
+
+[ 702317] ==== ShutdownGame ====
+
+[ 702341] sv_floodprotect
+[ 702357] bot_enable
+[ 702368] sound/player/gurp2.wav
+[ 702391] sound/player/gurp1.wav
+[ 702414] models/mapobjects/podium/podium4.md3
+[ 702451] com_buildScript
+[ 702504] This map is not compatible with Weapons Factory Arena v3.5
+
+[ 702564] Not logging to disk.
+
+[ 702586] InitGame: %s
+
+[ 702662] WARNING: Couldn't open logfile: %s
+
+[ 702698] sound/player/fry.wav
+[ 702719] gamedate: %s
+
+[ 702733] gamename: %s
+
+[ 702747] ------- Game Initialization -------
+
+[ 702784] print "Server: %s changed to %s
+"
+[ 702818] updating Cvar %s
+
+[ 702838] g_gametype %i is out of range, defaulting to 0
+
+[ 702886] textures/ctf2/blueteam02
+[ 702911] textures/ctf2/blueteam01
+[ 702936] team_icon/stroggs_blue
+[ 702959] textures/ctf2/redteam02
+[ 702983] textures/ctf2/redteam01
+[ 703007] team_icon/pagans_red
+[ 703028] %i teams with %i entities
+
+[ 703055] g_rankings
+[ 703066] pmove_msec
+[ 703077] pmove_fixed
+[ 703089] g_smoothClients
+[ 703105] g_enableBreath
+[ 703120] g_enableDust
+[ 703133] ui_singlePlayerActive
+[ 703155] Stroggs
+[ 703163] g_blueteam
+[ 703174] Pagans
+[ 703181] g_redteam
+[ 703191] g_listEntity
+[ 703204] g_allowVote
+[ 703219] g_podiumDrop
+[ 703235] g_podiumDist
+[ 703248] com_blood
+[ 703258] g_motd
+[ 703265] g_debugAlloc
+[ 703278] g_debugDamage
+[ 703292] g_debugMove
+[ 703304] g_inactivity
+[ 703317] g_forcerespawn
+[ 703335] g_weaponTeamRespawn
+[ 703357] g_weaponrespawn
+[ 703375] g_quadfactor
+[ 703393] g_knockback
+[ 703409] g_gravity
+[ 703423] g_speed
+[ 703431] dedicated
+[ 703441] g_needpass
+[ 703452] g_filterBan
+[ 703464] g_banIPs
+[ 703473] g_password
+[ 703484] g_logSync
+[ 703494] games.log
+[ 703504] g_log
+[ 703510] g_doWarmup
+[ 703521] g_warmup
+[ 703530] g_teamForceBalance
+[ 703549] g_teamAutoJoin
+[ 703564] g_friendlyFire
+[ 703579] g_synchronousClients
+[ 703615] g_maphistory
+[ 703631] g_mapvoting
+[ 703643] overtimelimit
+[ 703657] capturelimit
+[ 703670] g_randomteams
+[ 703684] timelimit
+[ 703697] fraglimit
+[ 703707] g_wfdebug
+[ 703717] droppacks
+[ 703727] wfflags
+[ 703735] dmflags
+[ 703743] g_wf_specTimeLimit
+[ 703762] g_wf_teamscoring
+[ 703782] g_wf_warmup
+[ 703794] g_powerPlayerScoring
+[ 703815] g_matchLimits
+[ 703832] g_mapCount
+[ 703843] g_theNextMap
+[ 703856] g_UseRespawnRules
+[ 703874] g_RespawnsPerFlagCap
+[ 703898] g_RespawnDelay
+[ 703915] g_forceTeamBalance
+[ 703934] g_maxGameClients
+[ 703953] sv_maxclients
+[ 703969] g_wf_bankicks
+[ 703983] g_gametype
+[ 703994] maplist.cfg
+[ 704006] g_mapFile
+[ 704016] servercfg.cfg
+[ 704030] g_serverFile
+[ 704043] default
+[ 704051] g_defaultServerConfig
+[ 704073] g_customMapLimits
+[ 704091] 3.5b
+[ 704096] wfversion
+[ 704106] sv_mapname
+[ 704119] g_restarted
+[ 704131] Jan 12 2003
+[ 704143] gamedate
+[ 704156] gamename
+[ 704166] sv_cheats
+[ 704176] EV_TAUNT
+[ 704185] EV_STOPLOOPINGSOUND
+[ 704205] EV_DEBUG_LINE
+[ 704219] EV_SCOREPLUM
+[ 704232] EV_GIB_FROZEN_PLAYER
+[ 704253] EV_GIB_PLAYER
+[ 704267] EV_POWERUP_REGEN
+[ 704284] EV_POWERUP_BATTLESUIT
+[ 704306] EV_POWERUP_QUAD
+[ 704322] EV_OBITUARY
+[ 704334] EV_DEATH3
+[ 704344] EV_DEATH2
+[ 704354] EV_DEATH1
+[ 704364] EV_PAIN
+[ 704372] EV_BULLET
+[ 704382] EV_SHOTGUN
+[ 704393] EV_RAILTRAIL
+[ 704406] EV_MISSILE_MISS_METAL
+[ 704428] EV_MISSILE_MISS
+[ 704444] EV_MISSILE_HIT
+[ 704459] EV_BULLET_HIT_WALL
+[ 704478] EV_BULLET_HIT_FLESH
+[ 704498] EV_GLOBAL_TEAM_SOUND
+[ 704519] EV_GLOBAL_SOUND
+[ 704535] EV_GENERAL_SOUND
+[ 704552] EV_GRENADE_BOUNCE
+[ 704570] EV_PLAYER_TELEPORT_OUT
+[ 704593] EV_PLAYER_TELEPORT_IN
+[ 704615] EV_ITEM_POP
+[ 704627] EV_ITEM_RESPAWN
+[ 704643] EV_USE_ITEM15
+[ 704657] EV_USE_ITEM14
+[ 704671] EV_USE_ITEM13
+[ 704685] EV_USE_ITEM12
+[ 704699] EV_USE_ITEM11
+[ 704713] EV_USE_ITEM10
+[ 704727] EV_USE_ITEM9
+[ 704740] EV_USE_ITEM8
+[ 704753] EV_USE_ITEM7
+[ 704766] EV_USE_ITEM6
+[ 704779] EV_USE_ITEM5
+[ 704792] EV_USE_ITEM4
+[ 704805] EV_USE_ITEM3
+[ 704818] EV_USE_ITEM2
+[ 704831] EV_USE_ITEM1
+[ 704844] EV_USE_ITEM0
+[ 704857] EV_FIRE_WEAPON
+[ 704872] EV_CHANGE_WEAPON
+[ 704889] EV_NOAMMO
+[ 704899] EV_GLOBAL_ITEM_PICKUP
+[ 704921] EV_ITEM_PICKUP
+[ 704936] EV_WATER_CLEAR
+[ 704951] EV_WATER_UNDER
+[ 704966] EV_WATER_LEAVE
+[ 704981] EV_WATER_TOUCH
+[ 704996] EV_JUMP
+[ 705004] EV_JUMP_PAD
+[ 705016] EV_FALL_FAR
+[ 705028] EV_FALL_MEDIUM
+[ 705043] EV_FALL_SHORT
+[ 705057] EV_STEP_16
+[ 705068] EV_STEP_12
+[ 705079] EV_STEP_8
+[ 705089] EV_STEP_4
+[ 705099] EV_SWIM
+[ 705107] EV_FOOTWADE
+[ 705119] EV_FOOTSPLASH
+[ 705133] EV_FOOTSTEP_GRAVEL
+[ 705152] EV_FOOTSTEP_SAND
+[ 705169] EV_FOOTSTEP_GRASS
+[ 705187] EV_FOOTSTEP_SNOW
+[ 705204] EV_FOOTSTEP_METAL
+[ 705222] EV_FOOTSTEP
+[ 705234] EV_NONE
+[ 705242] BG_EvaluateTrajectoryDelta: unknown trType: %i
+[ 705289] BG_EvaluateTrajectory: unknown trType: %i
+[ 705331] BG_CanItemBeGrabbed: IT_BAD
+[ 705359] BG_CanItemBeGrabbed: index out of range
+[ 705399] not found name %s
+
+[ 705418] HoldableItem not found
+[ 705441] Plague
+[ 705448] item_plague
+[ 705460] EMP Grenade
+[ 705472] weapon_empgrenade
+[ 705490] DartGun
+[ 705498] icons/iconw_dartgun
+[ 705518] models/weapons2/dartgun/dartgun.md3
+[ 705554] weapon_dartlauncher
+[ 705574] Knife
+[ 705580] icons/iconw_knife
+[ 705598] models/weapons2/knife/knife.md3
+[ 705630] weapon_knife
+[ 705643] Shrapnel Grenade
+[ 705660] weapon_shrapnelgrenade
+[ 705683] Pipe Bomb
+[ 705693] models/weapons2/wfgrenade/detmine.md3
+[ 705731] weapon_pipebombgrenade
+[ 705754] Napalm Mine
+[ 705766] weapon_napalmgrenade
+[ 705787] Plague Grenade
+[ 705802] icons/iconw_plague
+[ 705821] models/weapons2/wfgrenade/w_pgrenade.md3
+[ 705862] weapon_plaguegrenade
+[ 705883] Flash Grenade
+[ 705897] icons/iconw_flashgrenade
+[ 705922] weapon_flashgrenade
+[ 705942] Hand Grenade
+[ 705955] icons/iconw_handgrenade
+[ 705979] models/weapons2/wfgrenade/handgrenade.md3
+[ 706021] weapon_handgrenade
+[ 706040] Turret Grenade
+[ 706055] icons/iconw_turret
+[ 706074] models/weapons2/wfgrenade/turret.md3
+[ 706111] weapon_turretgrenade
+[ 706132] GoodYear Grenade
+[ 706149] icons/iconw_goodyear
+[ 706170] models/weapons2/wfgrenade/w_goodyear.md3
+[ 706211] weapon_goodyeargrenade
+[ 706234] Magnotron Grenade
+[ 706252] icons/iconw_magnotron
+[ 706274] models/weapons2/wfgrenade/w_longgrenade.md3
+[ 706318] weapon_magnotrongrenade
+[ 706342] Proximity Mine
+[ 706357] icons/iconw_proxmine
+[ 706378] models/weapons2/wfgrenade/proxmine.md3
+[ 706417] weapon_proximitygrenade
+[ 706445] item_emp
+[ 706454] sound/specials/kamikaze/kami_cntdwn.wav
+[ 706494] Kamikaze
+[ 706503] icons/kamikaze
+[ 706518] item_kami
+[ 706528] Burst into Flames
+[ 706546] item_onfire
+[ 706558] Cloaking Device
+[ 706574] item_cloak
+[ 706589] icons/iconw_uzi
+[ 706605] models/weapons2/uzi/uzi.md3
+[ 706633] weapon_uzi
+[ 706644] Freeze Gun
+[ 706655] weapon_freezegun
+[ 706672] FlameThrower
+[ 706685] icons/iconw_flamethrower
+[ 706710] models/weapons2/flamethrower/flamethrower.md3
+[ 706756] weapon_flamethrower
+[ 706776] Sentry Killer
+[ 706790] weapon_sentrykiller
+[ 706810] Napalm Launcher
+[ 706826] icons/iconw_napalmlauncher
+[ 706853] weapon_napalmlauncher
+[ 706875] Flachette Gun
+[ 706889] icons/iconw_flachettegun
+[ 706914] models/weapons2/flachettegun/flachettegun.md3
+[ 706960] weapon_flachettegun
+[ 706980] Shotgun
+[ 706988] icons/iconw_singleshotgun
+[ 707014] models/weapons2/singleshotgun/singleshotgun.md3
+[ 707062] weapon_singleshotgun
+[ 707083] Hyperblaster
+[ 707096] icons/iconw_hyperblaster
+[ 707121] models/weapons2/hyperblaster/hyperblaster.md3
+[ 707167] weapon_hyperblaster
+[ 707187] Pistol
+[ 707194] icons/iconw_pistol
+[ 707213] models/weapons2/pistol/pistol.md3
+[ 707247] weapon_pistol
+[ 707261] Mega ChainGun
+[ 707275] icons/iconw_megachaingun
+[ 707300] models/weapons2/megachaingun/megachaingun.md3
+[ 707346] weapon_megachaingun
+[ 707366] SniperRifle
+[ 707378] icons/iconw_sniperrifle
+[ 707402] models/weapons2/sniperrifle/sniperrifle.md3
+[ 707446] weapon_sniperrifle
+[ 707465] Antidote
+[ 707474] item_antidote
+[ 707488] Ammo Pack
+[ 707498] icons/icon_ammopack
+[ 707518] models/mapobjects/ammopack/ammopack.md3
+[ 707558] item_pack
+[ 707568] sound/feedback/flagcap_blu.wav sound/feedback/flagtk_blu.wav sound/feedback/flagret_blu.wav
+[ 707660] Blue Flag
+[ 707670] icons/iconf_blu1
+[ 707687] models/flags/b_flag.md3
+[ 707711] sound/feedback/flagtk_blu.wav
+[ 707741] team_CTF_blueflag
+[ 707759] sound/feedback/flagcap_red.wav sound/feedback/flagtk_red.wav sound/feedback/flagret_red.wav
+[ 707851] Red Flag
+[ 707860] icons/iconf_red1
+[ 707877] models/flags/r_flag.md3
+[ 707901] sound/feedback/flagtk_red.wav
+[ 707931] team_CTF_redflag
+[ 707948] Flight
+[ 707955] icons/flight
+[ 707968] models/powerups/instant/flight_ring.md3
+[ 708008] models/powerups/instant/flight.md3
+[ 708043] sound/items/flight.wav
+[ 708066] item_flight
+[ 708078] sound/items/regen.wav
+[ 708100] Regeneration
+[ 708113] icons/regen
+[ 708125] models/powerups/instant/regen_ring.md3
+[ 708164] models/powerups/instant/regen.md3
+[ 708198] sound/items/regeneration.wav
+[ 708227] item_regen
+[ 708238] Frozen
+[ 708245] item_frozen
+[ 708257] Invisibility
+[ 708270] icons/invis
+[ 708282] models/powerups/instant/invis_ring.md3
+[ 708321] models/powerups/instant/invis.md3
+[ 708355] sound/items/invisibility.wav
+[ 708384] item_invis
+[ 708395] Speed
+[ 708401] icons/haste
+[ 708413] models/powerups/instant/haste_ring.md3
+[ 708452] models/powerups/instant/haste.md3
+[ 708486] sound/items/haste.wav
+[ 708508] item_haste
+[ 708519] sound/items/airout.wav sound/items/protect3.wav
+[ 708567] Rebreather
+[ 708578] icons/envirosuit
+[ 708595] models/powerups/instant/enviro_ring.md3
+[ 708635] models/powerups/instant/enviro.md3
+[ 708670] sound/items/protect.wav
+[ 708694] item_enviro
+[ 708706] sound/items/damage2.wav sound/items/damage3.wav
+[ 708754] Quad Damage
+[ 708766] icons/quad
+[ 708777] models/powerups/instant/quad_ring.md3
+[ 708815] models/powerups/instant/quad.md3
+[ 708848] sound/items/quaddamage.wav
+[ 708875] item_quad
+[ 708885] sound/items/use_medkit.wav
+[ 708912] Medkit
+[ 708919] icons/medkit
+[ 708932] models/powerups/holdable/medkit_sphere.md3
+[ 708975] models/powerups/holdable/medkit.md3
+[ 709011] holdable_medkit
+[ 709027] Personal Teleporter
+[ 709047] icons/teleporter
+[ 709064] models/powerups/holdable/teleporter.md3
+[ 709104] sound/items/holdable.wav
+[ 709129] holdable_teleporter
+[ 709153] icons/icona_bfg
+[ 709169] models/powerups/ammo/bfgam.md3
+[ 709200] ammo_bfg
+[ 709209] Slugs
+[ 709215] icons/icona_railgun
+[ 709235] models/powerups/ammo/railgunam.md3
+[ 709270] ammo_slugs
+[ 709281] Rockets
+[ 709289] icons/icona_rocket
+[ 709308] models/powerups/ammo/rocketam.md3
+[ 709342] ammo_rockets
+[ 709355] Lightning
+[ 709365] icons/icona_lightning
+[ 709387] models/powerups/ammo/lightningam.md3
+[ 709424] ammo_lightning
+[ 709439] Cells
+[ 709445] icons/icona_plasma
+[ 709464] models/powerups/ammo/plasmaam.md3
+[ 709498] ammo_cells
+[ 709509] Grenades
+[ 709518] icons/icona_grenade
+[ 709538] models/powerups/ammo/grenadeam.md3
+[ 709573] ammo_grenades
+[ 709587] Bullets
+[ 709595] icons/icona_machinegun
+[ 709618] models/powerups/ammo/machinegunam.md3
+[ 709656] ammo_bullets
+[ 709669] Shells
+[ 709676] icons/icona_shotgun
+[ 709696] models/powerups/ammo/shotgunam.md3
+[ 709731] sound/misc/am_pkup.wav
+[ 709754] ammo_shells
+[ 709766] Grappling Hook
+[ 709781] icons/iconw_grapple
+[ 709801] models/weapons2/grapple/grapple.md3
+[ 709837] weapon_grapplinghook
+[ 709858] BFG10K
+[ 709865] icons/iconw_bfg
+[ 709881] models/weapons2/bfg/bfg.md3
+[ 709909] weapon_bfg
+[ 709920] Plasma Gun
+[ 709931] icons/iconw_plasma
+[ 709950] models/weapons2/plasma/plasma.md3
+[ 709984] weapon_plasmagun
+[ 710001] IonFuser
+[ 710010] Railgun
+[ 710018] icons/iconw_railgun
+[ 710038] models/weapons2/railgun/railgun.md3
+[ 710074] weapon_railgun
+[ 710089] Lightning Gun
+[ 710103] icons/iconw_lightning
+[ 710125] models/weapons2/lightning/lightning.md3
+[ 710165] weapon_lightning
+[ 710182] Rocket Launcher
+[ 710198] icons/iconw_rocket
+[ 710217] models/weapons2/rocketl/rocketl.md3
+[ 710253] weapon_rocketlauncher
+[ 710275] sound/weapons/grenade/hgrenb1a.wav sound/weapons/grenade/hgrenb2a.wav
+[ 710345] Grenade Launcher
+[ 710362] icons/iconw_grenade
+[ 710382] models/weapons2/grenadel/grenadel.md3
+[ 710420] weapon_grenadelauncher
+[ 710443] Minigun
+[ 710451] icons/iconw_machinegun
+[ 710474] models/weapons2/machinegun/machinegun.md3
+[ 710516] weapon_machinegun
+[ 710534] SuperShotgun
+[ 710547] icons/iconw_shotgun
+[ 710567] models/weapons2/shotgun/shotgun.md3
+[ 710603] weapon_shotgun
+[ 710618] Gauntlet
+[ 710627] icons/iconw_gauntlet
+[ 710648] models/weapons2/gauntlet/gauntlet.md3
+[ 710686] sound/misc/w_pkup.wav
+[ 710708] weapon_gauntlet
+[ 710724] Mega Health
+[ 710736] icons/iconh_mega
+[ 710753] models/powerups/health/mega_sphere.md3
+[ 710792] models/powerups/health/mega_cross.md3
+[ 710830] sound/items/m_health.wav
+[ 710855] item_health_mega
+[ 710872] 50 Health
+[ 710882] icons/iconh_red
+[ 710898] models/powerups/health/large_sphere.md3
+[ 710938] models/powerups/health/large_cross.md3
+[ 710977] sound/items/l_health.wav
+[ 711002] item_health_large
+[ 711020] 25 Health
+[ 711030] icons/iconh_yellow
+[ 711049] models/powerups/health/medium_sphere.md3
+[ 711090] models/powerups/health/medium_cross.md3
+[ 711130] sound/items/n_health.wav
+[ 711155] item_health
+[ 711167] 5 Health
+[ 711176] icons/iconh_green
+[ 711194] models/powerups/health/small_sphere.md3
+[ 711234] models/powerups/health/small_cross.md3
+[ 711273] sound/items/s_health.wav
+[ 711298] item_health_small
+[ 711316] Heavy Armor
+[ 711328] icons/iconr_red
+[ 711344] models/powerups/armor/armor_red.md3
+[ 711380] sound/misc/ar3_pkup.wav
+[ 711404] item_armor_body
+[ 711420] Armor
+[ 711426] icons/iconr_yellow
+[ 711445] models/powerups/armor/armor_yel.md3
+[ 711481] sound/misc/ar2_pkup.wav
+[ 711505] item_armor_combat
+[ 711523] Armor Shard
+[ 711535] icons/iconr_shard
+[ 711553] models/powerups/armor/shard_sphere.md3
+[ 711592] models/powerups/armor/shard.md3
+[ 711624] sound/misc/ar1_pkup.wav
+[ 711648] item_armor_shard
+[ 711668] (null)
+[ 711676] %%% PmoveSingle Weapon 0 Bug Caught %%%
+
+[ 711717] %%% PM_Weapon Weapon 0 Bug Caught %%%
+
+[ 711756] %i:Land
+
+[ 711765] %i:steep
+
+[ 711775] %i:kickoff
+
+[ 711787] %i:lift
+
+[ 711796] %i:allsolid
+
+[ 711809] %i:stepped
+
+[ 711821] %i:bend can't step
+
+[ 711844] BIG Info string length exceeded
+
+[ 711877] Info string length exceeded
+
+[ 711906] \%s\%s
+[ 711913] Can't use keys or values with a "
+
+[ 711948] Can't use keys or values with a semicolon
+
+[ 711991] Can't use keys or values with a \
+
+[ 712026] Info_SetValueForKey: oversize infostring
+[ 712067] Info_RemoveKey_Big: oversize infostring
+[ 712107] Info_RemoveKey: oversize infostring
+[ 712143] Info_ValueForKey: oversize infostring
+[ 712182] Com_sprintf: overflow of %i in %i
+
+[ 712217] Com_sprintf: overflowed bigbuffer
+[ 712251] Q_strcat: already overflowed
+[ 712280] Q_strncpyz: destsize < 1
+[ 712305] Q_strncpyz: NULL src
+[ 712326] Q_strncpyz: NULL dest
+[ 712352] MatchToken: %s != %s
+[ 712373] WARNING: %s, line %d: %s
+
+[ 712399] ERROR: %s, line %d: %s
+
+[ 712426] %s%s
+[ 712432] battle nbg: time out
+[ 712453] battle nbg: enemy dead
+[ 712476] battle nbg: no enemy
+[ 712497] battle nbg: bot dead
+[ 712518] battle nbg: intermission
+[ 712543] battle nbg: observer
+[ 712564] battle NBG
+[ 712575] battle retreat: nbg
+[ 712595] battle retreat: no way out
+[ 712622] battle retreat: another enemy
+[ 712652] battle retreat: lost enemy
+[ 712679] battle retreat: wants to chase
+[ 712710] battle retreat: enemy dead
+[ 712737] battle retreat: no enemy
+[ 712762] battle retreat: bot dead
+[ 712787] battle retreat: intermission
+[ 712816] battle retreat: observer
+[ 712841] battle retreat
+[ 712856] battle chase: wants to retreat
+[ 712887] battle chase: nbg
+[ 712905] battle chase: time out
+[ 712928] battle chase: no enemy area
+[ 712956] battle chase: better enemy
+[ 712983] battle chase: no enemy
+[ 713006] battle chase: bot dead
+[ 713029] battle chase: intermission
+[ 713056] battle chase: observer
+[ 713079] battle chase
+[ 713092] battle fight: wants to retreat
+[ 713123] battle fight: enemy out of sight
+[ 713156] battle fight: chat hit someone
+[ 713187] battle fight: chat health decreased
+[ 713223] battle fight: invisible
+[ 713247] battle fight: enemy dead
+[ 713272] battle fight: no enemy
+[ 713295] battle fight: bot dead
+[ 713318] battle fight: intermission
+[ 713345] battle fight: observer
+[ 713368] battle fight
+[ 713381] ltg seek: nbg
+[ 713395] seek ltg: found enemy
+[ 713417] seek ltg: random chat
+[ 713439] seek ltg: bot dead
+[ 713458] seek ltg: intermission
+[ 713481] seek ltg: observer
+[ 713500] seek LTG
+[ 713509] seek nbg: found enemy
+[ 713531] seek nbg: time out
+[ 713550] seek nbg: bot dead
+[ 713569] seek nbg: intermision
+[ 713591] seek nbg: observer
+[ 713610] no goal
+[ 713618] seek NBG
+[ 713627] activate entity: found enemy
+[ 713656] activate entity: activated
+[ 713683] activate entity: time out
+[ 713709] activate entity: no goal
+[ 713734] activate entity: bot dead
+[ 713760] activate entity: intermission
+[ 713790] active entity: observer
+[ 713814] activate entity
+[ 713830] rockets
+
+[ 713839] respawn: respawned
+[ 713858] respawn
+[ 713866] stand: time out
+[ 713882] stand: found enemy
+[ 713901] stand
+[ 713907] observer: left observer
+[ 713931] observer
+[ 713940] intermission: chat
+[ 713959] intermission
+[ 713972] followme
+[ 713981] lead_stop
+[ 713991] onreturnflag
+[ 714004] returnflag_start
+[ 714021] ongetflag
+[ 714031] captureflag_start
+[ 714049] patrol_stop
+[ 714061] patrol_start
+[ 714074]  to 
+[ 714079] inposition
+[ 714090] camp_arrive
+[ 714102] camp_stop
+[ 714112] camp_start
+[ 714123] getitem_gotit
+[ 714137] getitem_notthere
+[ 714154] getitem_start
+[ 714168] kill_done
+[ 714178] kill_start
+[ 714189] defend_stop
+[ 714201] ondefense
+[ 714211] defend_start
+[ 714224] accompany_cannotfind
+[ 714245] BotLongTermGoal: go for air
+[ 714273] accompany_arrive
+[ 714290] accompany_stop
+[ 714305] accompany_start
+[ 714325] help_start
+[ 714336] %s at %2.1f entered %s: %s from %s
+
+[ 714373] %s at %1.1f switched more than %d AI nodes
+
+[ 714420] CTF without Blue Flag
+
+[ 714443] Blue Flag
+[ 714453] CTF without Red Flag
+
+[ 714475] Red Flag
+[ 714486] g_spSkill
+[ 714496] bot_predictobstacles
+[ 714517] bot_challenge
+[ 714531] bot_nochat
+[ 714544] bot_fastchat
+[ 714557] bot_grapple
+[ 714569] bot_rocketjump
+[ 714584] g_gametype
+[ 714595] %s at %1.1f switched more than %d AI nodes
+
+[ 714639] BotDeathmatchAI: chat enter game
+[ 714672] BotDeathmatchAI: no ai node
+[ 714700] team %s
+[ 714712] *falling1.wav
+[ 714726] EV_GENERAL_SOUND: eventParm (%d) out of range
+
+[ 714773] sound/items/poweruprespawn.wav
+[ 714804] EV_GLOBAL_SOUND: eventParm (%d) out of range
+
+[ 714850] BotCheckConsoleMessages: reply chat
+[ 714886] **** no valid reply ****
+
+[ 714940] bot_testrchat
+[ 714954] %s: I have to activate a %s at %1.1f %1.1f %1.1f in area %d
+
+[ 715015] %s: I have to shoot at a %s from %1.1f %1.1f %1.1f in area %d
+
+[ 715078] BotGoForActivateGoal
+[ 715099] target_delay
+[ 715112] target_relay
+[ 715125] func_timer
+[ 715136] trigger_multiple
+[ 715153] BotGetActivateGoal: entity with target "%s" has no classname
+
+[ 715215] BotGetActivateGoal: no entity with target "%s"
+
+[ 715263] target
+[ 715270] BotGetActivateGoal: entity with model "%s" has no targetname
+
+[ 715332] targetname
+[ 715343] func_button
+[ 715355] origin
+[ 715362] spawnflags
+[ 715373] func_door
+[ 715383] BotGetActivateGoal: entity with model %s has no classname
+
+[ 715442] classname
+[ 715452] BotGetActivateGoal: no entity found with model %s
+
+[ 715507] health
+[ 715514] angle
+[ 715524] mpq3tourney6
+[ 715537] q3tourney6
+[ 715548] mapname
+[ 715556] Invisibility
+[ 715569] Speed
+[ 715575] Battle Suit
+[ 715587] Regeneration
+[ 715600] Quad Damage
+[ 715612] BotCreateWayPoint: Out of waypoints
+
+[ 715655] sv_maxclients
+[ 715669] model
+[ 715675] ClientSkin: client out of range
+
+[ 715710] [client out of range]
+[ 715732] ClientName: client out of range
+
+[ 715765] onfollow
+[ 715774] ihaveflag
+[ 715787] teamtask
+[ 715804] startleader
+[ 715816] iamteamleader
+[ 715830] whoisteamleader
+[ 715846] defend
+[ 715853] cmd_defendbase
+[ 715868] returnflag
+[ 715879] followflagcarrier
+[ 715897] cmd_accompany
+[ 715911] followme
+[ 715920] cmd_accompanyme
+[ 715936] getflag
+[ 715944] cmd_getflag
+[ 715963] : %s
+[ 715972] sv_maxclients
+[ 715991] bot_interbreedcycle
+[ 716011] bot_interbreedbots
+[ 716030] bot_testclusters
+[ 716047] bot_testsolid
+[ 716061] bot_report
+[ 716072] bot_pause
+[ 716089] weapindex_grapple
+[ 716107] offhandgrapple
+[ 716122] cddir
+[ 716128] fs_cdpath
+[ 716138] gamedir
+[ 716146] fs_game
+[ 716154] basedir
+[ 716162] fs_basepath
+[ 716174] aasoptimize
+[ 716186] bot_aasoptimize
+[ 716202] forcewrite
+[ 716213] bot_forcewrite
+[ 716228] forcereachability
+[ 716246] bot_forcereachability
+[ 716268] forceclustering
+[ 716284] bot_forceclustering
+[ 716304] bot_visualizejumppads
+[ 716326] nochat
+[ 716333] bot_nochat
+[ 716348] bot_developer
+[ 716362] max_levelitems
+[ 716377] max_aaslinks
+[ 716390] sv_mapChecksum
+[ 716405] maxentities
+[ 716417] maxclients
+[ 716430] sv_maxclients
+[ 716448] bot_thinktime
+[ 716462] bot_saveroutingcache
+[ 716483] saveroutingcache
+[ 716502] bot_memorydump
+[ 716517] memorydump
+[ 716528] mapname
+[ 716536] bot_testichat
+[ 716550] couldn't load skill %f from %s
+
+[ 716582] AAS not initialized
+
+[ 716603] BotAISetupClient: client %d already setup
+
+[ 716646] botsession%i
+[ 716659] %i %i %i %i %i %i %i %i %f %f %f %f %f %f %f %f %f
+[ 716710] clientLevelShot
+[ 716726] scores
+[ 716733] tchat
+[ 716739] chat
+[ 716744] print
+[ 716757] BotAI: client %d is not setup
+
+[ 716788] bot_interbreedchar
+[ 716807] addbot %s 4 free %i %s%d
+
+[ 716835] bot_reloadcharacters
+[ 716859] g_gametype
+[ 716871] bot_interbreedwrite
+[ 716891] l\%s\c\%s\a\%s
+[ 716906] roaming %s
+[ 716917] harvesting
+[ 716928] attacking the enemy base
+[ 716953] returning flag
+[ 716968] rushing base
+[ 716981] capturing flag
+[ 716996] patrolling
+[ 717007] camping
+[ 717015] killing %s
+[ 717026] getting item %s
+[ 717042] defending %s
+[ 717055] accompanying %s
+[ 717071] helping %s
+[ 717085] ^4BLUE
+
+[ 717097] ^1RED
+
+[ 717104] %-20s%s%s: roaming
+
+[ 717124] %-20s%s%s: harvesting
+
+[ 717147] %-20s%s%s: attacking the enemy base
+
+[ 717184] %-20s%s%s: returning flag
+
+[ 717211] %-20s%s%s: rushing base
+
+[ 717236] %-20s%s%s: capturing flag
+
+[ 717263] %-20s%s%s: patrolling
+
+[ 717286] %-20s%s%s: camping
+
+[ 717306] %-20s%s%s: killing %s
+
+[ 717329] %-20s%s%s: getting item %s
+
+[ 717357] %-20s%s%s: defending %s
+
+[ 717382] %-20s%s%s: accompanying %s
+
+[ 717410] %-20s%s%s: helping %s
+
+[ 717433] ^4F 
+[ 717438] ^1F 
+[ 717451] area %d, cluster %d       
+[ 717479] ^1Solid!                              
+[ 717519] ^1SOLID area
+[ 717533] emtpy area
+[ 717544] unknown print type
+
+[ 717564] ^1Exit: %s
+[ 717575] ^1Fatal: %s
+[ 717587] ^1Error: %s
+[ 717599] ^3Warning: %s
+[ 717616] random_insult
+[ 717630] random_misc
+[ 717642] hit_nokill
+[ 717653] hit_nodeath
+[ 717665] hit_talking
+[ 717677] enemy_suicide
+[ 717692] kill_praise
+[ 717704] kill_insult
+[ 717716] kill_telefrag
+[ 717730] kill_rail
+[ 717740] kill_gauntlet
+[ 717754] kill_teammate
+[ 717768] death_praise
+[ 717781] death_insult
+[ 717794] death_bfg
+[ 717804] death_rail
+[ 717815] death_gauntlet
+[ 717830] death_telefrag
+[ 717845] death_suicide
+[ 717859] death_cratered
+[ 717874] death_lava
+[ 717885] death_slime
+[ 717897] death_drown
+[ 717909] death_teammate
+[ 717924] [world]
+[ 717932] level_end
+[ 717942] level_end_lose
+[ 717957] level_end_victory
+[ 717975] level_start
+[ 717987] vtaunt
+[ 717994] game_exit
+[ 718004] [invalid var]
+[ 718018] game_enter
+[ 718029] [unknown weapon]
+[ 718046] Grapple
+[ 718054] BFG10K
+[ 718061] Lightning Gun
+[ 718075] Railgun
+[ 718083] Plasmagun
+[ 718093] Rocket Launcher
+[ 718109] Grenade Launcher
+[ 718126] Machinegun
+[ 718137] Gauntlet
+[ 718146] Shotgun
+[ 718154] mapname
+[ 718166] sv_maxclients
+[ 718180] wantonoffense
+[ 718194] wantondefense
+[ 718208] whoisleader
+[ 718220] stopleader
+[ 718231] returnflag
+[ 718242] followflagcarrier
+[ 718260] followme
+[ 718269] camp
+[ 718274] patrol
+[ 718281] defendflag
+[ 718292] defend
+[ 718299] offense
+[ 718307] getflag
+[ 718319] keepinmind
+[ 718330] startleader
+[ 718342] iamteamleader
+[ 718356] whereareyou
+[ 718368] onpatrol
+[ 718377] dismissed
+[ 718388] unknown match type
+
+[ 718408] the part of my brain to create formations has been damaged
+[ 718467] location
+[ 718476] blue
+[ 718485] teamlocation
+[ 718498] Blue Flag
+[ 718508] Red Flag
+[ 718517] Heavy Armor
+[ 718529] Armor
+[ 718535] Flight
+[ 718542] Invisibility
+[ 718555] Speed
+[ 718561] Battle Suit
+[ 718573] Regeneration
+[ 718586] Quad Damage
+[ 718598] BFG10K
+[ 718605] Lightning Gun
+[ 718619] Railgun
+[ 718627] Plasmagun
+[ 718637] Rocket Launcher
+[ 718653] Grenade Launcher
+[ 718670] Shotgun
+[ 718678] roaming
+[ 718686] returningflag
+[ 718700] rushingbase
+[ 718712] capturingflag
+[ 718726] patrolling
+[ 718737] camping
+[ 718745] killing
+[ 718753] gettingitem
+[ 718765] defending
+[ 718775] accompanying
+[ 718788] helping
+[ 718796] I'm the team leader
+
+[ 718817] taunt
+[ 718823] kill
+[ 718828] dismissed
+[ 718838] checkpoint_confirm
+[ 718857] %1.0f %1.0f %1.0f
+[ 718875] checkpoint_invalid
+[ 718894] %f %f %f
+[ 718903] noteam
+[ 718910] inteam
+[ 718918] leftteam
+[ 718927] joinedteam
+[ 718942] keepinmind
+[ 718953] whereareyou
+[ 718965] whereis
+[ 718973] whois
+[ 718983] I need more key points to patrol
+
+[ 719017] what do you say?
+[ 719034] sv_maxclients
+[ 719048] respawnsleft "0
+"
+[ 719066] You have %i respawn(s) remaining this capture.
+
+[ 719114] respawntime "0
+"
+[ 719131] respawnsleft "%i
+"
+[ 719150] respawnsleft "32000
+"
+[ 719172] respawntime "%i
+"
+[ 719190] centerview
+
+[ 719202] You have regained full health, this has cured your injured leg.
+
+[ 719272] pmove_msec
+[ 719283] %s was killed for holding the flag for 2 minutes. This player's IP Address is %s.
+
+[ 719366] WARNING, IF YOU DO THIS AGAIN, YOU WILL BE KICKED OFF THE SERVER.
+
+[ 719433] WARNING, YOU HAVE BEEN KILLED FOR HOLDING THE FLAG FOR MORE THAN 2 MINUTES.
+
+[ 719510] %s was kicked off the server for holding the flag for 2 minutes two times during one game. This player's IP Address is %s.
+
+[ 719634] clientkick %d
+
+[ 719649] %s has been kicked off the server for holding the flag for more than 2 minutes twice during one game.
+
+[ 719752] NOTE: YOU HAVE BEEN KICKED OFF THE SERVER FOR HOLDING THE FLAG FOR MORE THAN 2 MINUTES.
+
+[ 719841] cp "YOU HAVE HAD THE FLAG FOR 110 SECONDS!
+"
+[ 719886] WARNING, YOU HAVE HAD THE FLAG FOR 110 SECONDS.  YOU MUST DROP OR CAPTURE IT IN THE NEXT 10 SECONDS.
+
+[ 719988] cp "YOU HAVE HAD THE FLAG FOR 90 SECONDS!
+"
+[ 720032] WARNING, YOU HAVE HAD THE FLAG FOR 90 SECONDS.  YOU MUST DROP OR CAPTURE IT IN THE NEXT 30 SECONDS.
+
+[ 720133] func_gameEvents
+[ 720149] sound/items/n_health.wav
+[ 720174] cp "Ten seconds until inactivity drop!
+"
+[ 720215] Dropped due to inactivity
+[ 720241] WARNING, YOU WILL BE KICKED FOR SPECTATING TOO LONG IN 60 SECONDS.  JOIN THE GAME!
+
+[ 720325] WARNING, YOU WILL BE KICKED FOR SPECTATING TOO LONG IN 30 SECONDS.  JOIN THE GAME!
+
+[ 720409] clientkick %i
+
+[ 720424] sound/player/gurp2.wav
+[ 720447] sound/player/gurp1.wav
+[ 720470] *drown.wav
+[ 720481] sound/specials/onfire/airhiss1.wav
+[ 720516] models/mapobjects/podium/podium4.md3
+[ 720553] podium
+[ 720560] g_podiumDrop
+[ 720573] g_podiumDist
+[ 720586] ^1ERROR: out of gentities
+
+[ 720613]  %i %i %i
+[ 720623] postgame %i %i %i %i %i %i %i %i %i %i %i %i %i %i
+[ 720674] postgame %i %i 0 0 0 0 0 0
+[ 720701] bots
+[ 720706] training
+[ 720715] special
+[ 720726] timelimit
+[ 720736] fraglimit
+[ 720746] mapname
+[ 720756] bot_minplayers
+[ 720771] ^1Invalid bot number: %i
+
+[ 720797] %i bots parsed
+
+[ 720813] .bot
+[ 720818] scripts/bots.txt
+[ 720835] g_botsFile
+[ 720846] addbot %s %f free %i
+
+[ 720870] %-16s %-16s %-20s %-20s
+
+[ 720895] bots/default_c.c
+[ 720912] UnnamedPlayer
+[ 720926] ^1name             model            aifile              funname
+
+[ 720991] loaddeferred
+
+[ 721005] cl_running
+[ 721016] Usage: Addbot <botname> [skill 1-5] [team] [msec delay] [altname]
+
+[ 721083] bot_enable
+[ 721094] %5.2f
+[ 721100] ^1Start server with more 'open' slots (or check setting of sv_maxclients cvar).
+
+[ 721181] ^1Unable to add bot.  All player slots are in use.
+
+[ 721233] ^1Error: bot has no aifile specified
+
+[ 721271] aifile
+[ 721280] color2
+[ 721289] color1
+[ 721300] male
+[ 721305] gender
+[ 721312] team_headmodel
+[ 721327] headmodel
+[ 721337] team_model
+[ 721348] visor/default
+[ 721371] handicap
+[ 721380] %1.2f
+[ 721389] snaps
+[ 721401] rate
+[ 721406] ^1Error: '%s' is not a WFA bot.
+
+[ 721439] botclass
+[ 721448] funname
+[ 721456] ^1Error: Bot '%s' not defined
+
+[ 721487] BotAISetupClient failed
+[ 721511] team
+[ 721516] skill
+[ 721522] characterfile
+[ 721536] ^3Unable to delay spawn
+
+[ 721561] model
+[ 721567] kick %s
+
+[ 721576] addbot %s %f %s %i
+
+[ 721596] blue
+[ 721605] g_spSkill
+[ 721615] name
+[ 721620] play sound/player/announce/%s.wav
+
+[ 721655] default
+[ 721674] %i arenas parsed
+
+[ 721692] scripts/
+[ 721701] .arena
+[ 721708] scripts
+[ 721716] scripts/arenas.txt
+[ 721736] g_arenasFile
+[ 721749] ^1file too large: %s is %i, max allowed is %i
+[ 721795] ^1file not found: %s
+
+[ 721820] \num\
+[ 721826] <NULL>
+[ 721835] Unexpected end of info file
+
+[ 721864] Max infos exceeded
+
+[ 721884] Missing { in info file
+
+[ 721913] disconnected
+[ 721926] ClientDisconnect: %i
+
+[ 721948] player
+[ 721955] This map is not compatible with Weapons Factory Arena v3.5
+
+[ 722015] cl1 "%s"
+[ 722024] updatecloak "%d %d
+"
+[ 722045] ClientBegin: %i
+
+[ 722062] print "%s^7 entered the game
+"
+[ 722093] print "%s^7 connected
+"
+[ 722117] %s-%i, %i at %i:%i
+[ 722136] ClientConnect: %i, Name: %s, Ip: %s DATE: %s
+
+[ 722182] botclass
+[ 722191] BotConnectfailed
+[ 722208] Invalid password
+[ 722225] none
+[ 722230] password
+[ 722239] Temporarily Banned.
+[ 722259] Banned.
+[ 722318] ClientUserinfoChanged: %i %s
+
+[ 722348] n\%s\t\%i\model\%s\hmodel\%s\g_redteam\%s\g_blueteam\%s\c1\%s\c2\%s\hc\%i\w\%i\l\%i\tt\%d\tl\%d\wfc\%i
+[ 722451] skill
+[ 722457] n\%s\t\%i\model\%s\hmodel\%s\c1\%s\c2\%s\hc\%i\w\%i\l\%i\skill\%s\tt\%d\tl\%d\wfc\%i
+[ 722542] g_blueteam
+[ 722553] g_redteam
+[ 722563] color2
+[ 722570] color1
+[ 722577] teamtask
+[ 722586] teamoverlay
+[ 722600] blue
+[ 722611] team
+[ 722616] headmodel
+[ 722626] model
+[ 722632] handicap
+[ 722641] print "%s^7 renamed to %s
+"
+[ 722669] scoreboard
+[ 722680] name
+[ 722685] cg_predictItems
+[ 722701] localhost
+[ 722714] \name\badinfo
+[ 722728] UnnamedPlayer
+[ 722742] bodyque
+[ 722750] Couldn't find a spawn point
+[ 722778] info_player_deathmatch
+[ 722801] nohumans
+[ 722812] nobots
+[ 722820] mapvotes %i %i %i %i %i %i %i %i %i %i %i %i %i %i %i %i %i %i %i %i %i %i %i %i %i %i
+[ 722907] print "unknown cmd %s
+"
+[ 722931] setviewpos
+[ 722945] vote
+[ 722950] callvote
+[ 722959] where
+[ 722965] kill
+[ 722970] noclip
+[ 722977] notarget
+[ 722990] levelshot
+[ 723000] give
+[ 723005] class
+[ 723011] team
+[ 723016] specteam
+[ 723025] mvote
+[ 723031] ref_password
+[ 723044] stats
+[ 723050] ignore
+[ 723057] menuactive
+[ 723068] followprev
+[ 723079] follownext
+[ 723090] follow
+[ 723097] tell
+[ 723102] flash "%s
+"
+[ 723114] flash
+[ 723120] say_team
+[ 723133] print "usage: setviewpos x y z yaw
+"
+[ 723170] Command Point
+[ 723184] Harvester
+[ 723194] Overload
+[ 723203] One Flag CTF
+[ 723216] Capture the Flag
+[ 723233] Team Deathmatch
+[ 723249] Single Player
+[ 723263] Tournament
+[ 723274] Free For All
+[ 723287] print "%s
+"
+[ 723299] report
+[ 723306] search and destroy
+[ 723325] guard location
+[ 723340] cover me
+[ 723349] come here
+[ 723359] hold this position
+[ 723378] hold your position
+[ 723397] tell: %s to %s: %s
+
+[ 723417] You must wait %d more seconds before you can send messages again.
+
+[ 723484] %s%s
+
+[ 723491] [%s%c%c
+[ 723505] [%s%c%c
+[ 723513] ] (%s)
+[ 723524] (%s%c%c
+[ 723538] (%s%c%c
+[ 723546] ) (%s)
+[ 723556] sayteam: %s: %s
+
+[ 723573] %s%c%c
+[ 723583] say: %s: %s
+
+[ 723596] ^1YOU HAVE TYPED THE WORD REF_PASSWORD SOMEWHERE, USE / FOR COMMANDS
+
+[ 723666] ref_p
+[ 723672] ^1YOU HAVE TYPED THE WORD RCON SOMEWHERE, USE / FOR COMMANDS
+
+[ 723734] rcon
+[ 723739] chat
+[ 723744] tchat
+[ 723750] %s "%s%c%c%s"
+[ 723764] Sorry, your message is too long.
+
+[ 723798] Cmd_FollowCycle_f: bad dir %i
+[ 723828] You cannot join a team while chasing another player.
+
+[ 723882] You cannot join a team until you pick a class.
+
+[ 723930] print "May not switch teams more than once per 5 seconds.
+"
+[ 723990] print "May not switch teams more than once per 2 minutes.
+"
+[ 724050] print "Spectator team
+"
+[ 724074] print "Free team
+"
+[ 724093] print "Red team
+"
+[ 724111] print "Blue team
+"
+[ 724130] cp "NEUTRAL Spector: %s.
+"
+[ 724157] cp "Blue team has too many players.
+"
+[ 724195] sendconsolecmd "changeteam
+"
+[ 724224] cp "Red team has too many players.
+"
+[ 724261] Sorry, that class is not available on the blue team right now.
+
+[ 724325] Sorry, that class is not available on the red team right now.
+
+[ 724390] spectator
+[ 724400] follow2
+[ 724408] follow1
+[ 724416] score
+[ 724422] scoreboard
+[ 724433] print "You may only become a spectator.
+"
+[ 724475] print "May not switch teams while dead when respawn rules are in effect.
+"
+[ 724552] blue
+[ 724563] cp "%s^7 joined the battle.
+"
+[ 724593] cp "%s^7 joined the spectators.
+"
+[ 724627] cp "%s^7 joined the blue team.
+"
+[ 724660] cp "%s^7 joined the red team.
+"
+[ 724695] teamtask
+[ 724704] clientLevelShot
+[ 724720] print "Must be in g_gametype 0 for levelshot
+"
+[ 724767] noclip ON
+
+[ 724778] noclip OFF
+
+[ 724790] notarget ON
+
+[ 724803] notarget OFF
+
+[ 724817] print "%s"
+[ 724828] godmode ON
+
+[ 724840] godmode OFF
+
+[ 724853] Use /drop flag.
+
+[ 724870] Item is not dropable.
+
+[ 724893] unknown item: %s
+
+[ 724911] Flags can only be dropped in MatchMode.
+
+[ 724952] flag
+[ 724962] headshot
+[ 724971] assist
+[ 724978] defend
+[ 724985] gauntletaward
+[ 724999] impressive
+[ 725010] excellent
+[ 725020] armor
+[ 725026] ammo
+[ 725031] health
+[ 725042] print "User %s is not on the server
+"
+[ 725080] print "Client %i is not active
+"
+[ 725113] print "Bad client slot: %i
+"
+[ 725142] print "You must be alive to use this command.
+"
+[ 725190] print "Cheats are not enabled on this server.
+"
+[ 725238] scores %i %i %i%s
+[ 725256]  %i %i %i %i %i %i %i %i %i %i %i %i %i %i %i
+[ 725302] RADI damage = %3.1f dist = %f radius = %3.1f points = %3.1f
+
+[ 725363] attacker team = %i target team = %i
+
+[ 725400] client:%i health:%i damage:%i armor:%i Atype:%i
+
+[ 725449] Your target is protected by a BioSphere cannot be blinded!
+
+[ 725509] ^3You have blinded %s!
+
+[ 725533] ^3You have been blinded by %s!
+
+[ 725565] flash "%d
+"
+[ 725577] ^3You have frozen %s!
+
+[ 725600] ^3You have been frozen by %s!
+
+[ 725631] sound/specials/onfire/airhiss1.wav
+[ 725666] sound/misc/ar1_pkup.wav
+[ 725690] You have shot %s in the leg!
+
+[ 725720] You have been shot in the leg by %s!
+
+[ 725758] func_explosive
+[ 725773] even %i save %i
+
+[ 725790] Kill: %i %i %i: %s killed %s by %s
+
+[ 725826] <bad obituary>
+[ 725841] <world>
+[ 725849] <non-client>
+[ 725862] print "%s committed suicide while plagued by %s.
+"
+[ 725913] team_blueobelisk
+[ 725930] team_redobelisk
+[ 725946] team_CTF_redflag
+[ 725963] team_CTF_blueflag
+[ 725981] item_flagreturn_team1
+[ 726003] item_flagreturn_team2
+[ 726025] MOD_DART_LAUNCHER
+[ 726043] MOD_NAPALMGRENADE
+[ 726061] MOD_PLAGUEGRENADE
+[ 726079] MOD_PIPEBOMB
+[ 726092] MOD_GRAPPLE
+[ 726104] MOD_EMPGRENADE
+[ 726119] MOD_TRIGGER_HURT
+[ 726136] MOD_TARGET_LASER
+[ 726153] MOD_SUICIDE
+[ 726165] MOD_FALLING
+[ 726177] MOD_TELEFRAG
+[ 726190] MOD_CRUSH
+[ 726200] MOD_LAVA
+[ 726209] MOD_SLIME
+[ 726219] MOD_WATER
+[ 726229] MOD_BFG_SPLASH
+[ 726244] MOD_BFG
+[ 726252] MOD_LIGHTNING
+[ 726266] MOD_RAILGUN
+[ 726278] MOD_HG_SPLASH
+[ 726292] MOD_FLASHGRENADE
+[ 726309] MOD_HANDGRENADE
+[ 726325] MOD_SENTRY_ROCKET
+[ 726343] MOD_SENTRY
+[ 726354] MOD_PLAGUE
+[ 726365] MOD_ONFIRE
+[ 726376] MOD_SHRAPNEL
+[ 726389] MOD_TURRET
+[ 726400] MOD_GOODYEAR
+[ 726413] MOD_MAGNOTRON
+[ 726427] MOD_PROXIMITY
+[ 726441] MOD_PLASMABOMB
+[ 726456] MOD_HOMINGMISSILE
+[ 726474] MOD_FLAGTIMER
+[ 726488] MOD_FROZEN
+[ 726499] MOD_FREEZEGUN
+[ 726513] MOD_NURSEHEAL
+[ 726527] MOD_PLASMA_SPLASH
+[ 726545] MOD_PLASMA
+[ 726556] MOD_NAPALM_ALTSPLASH
+[ 726577] MOD_NAPALM_ALTROCKET
+[ 726598] MOD_NAPALM_SPLASH
+[ 726616] MOD_NAPALM_ROCKET
+[ 726634] MOD_SKILLER_SPLASH
+[ 726653] MOD_SENTRYKILLER
+[ 726670] MOD_ROCKET_SPLASH
+[ 726688] MOD_ROCKET
+[ 726699] MOD_GRENADE_SPLASH
+[ 726718] MOD_GRENADE
+[ 726730] MOD_KAMIKAZE
+[ 726743] MOD_FLAMETHROWER_SPLASH
+[ 726767] MOD_FLAMETHROWER
+[ 726784] MOD_FLACHETTEGUN
+[ 726801] MOD_SINGLESHOTGUN
+[ 726819] MOD_IONFUSER
+[ 726832] MOD_HYPERBLASTER
+[ 726849] MOD_KNIFE
+[ 726859] MOD_UZI
+[ 726867] MOD_PISTOL
+[ 726878] MOD_SNIPERRIFLE_LEGSHOT
+[ 726902] MOD_SNIPERRIFLE_HEADSHOT
+[ 726927] MOD_SNIPERRIFLE
+[ 726943] MOD_MEGACHAIN
+[ 726957] MOD_MACHINEGUN
+[ 726972] MOD_GAUNTLET
+[ 726985] MOD_SHOTGUN
+[ 726997] MOD_UNKNOWN
+[ 727009] kamikaze timer
+[ 727024] You don't have a flag
+
+[ 727047] %s dropped the Blue flag!
+
+[ 727074] %s dropped the red flag!
+
+[ 727100] Out of item: %s
+
+[ 727117] Only %d dropped ammo allowed in world at a time
+
+[ 727166] noglobalsound
+[ 727180] wait
+[ 727187] random
+[ 727194] disable_%s
+[ 727205] %i items registered
+
+[ 727226] RegisterItem: NULL
+[ 727249] Slugs
+[ 727255] Rockets
+[ 727263] lightning
+[ 727273] Cells
+[ 727279] Grenades
+[ 727288] Bullets
+[ 727296] Shells
+[ 727303] Antidote
+[ 727312] Ammo Pack
+[ 727322] ^3WARNING: No team_CTF_blueflag in map
+
+[ 727362] Blue Flag
+[ 727372] ^3WARNING: No team_CTF_redflag in map
+
+[ 727411] Red Flag
+[ 727420] FinishSpawningItem: %s startsolid at %s
+
+[ 727461] func_flagEvents
+[ 727477] team_CTF_blueflag
+[ 727495] team_CTF_redflag
+[ 727512] ERROR TEAM ITEM IS BEING FREED
+
+[ 727544] sound/items/kamikazerespawn.wav
+[ 727576] sound/items/poweruprespawn.wav
+[ 727607] RespawnItem: bad teammaster
+[ 727635] Game memory status: %i out of %i bytes allocated
+
+[ 727685] G_Alloc: failed on allocation of %i bytes
+
+[ 727728] G_Alloc of %i bytes (%i left)
+
+[ 727759] func_domEvents
+[ 727774] func_gameEvents
+[ 727790] func_flagEvents
+[ 727806] models/mapobjects/debris/debris4.md3
+[ 727843] models/mapobjects/debris/debris2.md3
+[ 727880] sound/world/brkglas.wav
+[ 727904] sound/world/brkrock.wav
+[ 727928] debris
+[ 727935] %%% InitShooter Weapon 0 Bug Caught %%%
+
+[ 727978] roll
+[ 727983] Couldn't find target for misc_partal_surface
+
+[ 728029] sound/weapons/grapple/grfire.wav
+[ 728062] stream
+[ 728069] sentrykiller
+[ 728082] ^3No cells for homing missile.
+
+[ 728114] ^1Server has disabled Homing - Use Regular Fire Button to avoid this message
+
+[ 728192] rocket
+[ 728203] grenade
+[ 728211] plasma
+[ 728218] sound/weapons/grapple/grhit.wav
+[ 728250] decoy
+[ 728256] Assassins cannot grapple while carrying a flag, RUN!
+
+[ 728310] func_door_rotating
+[ 728329] func_static
+[ 728341] func_plat
+[ 728351] func_door
+[ 728361] home_team2
+[ 728372] home_team1
+[ 728383] func_explosive
+[ 728398] hook
+[ 728407] sentry
+[ 728414] turret
+[ 728427] phase
+[ 728436] WARNING, func_particle spawned with no target.
+
+[ 728484] func_train without a target at %s
+
+[ 728519] path_corner with no targetname at %s
+
+[ 728557] path_corner
+[ 728569] Train corner at %s without a target path_corner
+
+[ 728618] Train corner at %s without a target
+
+[ 728655] func_train at %s with an unfound target
+
+[ 728698] sound/movers/switches/butn2.wav
+[ 728730] height
+[ 728739] wait
+[ 728748] speed
+[ 728754] sound/movers/plats/pt1_end.wav
+[ 728785] sound/movers/plats/pt1_strt.wav
+[ 728817] plat_trigger
+[ 728832] health
+[ 728851] sound/movers/doors/dr1_end.wav
+[ 728882] sound/movers/doors/dr1_strt.wav
+[ 728914] door_trigger
+[ 728933] color
+[ 728939] light
+[ 728949] noise
+[ 728955] Reached_BinaryMover: bad moverState
+[ 728991] pushed_p > &pushed[MAX_GENTITIES]
+[ 729028] Gametype changed, clearing session data.
+
+[ 729070] session
+[ 729078] team
+[ 729083] session%i
+[ 729093] %i %i %i %i %i %i %i %i %i %i
+[ 729124] SpawnEntities: no entities
+[ 729151] Warmup:
+
+[ 729160] g_restarted
+[ 729172] trailbroadcast
+[ 729187] g_enableBreath
+[ 729202] enableBreath
+[ 729215] g_enableDust
+[ 729228] enableDust
+[ 729239] g_gravity
+[ 729253] gravity
+[ 729261] music
+[ 729270] baseq3-1
+[ 729279] SP_worldspawn: The first entity isn't 'worldspawn'
+[ 729330] worldspawn
+[ 729342] G_ParseSpawnVars: MAX_SPAWN_VARS
+[ 729375] G_ParseSpawnVars: closing brace without data
+[ 729420] G_ParseSpawnVars: EOF without closing brace
+[ 729464] G_ParseSpawnVars: found %s when expecting {
+[ 729508] G_AddSpawnVarToken: MAX_SPAWN_CHARS
+[ 729544] gametype
+[ 729553] team_CTF_blueflag
+[ 729571] team_CTF_redflag
+[ 729588] notq3a
+[ 729595] notfree
+[ 729603] notteam
+[ 729613] notsingle
+[ 729623] commandpoint
+[ 729636] harvester
+[ 729646] obelisk
+[ 729654] oneflag
+[ 729666] single
+[ 729673] tournament
+[ 729688] %s doesn't have a spawn function
+
+[ 729722] G_CallSpawn: NULL classname
+
+[ 729751] func_door_rotating
+[ 729770] target_earthquake
+[ 729788] dom_point
+[ 729798] group_info
+[ 729809] item_botroam
+[ 729822] item_flagreturn_team2
+[ 729844] item_flagreturn_team1
+[ 729866] team_CTF_bluespawn
+[ 729885] team_CTF_redspawn
+[ 729903] team_CTF_blueplayer
+[ 729923] team_CTF_redplayer
+[ 729942] shooter_plasma
+[ 729957] shooter_grenade
+[ 729973] shooter_rocket
+[ 729988] misc_portal_camera
+[ 730007] misc_portal_surface
+[ 730027] misc_model
+[ 730038] misc_teleporter_dest
+[ 730059] path_corner
+[ 730071] lightJunior
+[ 730083] info_flare
+[ 730094] misc_portal_sky_surface
+[ 730118] misc_portal_sky
+[ 730134] target_push
+[ 730146] target_location
+[ 730162] target_position
+[ 730178] target_kill
+[ 730190] target_flagevent_relay
+[ 730213] target_domevent_relay
+[ 730235] target_gameevent_relay
+[ 730258] target_relay
+[ 730271] target_teleporter
+[ 730289] target_score
+[ 730302] target_laser
+[ 730315] target_print
+[ 730328] target_speaker
+[ 730343] target_delay
+[ 730356] target_remove_powerups
+[ 730379] target_give
+[ 730391] trigger_noflight
+[ 730408] trigger_hurt
+[ 730421] trigger_teleport
+[ 730438] trigger_push
+[ 730451] trigger_multiple
+[ 730468] trigger_always
+[ 730483] func_explosive
+[ 730498] func_timer
+[ 730509] func_group
+[ 730520] func_train
+[ 730531] func_pendulum
+[ 730545] func_bobbing
+[ 730558] func_rotating
+[ 730572] func_particle
+[ 730586] func_static
+[ 730598] func_domevents
+[ 730613] func_gameevents
+[ 730629] func_flagevents
+[ 730645] func_door
+[ 730655] func_button
+[ 730667] func_plat
+[ 730677] info_camp
+[ 730687] info_notnull
+[ 730700] info_null
+[ 730710] info_player_intermission
+[ 730735] info_player_deathmatch
+[ 730758] info_player_start
+[ 730776] inskyroom
+[ 730786] fsize
+[ 730792] fcolor
+[ 730799] ftype
+[ 730805] frequency
+[ 730815] width
+[ 730821] height
+[ 730828] endsize
+[ 730836] pitch
+[ 730846] srandom
+[ 730854] pcolor
+[ 730861] ptype
+[ 730867] velocity
+[ 730876] duration
+[ 730885] zrandom
+[ 730893] yrandom
+[ 730901] xrandom
+[ 730909] origin3
+[ 730917] distance
+[ 730926] wf_team
+[ 730934] targetShaderNewName
+[ 730954] targetShaderName
+[ 730971] angle
+[ 730977] angles
+[ 730988] light
+[ 730994] health
+[ 731001] count
+[ 731007] random
+[ 731014] wait
+[ 731019] team
+[ 731024] message
+[ 731032] targetname
+[ 731043] target
+[ 731050] speed
+[ 731056] spawnflags
+[ 731067] model2
+[ 731074] model
+[ 731080] origin
+[ 731087] classname
+[ 731097] %f %f %f
+[ 731108] print "server: %s
+"
+[ 731132] g_banIPs
+
+[ 731142] listip
+[ 731149] removeip
+[ 731158] addip
+[ 731164] abort_podium
+[ 731177] botlist
+[ 731185] addbot
+[ 731192] game_memory
+[ 731204] forceteam
+[ 731214] entitylist
+[ 731225] User %s is not on the server
+
+[ 731255] Client %i is not connected
+
+[ 731283] Bad client slot: %i
+
+[ 731309] %3i                 
+[ 731330] ET_CAMERA           
+[ 731351] ET_DECOY           
+[ 731371] ET_OBJECT           
+[ 731392] ET_FLARE            
+[ 731413] ET_GRAPPLE          
+[ 731434] ET_INVISIBLE        
+[ 731455] ET_TELEPORT_TRIGGER 
+[ 731476] ET_PUSH_TRIGGER     
+[ 731497] ET_SPEAKER          
+[ 731518] ET_PORTAL           
+[ 731539] ET_BEAM             
+[ 731560] ET_MOVER            
+[ 731581] ET_MISSILE          
+[ 731602] ET_ITEM             
+[ 731623] ET_PLAYER           
+[ 731644] ET_GENERAL          
+[ 731665] %3i:
+[ 731670] Didn't find %s.
+
+[ 731687] Usage:  sv removeip <ip-mask>
+
+[ 731718] Usage:  addip <ip-mask>
+
+[ 731743] Removed.
+
+[ 731753] IP filter list is full
+
+[ 731777] g_banIPs
+[ 731786] %i.%i.%i.%i 
+[ 731799] Bad filter address: %s
+
+[ 731823] Referee cleared the temporary bans.
+
+[ 731860] target_location
+[ 731876] unknown
+[ 731884] untargeted %s at %s
+
+[ 731905] Couldn't find teleporter destination
+
+[ 731943] %s at %s: %s is a bad target
+
+[ 731973] %s.wav
+[ 731980] .wav
+[ 731985] target_speaker without a noise key at %s
+[ 732026] NOSOUND
+[ 732034] noise
+[ 732040] random
+[ 732047] cp "%s"
+[ 732057] wait
+[ 732064] delay
+[ 732070] 01**201234WARNING - Could not find blue flag/return entity for team 2!
+
+[ 732142] WARNING - Could not find red flag/return entity for team 1!
+
+[ 732203] item_flagreturn_team2
+[ 732225] item_flagreturn_team1
+[ 732247] models/mapobjects/flagstands/blueflagstand.md3
+[ 732294] home_team2
+[ 732305] models/mapobjects/flagstands/redflagstand.md3
+[ 732351] home_team1
+[ 732362] sound/feedback/flagcap_red.wav
+[ 732393] sound/feedback/flagcap_blu.wav
+[ 732424] %s captured the %s flag!
+
+[ 732450] You cannot capture the flag while teams are unbalanced!
+
+[ 732507] tinfo %i %s
+[ 732519]  %i %i %i %i %i %i
+[ 732538] team_CTF_bluespawn
+[ 732557] team_CTF_redspawn
+[ 732575] team_CTF_blueplayer
+[ 732595] team_CTF_redplayer
+[ 732617] %c%c%s^7
+[ 732626] Teams are not even, you cannot pick up the flag.
+
+[ 732676] Don't know what team the flag is on.
+
+[ 732714] %s got the %s flag!
+
+[ 732735] %s^7 got the %s flag!
+
+[ 732758] %s^7 captured the %s flag!
+
+[ 732786] %s^7 returned the %s flag!
+
+[ 732814] The %s flag has returned!
+
+[ 732841] The flag has returned!
+
+[ 732865] Warning:  NULL passed to Team_CaptureFlagSound
+
+[ 732913] Warning:  NULL passed to Team_TakeFlagSound
+
+[ 732958] func_flagEvents
+[ 732974] Warning:  NULL passed to Team_ReturnFlagSound
+
+[ 733021] team_CTF_neutralflag
+[ 733042] %s defends himself while carrying the flag!
+
+[ 733087] %s^7 defends himself while carrying the flag!
+
+[ 733134] %s defends the %s flag carrier!
+
+[ 733167] %s^7 defends the %s flag carrier!
+
+[ 733202] %s defends the %s base!
+
+[ 733227] %s^7 defends the %s base!
+
+[ 733254] %s defends the %s flag!
+
+[ 733279] %s^7 defends the %s flag!
+
+[ 733306] team_CTF_blueflag
+[ 733324] team_CTF_redflag
+[ 733341] %s defends a %s carrier from an agressive enemy!
+
+[ 733391] %s^7 defends a %s carrier from an agressive enemy!
+
+[ 733443] %s defends the %s flag carrier from an agressive enemy!
+
+[ 733500] %s^7 defends the %s flag carrier from an agressive enemy!
+
+[ 733559] %s^7 fragged %s's skull carrier!
+
+[ 733593] %s^7 fragged %s's flag carrier!
+
+[ 733626] func_gameEvents
+[ 733642] print "%s"
+[ 733653] PrintMsg overrun
+[ 733682] FREE
+[ 733687] SPECTATOR
+[ 733697] BLUE
+[ 733706] func_timer at %s has random >= wait
+
+[ 733745] sound/world/electro.wav
+[ 733769] Couldn't find teleporter destination
+
+[ 733807] sound/misc/windfly.wav
+[ 733830] sound/world/jumppad.wav
+[ 733854] trigger_multiple has random >= wait
+
+[ 733893] random
+[ 733904] wait
+[ 733912] G_AddEvent: zero event added for entity %i
+
+[ 733956] print "%s's Sentry Gun was telefragged by %s.
+"
+[ 734004] ^3Sentry Gun Destroyed.
+
+[ 734029] tempEntity
+[ 734040] freed
+[ 734046] specactive "SentryGun"
+[ 734069] sentry
+[ 734076] ^3Camera Destroyed.
+
+[ 734097] usecamera 0
+[ 734109] specactive "Camera"
+[ 734129] camera_base
+[ 734141] ^3Alarm off.
+
+[ 734155] specactive "Alarm"
+[ 734174] alarm
+[ 734180] decoy
+[ 734186] ^3Medical Depot Destroyed.
+
+[ 734214] specactive "MedDepot"
+[ 734236] meddepot
+[ 734245] ^3Supply Depot Destroyed.
+
+[ 734272] specactive "SupplyDepot"
+[ 734297] depot
+[ 734303] G_Spawn: no free entities
+[ 734329] %4i: %s
+
+[ 734338] noclass
+[ 734346] (%i %i %i)
+[ 734357] entity was removed while using targets
+
+[ 734397] WARNING: Entity used itself.
+
+[ 734427] G_PickTarget: target %s not found
+
+[ 734462] G_PickTarget called with NULL targetname
+
+[ 734507] G_FindConfigstringIndex: overflow
+[ 734541] %s=%s:%5.2f@
+[ 734556] func_explosive
+[ 734571] sound/weapons/grapple/grreset.wav
+[ 734605] ^3Server has disabled Grapple
+
+[ 734636] Your sniperrifle does not seem to be very effective against the Sentrygun.
+
+[ 734712] sentry
+[ 734719] ^3You can only have %i active %s grenades
+
+[ 734766] plague
+[ 734773] napalm
+[ 734780] shrapnel
+[ 734789] pipebomb
+[ 734798] flash
+[ 734804] turret
+[ 734811] goodyear
+[ 734820] magnotron
+[ 734830] proximity
+[ 734840] ref_map
+[ 734848] ref_matchmode
+[ 734862] ref_warmup
+[ 734873] ref_gametype
+[ 734886] ref_caplimit
+[ 734899] ref_classlimits
+[ 734915] ref_matchtime
+[ 734929] ref_nextmap
+[ 734941] ref_clearbans
+[ 734955] ref_timeout
+[ 734967] ref_pspass
+[ 734978] ref_restartmap
+[ 734993] ref_observer
+[ 735006] ref_showplayers
+[ 735022] ref_respawnrules
+[ 735039] ref_clearscore
+[ 735054] ref_status
+[ 735065] ref_kick
+[ 735074] ref_leave
+[ 735088] detpipes
+[ 735097] gesture
+[ 735105] decoy
+[ 735111] You can only change your disguise once per second.
+
+[ 735163] disguise
+[ 735172] spycam
+[ 735179] sentry
+[ 735186] defuse
+[ 735193] Only Nurses can administer drugs.
+
+[ 735228] setdrug
+[ 735236] meddepot
+[ 735245] supplydepot
+[ 735257] depotdrug
+[ 735267] laserd
+[ 735274] plasmabomb
+[ 735285] You can only cloak once per second.
+
+[ 735322] cloak
+[ 735328] alarm
+[ 735334] drop
+[ 735339] kamikaze
+[ 735348] allowjump
+[ 735358] wfdradio
+[ 735367] wforadio
+[ 735376] wfteamplay
+[ 735387] wfplay
+[ 735394] teamradio "%d %s <DEFENSE> %s:^5 %s^7
+"
+[ 735434] teamradio "%d %s <DEFENSE>%s [^1%s^7]:^5 %s^7
+"
+[ 735482] teamradio "%d %s <OFFENSE> %s:^5 %s^7
+"
+[ 735522] teamradio "%d %s <OFFENSE>%s [^1%s^7]:^5 %s^7
+"
+[ 735570] teamradio "%d %s <RADIO> %s:^5 %s^7
+"
+[ 735608] teamradio "%d %s <RADIO>%s [^1%s^7]:^5 %s^7
+"
+[ 735654] print "^5You must wait a %d second(s) before sending another radio message.
+
+[ 735731] radio "%d %s <RADIO> %s: ^2%s^7
+"
+[ 735765] Sorry, your message is too long.
+
+[ 735806] print "^5You allow nurses to inject you with JUMP.
+
+[ 735858] print "^5You forbid nurses to inject you with JUMP.
+
+[ 735911] You must specify whether you wish to spectate the red or blue team.
+
+[ 735980] none
+[ 735985] cp "BLUE Spectator: %s.
+"
+[ 736011] cp "RED Spectator: %s.
+"
+[ 736036] You cannot use this command unless you are a spectator.
+
+[ 736093] The Referee does not need to use this command.
+
+[ 736141] This command can only be used when the server is in MATCH MODE.
+
+[ 736206] You have loaded BioSphere in to your injector.
+
+[ 736254] You have loaded Armor in to your injector.
+
+[ 736298] You have loaded Damage in to your injector.
+
+[ 736343] You have loaded Speed in to your injector.
+
+[ 736387] You have loaded Jump in to your injector.
+
+[ 736430] You have loaded Resistance in to your injector.
+
+[ 736479] You have loaded Regeneration in to your injector.
+
+[ 736530] nursedrug "%d
+"
+[ 736546] statinfo %s
+[ 736558] %i,%i,%i,%i,%f,%i,%i,%i,%i,%i,%i,%i,%i,%i,%i,%f,
+[ 736607] You must enter a valid player ID.
+
+[ 736642] That player ID is not active right now.
+
+[ 736683] You have chosen to ignore %s
+
+[ 736713] That client ID is not active right now.
+
+[ 736754] You have chosen to unignore %s
+
+[ 736790] You are currently ignoring:
+
+[ 736819] You did not pick a valid map slot (1-26).
+
+[ 736862] Map Slots labeled NONE are not valid selections.
+
+[ 736912] NONE
+[ 736917] You CAN NOT vote for the current map.
+
+[ 736956] You must pick a map slot number.
+
+[ 736990] mapname
+[ 736998] You may only change your vote 5 times.
+
+[ 737038] cyborg
+[ 737045] You cannot select a class while chasing another player.
+
+[ 737105] print "
+[ 737113] sendconsolecmd "changeteam
+"
+[ 737142] Sorry, that class is not available right now.
+
+[ 737189] blue
+[ 737198] ^3You are already a %s
+
+[ 737222] ^3Sorry, that class has been disabled on this server.
+
+[ 737277] Assassin
+[ 737286] Sniper
+[ 737293] Gunner
+[ 737300] Arsonist
+[ 737309] Cyborg
+[ 737316] Marine
+[ 737323] Engineer
+[ 737332] Nurse
+[ 737338] Recon
+[ 737344]  the next time you respawn.
+"
+[ 737374] print"You will become a 
+[ 737400] statprint %s
+[ 737413] %i,%i,%i,%i,%f,%i,%i,%i,%i,%i,%i,%i,%i,%i,%i,%f,
+[ 737464] g_theNextMap
+[ 737477] commandpoint
+[ 737490] The maps are %s
+
+[ 737513] capturelimit
+[ 737526] timelimit %s
+
+[ 737544] g_mapCount
+[ 737558] Loading Config %s...
+
+[ 737580] ctf-%s
+[ 737587] cp-%s
+[ 737593] ctf-matchmode
+[ 737607] cp-matchmode
+[ 737620] In the map list
+
+[ 737637] mapname
+[ 737645] cp "THE TEAMS ARE NOW EVEN!
+"
+[ 737675] Ammo Pack
+[ 737685] Antidote
+[ 737694] sendconsolecmd "-attack
+"
+[ 737720] sendconsolecmd "exec %s.cfg
+"
+[ 737750] turret
+[ 737757] sound/feedback/denied.wav
+[ 737783] sound/specials/frozen/shatter1.wav
+[ 737818] camera_base
+[ 737830] dom_point
+[ 737840] decoy
+[ 737846] meddepot
+[ 737855] depot
+[ 737861] sentry
+[ 737868] alarm
+[ 737874] napalm
+[ 737881] pipebomb
+[ 737890] proximity
+[ 737900] goodyear
+[ 737909] laserdef_base
+[ 737923] plasma blast
+[ 737936] %i%i Seconds
+[ 737949] %i:%i%i
+[ 737958] <SENTRYGUN>
+[ 737970] <DISGUISED>
+[ 737982] <LEGSHOT>
+[ 737992] <DRUG BIO>
+[ 738003] <DRUG ARMOR>
+[ 738016] <DRUG DAMAGE>
+[ 738030] <DRUG SPEED>
+[ 738043] <DRUG POWER>
+[ 738056] <DRUG RESIST>
+[ 738070] <DRUG REGEN>
+[ 738083] <KAMIKAZE>
+[ 738094] <PLAGUED>
+[ 738104] <HAVE BLUEFLAG>
+[ 738120] <HAVE REDFLAG>
+[ 738135] <FROZEN>
+[ 738144] <CLOAKED>
+[ 738154] <ON FIRE>
+[ 738164] %s%s
+[ 738169] %s%s%s
+[ 738182] blue
+[ 738193] func_explosive
+[ 738208] plague
+[ 738215] sound/weapons/change.wav
+[ 738240] flash "70
+"
+[ 738252] sentry
+[ 738259] sound/specials/homing/homelock.wav
+[ 738294] hyperblaster
+[ 738307] Disguise
+[ 738316] disguisemenu
+[ 738329] Cloak
+[ 738335] cloak
+[ 738341] assassin
+[ 738350] razor
+[ 738356] Assassin
+[ 738365] sniper
+[ 738372] bitterman
+[ 738382] Sniper
+[ 738389] Laser Defense
+[ 738403] laserd
+[ 738410] gunner
+[ 738417] major
+[ 738423] Gunner
+[ 738430] arsonist
+[ 738439] visor
+[ 738445] Arsonist
+[ 738454] Defuse Plasma
+[ 738468] defuse
+[ 738475] Long Plasmabomb
+[ 738491] Plasmabomb long
+[ 738507] Med Plasmabomb
+[ 738522] Plasmabomb medium
+[ 738540] Short Plasmabomb
+[ 738557] Plasmabomb short
+[ 738574] Kamikaze
+[ 738583] kamikaze
+[ 738592] Cyborg
+[ 738599] marine
+[ 738606] ranger
+[ 738613] Marine
+[ 738620] Alarm
+[ 738626] alarm
+[ 738632] Supply Depot
+[ 738645] supplydepot
+[ 738657] Upgrade Sentry
+[ 738672] sentry upgrade
+[ 738687] Sentry On/Off
+[ 738701] sentry
+[ 738708] engineer
+[ 738717] sarge
+[ 738723] Engineer
+[ 738732] Injection Menu
+[ 738747] drugmenu
+[ 738756] Medical Depot
+[ 738770] meddepot
+[ 738779] nurse
+[ 738785] mynx
+[ 738790] Nurse
+[ 738796] Camera
+[ 738803] spycam
+[ 738810] Create Decoy
+[ 738823] decoy
+[ 738829] recon
+[ 738835] slash
+[ 738841] Recon
+[ 738847] keel
+[ 738852] cyborg
+[ 738859] Long
+[ 738864] Medium
+[ 738871] Short
+[ 738877] ^3Not enough time has passed since last Plasma Bomb.
+
+[ 738931] ^3Not enough cells (50) for Plasma Bomb.
+
+[ 738973] ^3Too close to team flag
+
+[ 738999] team_CTF_blueflag
+[ 739017] team_CTF_redflag
+[ 739034] ^3Plasmabomb defused.
+
+[ 739057] ^3Mistake defusing Plasmabomb.
+
+[ 739089] sound/specials/plasmabomb/plasma_explode.wav
+[ 739134] specactive "Plasmabomb"
+[ 739158] func_explosive
+[ 739173] plasma blast
+[ 739186] sendconsolecmd "autospecial
+"
+[ 739216] ^3Plasmabomb too far away.
+
+[ 739244] ^3Plasmabomb not detected.
+
+[ 739272] ^3Defuse disabled on server.
+
+[ 739306] At the place
+
+[ 739323] laser_defense
+[ 739337] laserdef_base
+[ 739351] models/specials/laserdef/laserdef.md3
+[ 739389] sound/specials/laserdef/lashum1.wav
+[ 739425] ^3Laser attached.
+
+[ 739444] ^3Lasers cannot be placed here.
+
+[ 739477] ^3You can't build on doors or buttons.
+
+[ 739517] func_static
+[ 739529] ^3Too far from wall.
+
+[ 739551] ^3You can only have %d active Laser Defense Systems.
+
+[ 739605] ^3Not enough cells for laser.
+
+[ 739636] Your laser was destroyed because it tried to kill someone with respawn protection.
+
+[ 739720] Your laser was destroyed because you placed it over an enemy teleport location.
+
+[ 739801] misc_teleporter_dest
+[ 739822] team_CTF_bluespawn
+[ 739841] team_CTF_blueplayer
+[ 739861] team_CTF_redspawn
+[ 739879] team_CTF_redplayer
+[ 739898] info_player_deathmatch
+[ 739921] specactive "Laser"
+[ 739940] ^3Laser has been cleared.
+
+[ 739974] alarm
+[ 739980] models/specials/alarm/alarm.md3
+[ 740012] ^3Alarm on.
+
+[ 740025] specactive "Alarm"
+[ 740044] ^3You can't build on doors or buttons.
+
+[ 740084] func_static
+[ 740096] classname is %s
+
+[ 740113] ^3Too far from the attach point.
+
+[ 740147] You are trying to place your alarm too far away from your base.
+
+[ 740212] team_CTF_blueflag
+[ 740230] team_CTF_redflag
+[ 740247] ^3Not enough cells for an Alarm.
+
+[ 740281] ^3Alarm triggered by %s
+
+[ 740306] sound/specials/alarm/alarmblue.wav
+[ 740341] sound/specials/alarm/alarmred.wav
+[ 740375] Alarm in Solid
+
+[ 740392] ^3Invalid sentry command.
+
+[ 740420] upgrade
+[ 740428] ^3Sentry not found.
+
+[ 740449] remove
+[ 740456] ^3Sentry already exists.
+
+[ 740482] build
+[ 740488] models/specials/sentrygun/sentryturret3.md3
+[ 740532] models/specials/sentrygun/sentrygun_flash2.md3
+[ 740579] models/specials/sentrygun/sentryturret2.md3
+[ 740623] ^3You need 60 cells to upgrade sentry gun.
+
+[ 740667] ^3Sentry gun already at level 3
+
+[ 740700] ^3Sentry too far away.
+
+[ 740724] ^3Cannot upgrade sentry until sentry is activated.
+
+[ 740776] ^3You need Cells to repair the sentry gun.
+
+[ 740820] ^3Sentry attached.
+
+[ 740840] specactive "SentryGun"
+[ 740863] sound/specials/sentrygun/sentry-create.wav
+[ 740906] models/specials/sentrygun/sentryturret1.md3
+[ 740950] ^3You need 50 cells to create a sentry.  You only have %d.
+
+[ 741010] ^3This location is too close to another sentrygun owned by your team, construction aborted.
+
+[ 741103] sentry
+[ 741110] ^3You cannot place a sentrygun near a flag!
+
+[ 741155] team_CTF_blueflag
+[ 741173] team_CTF_redflag
+[ 741190] ^3You cannot place a sentrygun near a flagstand!
+
+[ 741240] models/mapobjects/flagstands/blueflagstand.md3
+[ 741287] models/mapobjects/flagstands/redflagstand.md3
+[ 741333] ^3No room for sentry here.
+
+[ 741361] ^3Cannot drop a sentry through solid objects.
+
+[ 741408] ^3Attach point would cause sentry to deploy inside solid object.
+
+[ 741474] ^3You can't build on doors or buttons.
+
+[ 741514] func_static
+[ 741526] ^3Too far from wall.
+
+[ 741548] sendconsolecmd "autospecial
+"
+[ 741578] sound/specials/sentrygun/sentry-idle.wav
+[ 741619] sound/specials/sentrygun/sentry-upgrade.wav
+[ 741663] ^3Your sentry will not activate until its immediate surroundings are empty.
+
+[ 741740] rocket
+[ 741747] sound/specials/homing/homelock.wav
+[ 741782] print "%s's Sentry Gun was destroyed by %s.
+"
+[ 741828] unknown player
+[ 741843] ^3Sentry Gun Destroyed.
+
+[ 741868] ^3Sentry Gun off.
+
+[ 741887] sound/specials/sentrygun/sentry-fire.wav
+[ 741928] sound/specials/sentrygun/sentry-reload.wav
+[ 741971] sound/specials/sentrygun/sentry-reloadfailed.wav
+[ 742020] ^3You need 25 Bullets to reload the sentry gun.
+
+[ 742069] ^3Warning: Your sentry gun is low on ammo.
+
+[ 742113] handgrenade
+[ 742125] ^1Character is EOF
+
+[ 742145] ^1file too large: %s is %i, max allowed is %i
+[ 742191] ^1file not found: '%s'
+
+[ 742215] ^1File not found: %s
+
+[ 742237] sound/specials/kamikaze/kami_explode.wav
+[ 742278] ^3Too close to team flag
+
+[ 742304] team_CTF_blueflag
+[ 742322] team_CTF_redflag
+[ 742339] ^3You cannot cloak while holding a flag.
+
+[ 742381] ^3Cloaking Disengaged!, You are now visible
+
+[ 742426] sound/specials/cloak/cloak_off.wav
+[ 742461] cloakthirdperson "0
+"
+[ 742483] cloakthirdperson "1
+"
+[ 742505] sound/specials/cloak/cloak_on.wav
+[ 742539] updatecloak "%d %d
+"
+[ 742560] sound/specials/jetpack/takeoff.wav
+[ 742595] ^3Server has disabled Jetpack
+
+[ 742626] ^3You are no longer on fire.
+
+[ 742656] sound/specials/onfire/scream.wav
+[ 742689] sound/specials/onfire/airhiss1.wav
+[ 742724] Your target is protected by a BioSphere and does not catch fire!
+
+[ 742790] models/specials/engdepot/blueengdepot.md3
+[ 742832] models/specials/engdepot/redengdepot.md3
+[ 742873] depot
+[ 742879] ^3Supply Depot on.
+
+[ 742899] specactive "SupplyDepot"
+[ 742924] ^3You need 10 lightning ammo for a Supply Depot.
+
+[ 742974] ^3You need 10 rail slugs for a Supply Depot.
+
+[ 743020] ^3You need 10 rockets for a Supply Depot.
+
+[ 743063] ^3You need 10 shells for a Supply Depot.
+
+[ 743105] ^3You need 10 bullets for a Supply Depot.
+
+[ 743148] ^3You need 10 cells for a Supply Depot.
+
+[ 743189] ^3No room for depot here.
+
+[ 743216] ^3Cannot drop a depot through solid objects.
+
+[ 743262] ^3Cannot drop a depot inside solid objects.
+
+[ 743307] sound/misc/w_pkup.wav
+[ 743329] ^3Your supply depot was in a bad map position, so it was removed.
+
+[ 743396] ^3You are no longer frozen.
+
+[ 743425] sound/specials/frozen/frozen.wav
+[ 743458] Your target is protected by a BioSphere cannot be frozen!
+
+[ 743517] sound/specials/onfire/airhiss1.wav
+[ 743552] proximity
+[ 743562] sound/weapons2/grenades/proxy.wav
+[ 743596] pipebomb
+[ 743605] %d,%d,%d,%d,%d,%d,%d,%d,%d
+
+[ 743633] g_wf_warmup
+[ 743645] capturelimit
+[ 743658] timelimit %s
+
+[ 743672] assassinlimit
+[ 743686] sniperlimit
+[ 743698] gunnerlimit
+[ 743710] arsonistlimit
+[ 743724] cyborglimit
+[ 743736] marinelimit
+[ 743748] engineerlimit
+[ 743762] nurselimit
+[ 743773] reconlimit
+[ 743784] warmup
+[ 743791] refpassword
+[ 743803] servercfg
+[ 743813] %i server infos parsed
+
+[ 743841] commandpoint
+[ 743854] maptype
+[ 743862] caplimit
+[ 743871] timelimit
+[ 743888] %i map infos parsed
+
+[ 743909] ^1file too large: %s is %i, max allowed is %i
+[ 743955] ^1file not found: %s
+
+[ 743977] <NULL>
+[ 743986] Unexpected end of info file
+
+[ 744015] Max infos exceeded
+
+[ 744035] Missing { in info file
+
+[ 744061] magnotron
+[ 744071] sound/weapons2/grenades/goodyear.wav
+[ 744108] goodyear
+[ 744117] turret
+[ 744124] ^3You need %d Grenades and %d Slugs for Grenade Turret
+
+[ 744180] ^3Turret Grenades Are Disabled
+
+[ 744212] flash
+[ 744218] sentry
+[ 744225] knife
+[ 744231] sound/world/telein.wav
+[ 744254] ^3No room for decoy here.
+
+[ 744281] ^3Cannot drop a decoy through solid objects.
+
+[ 744327] You can only place or remove one decoy per second.
+
+[ 744379] decoy
+[ 744385] ^3Cannot drop a decoy inside solid objects.
+
+[ 744430] ^3Decoy Destroyed.
+
+[ 744450] ^3Decoy Off.
+
+[ 744464] ^3You are no longer disguised.
+
+[ 744496] %s is not a valid classname.
+
+[ 744526] bitterman/redsniper
+[ 744546] bitterman/bluesniper
+[ 744567] sniper
+[ 744574] razor/redassassin
+[ 744592] razor/blueassassin
+[ 744611] assassin
+[ 744620] visor/redarsonist
+[ 744638] visor/bluearsonist
+[ 744657] arsonist
+[ 744666] major/redgunner
+[ 744682] major/bluegunner
+[ 744699] gunner
+[ 744706] keel/redcyborg
+[ 744721] keel/bluecyborg
+[ 744737] cyborg
+[ 744744] ranger/redmarine
+[ 744761] ranger/bluemarine
+[ 744779] marine
+[ 744786] sarge/redengineer
+[ 744804] sarge/blueengineer
+[ 744823] engineer
+[ 744832] mynx/rednurse
+[ 744846] mynx/bluenurse
+[ 744861] nurse
+[ 744867] slash/redrecon
+[ 744882] slash/bluerecon
+[ 744898] recon
+[ 744904] You cannot disguise yourself while carrying a flag.
+
+[ 744957] Only assassins can disguise themselves.
+
+[ 744998] disguise "%d %d
+"
+[ 745016] shrapnel
+[ 745025] ^3Respawn Rules have been turned OFF by the Referee.
+
+[ 745079] ^3All players may respawn %i time(s) per flag capture.
+
+[ 745135] ^3All players must wait %i seconds between respawns.
+
+[ 745189] ^3Respawn Rules have been turned ON by the Referee.
+
+[ 745242] g_userespawnrules
+[ 745260] ^3Type ref_respawnrules [on/off].
+
+[ 745295] ^3The Referee has set the %s classlimit to %i.
+
+[ 745343] ^3Invalid classname specified.
+
+[ 745375] Assassin
+[ 745384] assassin
+[ 745393] Sniper
+[ 745400] sniper
+[ 745407] Arsonist
+[ 745416] arsonist
+[ 745425] Gunner
+[ 745432] gunner
+[ 745439] Cyborg
+[ 745446] cyborg
+[ 745453] Marine
+[ 745460] marine
+[ 745467] Engineer
+[ 745476] engineer
+[ 745485] Nurse
+[ 745491] nurse
+[ 745497] Recon
+[ 745503] recon
+[ 745509] ^3The Referee has returned the classlimits to server defaults.
+
+[ 745573] %d,%d,%d,%d,%d,%d,%d,%d,%d
+
+[ 745601] ^3The Referee has set all classlimits to %i.
+
+[ 745647] ^3You must specify a positive (or zero) value.
+
+[ 745695] ^3You must specify the value you wish to assign to all classlimits.
+
+[ 745764] ^3You must use /ref_classlimits <classname | all | reset> <value>.
+
+[ 745832] reset
+[ 745838] ^3You must use /ref_classlimits <classname or all> <value>.
+
+[ 745901] ^3Match Mode has been turned OFF by the Referee.
+
+[ 745951] ctf-%s
+[ 745958] cp-%s
+[ 745966] cl1 "%s"
+[ 745975] ^3Match Mode has been turned ON by the Referee.
+
+[ 746024] Loading Config %s...
+
+[ 746046] ctf-matchmode
+[ 746060] cp-matchmode
+[ 746075] g_matchLimits
+[ 746089] ^3Type ref_matchlimits [on/off].
+
+[ 746123] You must type timeout ON or OFF to call a timeout.
+
+[ 746182] ^1The Referee has cleared all temporary bans.
+
+[ 746229] ^3%s is not a valid GameType.
+
+[ 746260] g_gametype 8
+
+[ 746274] ^1Referee set GameType to Command Point.
+
+[ 746322] g_gametype 4
+
+[ 746336] ^1Referee set GameType to CTF.
+
+[ 746376] ^3Type ref_gametype CTF or CP.
+
+[ 746408] g_wf_warmup %s
+
+[ 746424] ^1Referee set Warmup Time to %s.
+
+[ 746458] ^3Type ref_warmup [value] in seconds.
+
+[ 746497] capturelimit %s
+
+[ 746514] ^1Referee set CaptureLimit to %s.
+
+[ 746549] ^3Type ref_caplimit [value].
+
+[ 746579] The Referee Reset the timelimit 
+
+[ 746616] ^1Referee set TimeLimit to %s.
+
+[ 746648] ^3Type ref_matchtime [value] in minutes.
+
+[ 746690] map %s
+
+[ 746698] ^3Type ref_map [mapname].
+
+[ 746725] This server does not have a map named %s.
+
+[ 746768] ^1Referee set nextmap to %s.
+
+[ 746798] /maps/%s.bsp
+[ 746811] ^3Type ref_nextmap [mapname].
+
+[ 746842] g_password %s
+
+[ 746857] ^1Private server password set to %s.
+
+[ 746895] ^3Type ref_pspass password/none.
+
+[ 746929] map_restart
+
+[ 746942] ^3You have been put in observer by the Referee.
+
+[ 746997] ^3Type ref_observer playername, playerid or all.
+
+[ 747047] ^3Player: [%s]    ID: [%i]    IP: [%s].
+
+[ 747088] dom_point
+[ 747098] ^1Referee Cleared All Scores.
+
+[ 747129] ^1Currently Disabled
+
+[ 747151] clientkick %i
+
+[ 747166] ^3Type ref_kick playername/id.
+
+[ 747198] ^3You are no longer the Referee.
+
+[ 747232] ^3Right now, there is no Referee.
+
+[ 747267] ^3The Referee is %s.
+
+[ 747289] ^3Sorry, password is not valid
+
+[ 747321] %s used the RefPassword
+
+[ 747346] ^3%s is now the Referee.
+
+[ 747372] NONE
+[ 747377] ^3The Referee has been disabled on this server
+
+[ 747425] ^3Sorry, there already is a Referee.
+
+[ 747463] ^3Type ref_password password.
+
+[ 747494] cp "The REFEREE has ended the TIMEOUT.
+"
+[ 747535] timelimit %s
+
+[ 747549] Time added back to the clock is %s
+
+[ 747588] cp "The REFEREE has called a TIMEOUT.
+"
+[ 747628] sound/items/regen.wav
+[ 747650] sound/specials/depots/med_depot.wav
+[ 747686] models/specials/meddepot/bluemeddepot.md3
+[ 747728] models/specials/meddepot/redmeddepot.md3
+[ 747769] ^3Medical Depot on.
+
+[ 747790] specactive "MedDepot"
+[ 747812] ^3Need 25 cells for a Medical Depot.
+
+[ 747850] ^3No room for depot here.
+
+[ 747877] ^3Cannot drop a depot through solid objects.
+
+[ 747923] ^3Cannot drop a depot inside solid objects.
+
+[ 747968] sound/items/m_health.wav
+[ 747993] ^3You cannot use an enemy depot.
+
+[ 748027] ^3Nurses cannot use drugs.
+
+[ 748055] meddepot
+[ 748064] ^3You are not near a Med-Depot.
+
+[ 748097] sound/specials/depots/med_depot.wav
+[ 748133] sendconsolecmd "autodrug
+"
+[ 748160] Your plague has been cured.
+
+[ 748189] Your crippled leg has been healed.
+
+[ 748225] ^3Your med depot was in a bad map position, so it was removed.
+
+[ 748289] sound/specials/depots/needlespawn.wav
+[ 748327] ERROR: DrawNeedleEnt couldnt find antidote item
+
+[ 748376] Antidote
+[ 748385] plague
+[ 748392] napalm
+[ 748399] sound/weapons2/grenades/proxy.wav
+[ 748433] You have been plagued by %s.
+
+[ 748463] Your target is protected by a BioSphere and is not infected!
+
+[ 748525] dart
+[ 748530] Your crippled leg has been healed.
+
+[ 748566] sound/items/m_health.wav
+[ 748591] That player does not wish to be injected with JUMP.
+
+[ 748644] You do not have enough ammo to inject your target.
+
+[ 748696] ionfuser
+[ 748705] Count Error
+[ 748717] Omega
+[ 748723] Beta
+[ 748728] Alpha
+[ 748734] Domination
+[ 748745] models/mapobjects/pcommand/redbox.md3
+[ 748783] models/mapobjects/pcommand/bluebox.md3
+[ 748822] func_domEvents
+[ 748837] cp "^1Point [ %s ] Taken by Red Team.
+
+[ 748876] cp "^4Point [ %s ] Taken by Blue Team.
+
+[ 748916] models/mapobjects/pcommand/greybox.md3
+[ 748955] func_gameEvents
+[ 748971] usecamera "%d
+"
+[ 748987] Camera View Turned Off.
+
+[ 749019] usecamera 1
+[ 749031] spycam
+[ 749038] camera_base
+[ 749050] models/specials/alarm/alarm.md3
+[ 749082] ^3Camera on.
+
+[ 749096] specactive "Camera"
+
+[ 749117] ^3You can't build on doors or buttons.
+
+[ 749157] func_static
+[ 749169] ^3Too far from the attach point.
+
+[ 749203] ^3Not enough cells for a Camera.
+
+[ 749241] ^3You need 4 Grenades
+
+[ 749264] Vote Failed.  The server will not switch to GameType %s for the next map.
+
+[ 749339] commandpoint
+[ 749352] The maps are %s
+
+[ 749375] capturelimit
+[ 749388] timelimit %s
+
+[ 749406] g_mapCount
+[ 749423] Vote Passed.  The server will switch to GameType %s for the next map.
+
+[ 749494] g_gametype %s
+
+[ 749509] Vote Failed.  Client number %s has not been kicked off the server by his own team.
+
+[ 749593] Vote Passed.  Client number %s has been kicked off the server by his own team.
+
+[ 749673] Vote Failed.  Client number %s has not been kicked off the server.
+
+[ 749741] clientkick %s
+
+[ 749756] Vote Passed.  Client number %s has been kicked off the server.
+
+[ 749821] ^3The referee cannot be kicked off the server.
+
+[ 749869] ^3You must vote yes or no.
+
+[ 749897] ^3You have already voted.
+
+[ 749924] ^3You are not on the correct team to participate in this vote.
+
+[ 749988] ^3Spectators cannot vote.
+
+[ 750015] ^3There is no vote in progress.
+
+[ 750048] Vote Initiated To Change GameType to %s by %s
+
+[ 750095] votetarget ""
+
+[ 750110] ^7Vote For GameType [%s]
+[ 750135] ^3Invalid Gametype, only 4 (CTF) and 8 (DOMINATION) are supported.
+
+[ 750203] gametype
+[ 750212] TEAM-ONLY Vote Initiated To Kick player ID %s by %s
+
+[ 750265] votetitle "%s"
+
+[ 750281] ^4BLUE Team Vote To Kick^7
+[ 750308] ^1RED Team Vote To Kick^7
+[ 750334] ^3That player is not on your team.
+
+[ 750370] teamkick
+[ 750379] playervoted
+
+[ 750392] Vote Initiated To Kick player ID %s by %s
+
+[ 750435] nototal "%i"
+
+[ 750449] yestotal "%i"
+
+[ 750464] votetitle "^7Vote To Kick"
+
+[ 750492] votetarget "%s"
+
+[ 750515] ^3You are not allowed to kick the referee.
+
+[ 750559] ^3Invalid Player Name or Player ID Number.
+
+[ 750605] kick
+[ 750610] ^3Invalid Vote String.
+
+[ 750636] ^3You cannot call anymore votes.
+
+[ 750670] ^3There is already a vote in progress.
+
+[ 750710] ^3Spectators cannot call votes.
+
+[ 750743] ^3Voting has been disabled by the server administrator.
+
+[ 750800] Trying to get team %i a capture
+
+[ 750833] Couldn't find target for misc_portal_sky_surface
+
+[ 750883] portalorigin
