@@ -1,4 +1,4 @@
-# OpenWooFA
+# OpenWoofa
 
 Open-source recreation of **Weapons Factory Arena (WFA)**, a class-based team mod for Quake III Arena. The game code has been reverse-engineered from the original QVM bytecode and rewritten as native C that loads into the [Quake3e](https://github.com/ec-/Quake3e) engine.
 
